@@ -73,6 +73,8 @@ if (location.hash.length > 40 && !location.hash.startsWith('#s.')) location.repl
 <script>
 /* Somebody who played before this app: their robot is where they left it, one press away. */
 try { const s = JSON.parse(localStorage.getItem('twig.save')); if (s && (s.met || s.from || (s.kept || []).length)) document.getElementById('first').hidden = false } catch { /* nobody's played here */ }
+/* And if you've named one here, it's asleep by name from the start. */
+try { const n = JSON.parse(localStorage.getItem('twig.spelt')); if (n) document.querySelector('#line .run').textContent = n + '’s asleep.' } catch { /* it hasn't got a name yet */ }
 </script>
 <noscript><style>#gl, #ink, #robot { display: none; }</style><p style="position: absolute; left: 24px; right: 24px; top: 40%; text-align: center">It needs JavaScript to wake up. Turn it on, or <a href="../">have a look round first</a>.</p></noscript>
 <script type="module" src="../play/app.js"></script>
