@@ -1,9 +1,9 @@
-<a href="https://graysunderland.github.io/newapp/"><img src="og.png" alt="Teach a robot by hand. Twig, a small white robot with a twig for an antenna."></a>
+<a href="https://graysunderland.github.io/newapp/"><img src="og.png" alt="A small white robot with a twig for an antenna."></a>
 
 # Twig
 
-Take its hand, show it a job once and let go. It learns on your phone.
+Raise a robot. It starts with nothing, and everything it ever knows comes from you.
 
-**[Teach it something](https://graysunderland.github.io/newapp/play/)** · [How it works](https://graysunderland.github.io/newapp/how/) · [Brand](https://graysunderland.github.io/newapp/brand/)
+**[Raise yours](https://graysunderland.github.io/newapp/play/)** · [How it learns](https://graysunderland.github.io/newapp/how/)
 
 This is the built site. Something not right? [Tell us](https://github.com/graysunderland/newapp/issues).
