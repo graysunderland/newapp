@@ -1,27 +1,30 @@
 # Twig
 
-> Teach a robot by hand. Twig is a small robot that lives on your phone and learns there. You take its hand, show it a job once and let go. What it learns is yours to keep.
+> Raise a robot. Twig is a small robot that lives on your phone. It starts with nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it.
 
-Twig is a free game. It plays in your browser, with no account and no wallet. An Android app is on its way.
+Twig is a free game. It plays in your browser, with no account. An Android app is on its way.
 
-- You move its hand with your thumb. The hand closes on the ball or the egg and opens when you lift.
-- The first hello is copying: it plays your own wave back to you. The jobs are learning.
-- The learning is real, and it happens on your phone. It takes the one thing you showed it and stretches it over hundreds of other set-ups. Eight small brains, two tiny neural networks each, start from nothing, and the best of them becomes Twig’s.
-- Then it sits a test: 20 set-ups it has never met. They’re dealt by a number Solana only makes once Twig has finished learning, so we can’t pick them. Your phone deals them for a robot you’re sent, or when it can’t reach Solana. 16 is a pass.
-- A brain is the whole brain for one job. The one on the home page is 262 bytes.
-- Keep it on your phone for nothing. Soon you’ll be able to put the brain on Solana too, a public record kept on lots of computers at once, in an account that belongs to you. That will take a deposit of a few cents, and you’ll get it back if you delete the brain. Solana’s history will keep a copy.
-- A link holds its whole brain for one job. Anyone who opens it can wake the robot up.
+- You say its name out loud, or type it.
+- You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
+- It practises on your phone, in a small world with real weight and real falls, until it can do the move and stay on its feet. It ends up doing it its own way.
+- You pick the signal: a word, a clap, a whistle or a pat on the head. “When you whistle, it does your wave.”
+- Everything it learns stays on your phone. Nothing is sent anywhere.
+- It works without a camera or a microphone too.
+
+The real one:
+
+- We’re planning a real robot that wakes up knowing what you taught yours. The first real ones are planned for Q3 2027. Preorder is coming soon.
+- It hasn’t been built yet, and nothing is for sale.
 
 What it can’t do:
 
-- It can’t run a real robot. It lives in a toy world.
-- It has no camera. It gets told where things are.
+- It isn’t a chatbot, and it won’t make things up.
+- It can’t run a real robot yet.
 - There is no Twig coin and there are no prizes.
 
 ## Pages
 
-- [Play](https://graysunderland.github.io/newapp/play/): teach it something
-- [How it works](https://graysunderland.github.io/newapp/how/): what happens when you let go, how the test works, what goes on Solana
-- [Brand](https://graysunderland.github.io/newapp/brand/): the face, the word, the colours and how to use them
-- [Privacy](https://graysunderland.github.io/newapp/privacy/): no account and no tracking, and what’s public if you keep a brain on Solana
+- [Play](https://graysunderland.github.io/newapp/play/): raise one
+- [How it learns](https://graysunderland.github.io/newapp/how/): what goes on when you teach it something
+- [Privacy](https://graysunderland.github.io/newapp/privacy/): the camera, the microphone, and what stays on your phone
 - [Terms](https://graysunderland.github.io/newapp/terms/): the small print, in normal print

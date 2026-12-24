@@ -9,6 +9,20 @@ The site and the app
   three.js 0.188.0, MIT
   Solana Kit 8.7.0, MIT
   Geist, the typeface, SIL Open Font License 1.1. We opened up some letter pairs in headlines
+  MediaPipe Tasks 1.5.0 and its Pose Landmarker (lite), by Google, Apache 2.0. It finds
+  where your arms and legs are. We changed it: it doesn't send reports any more
+
+
+How people really move
+
+  The dancing on the front page began as recordings from Carnegie Mellon's motion
+  library. The data used in this project was obtained from mocap.cs.cmu.edu. The
+  database was created with funding from NSF EIA-0196217.
+
+  The people made of lines dance the way real people did, in recordings from Carnegie
+  Mellon University's motion capture database, which are free to use. The data used in
+  this project was obtained from mocap.cs.cmu.edu. The database was created with funding
+  from NSF EIA-0196217.
 
 
 The Android app, as well as those
@@ -25,7 +39,7 @@ The program on Solana
   Pinocchio, by Anza, Apache 2.0
 
 
-The film and the pictures
+The first film and its pictures
 
   The robot hand in the dark is made from Sharpa's model of its Wave hand,
   as packaged in Google DeepMind's MuJoCo Menagerie, Apache 2.0. We changed

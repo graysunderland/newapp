@@ -1,0 +1,1 @@
+"use strict";(()=>{var e=class extends AudioWorkletProcessor{b=new Float32Array(512);n=0;process(o){let r=o[0]?.[0];if(r)for(let s=0;s<r.length;s++)this.b[this.n++]=r[s],this.n===512&&(this.port.postMessage(this.b,[this.b.buffer]),this.b=new Float32Array(512),this.n=0);return!0}};registerProcessor("tap",e);})();
