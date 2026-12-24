@@ -1,83 +1,271 @@
-@font-face { font-family: "Geist"; src: url("./fonts/Geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: "Geist"; src: url("./fonts/Geist-more.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-0101, U+0103-0113, U+0116-012B, U+012E-0130, U+0132-0137, U+0139-013E, U+0141-0148, U+014A-014D, U+0150-0151, U+0154-017E, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01CD-01CE, U+01E4-01E9, U+0218-021B, U+0237, U+0259, U+0302, U+0306-0307, U+030A-030C, U+0312, U+031B, U+0326-0328, U+0400-045F, U+0490-0493, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EA0-1EF9; }
+/* Light and dark. Made by build.mjs, so change the values there. "only" keeps a browser that darkens websites from doing it a second time. */
+/* Each of them is a real colour here, not just some words, so the page can fade from one look to the other as one thing. */
+@property --ink { syntax: "<color>"; inherits: true; initial-value: #0B0C0E; }
+@property --paper { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
+@property --mist { syntax: "<color>"; inherits: true; initial-value: #F4F4F2; }
+@property --line { syntax: "<color>"; inherits: true; initial-value: #E8E8E5; }
+@property --stone { syntax: "<color>"; inherits: true; initial-value: #63676E; }
+:root { color-scheme: only light; }
+:root[data-look="dark"] { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
+@media (prefers-color-scheme: dark) { :root:not([data-look]) { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; } }
+/* Something that's dark whatever the page is. */
+.dark { --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
+/* The lights going on or off. The five colours fade and everything made of them goes along, so for that moment nothing may fade by itself. */
+:root.turning { transition: --ink 420ms var(--ease), --paper 420ms var(--ease), --mist 420ms var(--ease), --line 420ms var(--ease), --stone 420ms var(--ease); }
+.turning *, .turning *::before, .turning *::after { transition-property: transform, translate, scale, rotate, opacity !important; }
+@media (prefers-reduced-motion: reduce) { :root.turning { transition: none; } }
+
+@font-face { font-family: "Geist"; src: url("./fonts/Geist.woff2?v=2978b98fc0") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("./fonts/Geist-more.woff2?v=ba50d5fe9d") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-0101, U+0103-0113, U+0116-012B, U+012E-0130, U+0132-0137, U+0139-013E, U+0141-0148, U+014A-014D, U+0150-0151, U+0154-017E, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01CD-01CE, U+01E4-01E9, U+0218-021B, U+0237, U+0259, U+0302, U+0306-0307, U+030A-030C, U+0312, U+031B, U+0326-0328, U+0400-045F, U+0490-0493, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EA0-1EF9; }
 :root {
-  color-scheme: light only;
   --ink: #0B0C0E; --paper: #FFFFFF; --bud: #7CE92B; --mist: #F4F4F2; --line: #E8E8E5; --stone: #63676E;
   --font: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --snap: linear(0,0.088,0.297,0.55,0.791,0.983,1.112,1.179,1.193,1.17,1.127,1.078,1.033,0.998,0.975,0.964,0.963,0.968,0.977,0.987,0.995,1.001,1.005,1.007,1.007,1.006,1.004,1.002,1);
   --settle: linear(0,0.044,0.143,0.266,0.391,0.508,0.611,0.699,0.771,0.828,0.873,0.908,0.935,0.954,0.969,0.979,0.986,0.992,0.995,0.997,0.999,1);
   --t: env(safe-area-inset-top, 0px); --r: env(safe-area-inset-right, 0px); --b: env(safe-area-inset-bottom, 0px); --l: env(safe-area-inset-left, 0px);
-  --big: 30px;
+  /* How near the edge anything gets, how big a button is and how big the letters are. They go by the page, and by how big somebody likes their letters: all of it for the small ones, and some of it for the sentence, which is big already. --fit is for when that's more than there's room for (layout() in page.ts). */
+  --edge: 16px; --corner: max(8px, var(--edge) - 11px); --foot: max(var(--b) + 8px, clamp(16px, 4vh, 40px)); --fit: 1;
+  --wide: min(36px, 8.3vw); --over: max(0px, var(--wide) - 36px); --rem: 1rem;
+  --big: calc((var(--wide) + .7 * (var(--rem) - 16px)) * var(--fit)); --small: calc((1.0625 * var(--rem) + .24 * var(--over)) * var(--fit)); --tap: max(48px + .4 * var(--over), 1.3 * var(--small) + 20px);
 }
+/* An iPhone only says how big its owner likes their letters if you ask for its own. Its usual size is 17 and everybody else's is 16. */
+@supports (font: -apple-system-body) and (-webkit-touch-callout: none) { html { font: -apple-system-body; } :root { --rem: calc(1rem * 16 / 17); } }
+@media (max-width: 339px) { :root { --wide: 27px; } }
+@media (min-width: 600px) { :root { --edge: 24px; --wide: clamp(36px, min(30px + (100vw - 600px) * .03, 5vh), 72px); } }
+@media (min-width: 1100px) { :root { --edge: 32px; } }
+@media (min-aspect-ratio: 6/5) and (max-height: 599px) and (min-width: 480px) { :root { --edge: 16px; --wide: clamp(24px, 8.5vh, 38px); --foot: max(var(--b) + 8px, 16px); } }
 * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
-html, body { height: 100%; background: #fff; color: var(--ink); overflow: hidden; overscroll-behavior: none; }
-body { font: 400 17px/1.4 var(--font); letter-spacing: -.011em; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; user-select: none; -webkit-user-select: none; }
-#app { position: relative; width: 100%; height: 100%; background: #fff; overflow: hidden; }
+html, body { height: 100%; background: var(--paper); color: var(--ink); overflow: hidden; overscroll-behavior: none; }
+body { font: 400 var(--small)/1.4 var(--font); letter-spacing: -.011em; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; user-select: none; -webkit-user-select: none; }
+#app { position: relative; width: 100%; height: 100%; background: var(--paper); overflow: hidden; }
 canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 #ink { pointer-events: none; z-index: 3; }
 #robot { position: absolute; z-index: 1; touch-action: none; outline: none; cursor: pointer; border-radius: 28px; }
 #robot:focus-visible { box-shadow: inset 0 0 0 3px var(--ink); }
 button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+[role="button"] { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+/* Somebody using a finger. See aloud.ts. */
+[data-hand] :focus-visible, [data-hand] .row:focus-visible::after { outline: none; } [data-hand] #robot:focus-visible { box-shadow: none; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-#words { position: absolute; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 0 20px; pointer-events: none; }
+/* The words sit at the bottom, and what's in them stays put: the buttons are always where your thumb left them, and the sentence is always over them. */
+#words { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center; text-align: center; padding: 0 max(var(--edge), var(--r) + 8px) var(--foot) max(var(--edge), var(--l) + 8px); pointer-events: none; }
 #words > * { pointer-events: auto; flex: none; }
-#line { font: 600 var(--big)/1.24 var(--font); letter-spacing: -.04em; max-width: 100%; }
-#line .run { white-space: nowrap; display: inline-block; }
-#line.swap, #hint.swap { opacity: 0; }
-#line, #hint { transition: opacity .16s ease; }
-#hint { color: var(--stone); margin-top: 6px; min-height: 1.4em; text-wrap: balance; font-variant-numeric: tabular-nums; }
-#hint b { color: var(--ink); font-weight: 500; }
-#do { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 6px; min-height: 52px; }
+#line { font: 600 max(16px, var(--big) * var(--size, 1))/1.24 var(--font); letter-spacing: -.04em; width: 100%; max-width: 24em; min-height: max(2.48 * var(--big), 92px); display: grid; align-content: end; justify-items: center; }
+#line { position: relative; z-index: 1; } #line .run { white-space: nowrap; }
+/* You can press what's in both halves, so they're never closer than a finger is wide. */
+#line:has(.gap) { row-gap: max(0px, 46px - 1.24em); }
+#line.loose .run { white-space: normal; text-wrap: balance; max-width: 100%; }
+/* With room for the full stop after it. */
+#line.loose .gap { max-width: calc(var(--room, 100%) - .5em); }
+#hint.swap { opacity: 0; }
+#hint { color: var(--stone); margin-top: .35em; min-height: 1.4em; max-width: 34em; text-wrap: balance; font-variant-numeric: tabular-nums; transition: opacity .16s ease; }
+#do { width: 100%; margin-top: max(14px, .8em); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 6px; min-height: var(--tap); }
 
-.go { display: inline-flex; align-items: center; gap: 9px; height: 52px; padding: 0 26px 0 24px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 500; transition: transform .5s var(--snap), background .2s, color .2s; animation: up .5s var(--settle) both; }
-.go:active { transform: scale(.95); transition-duration: .08s; }
-.go svg, #live svg, #out svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.go svg { margin-left: -4px; }
-.quiet { height: 52px; padding: 0 16px; border-radius: 999px; color: var(--ink); font-weight: 500; animation: up .5s var(--settle) both; transition: transform .5s var(--snap); }
-.quiet:active { transform: scale(.95); }
+.go, .quiet { min-height: var(--tap); max-width: 100%; padding: 6px 1.45em; border-radius: calc(var(--tap) / 2); line-height: 1.2; font-weight: 500; animation: up .5s var(--settle) both; transition: transform .5s var(--snap), background .2s, color .2s; }
+.go { display: inline-flex; align-items: center; justify-content: center; gap: .55em; background: var(--ink); color: var(--paper); }
+.go:active, .quiet:active { transform: scale(.95); transition-duration: .08s; }
+.go svg, #live svg, #out svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.go svg { margin-left: -.2em; }
+/* Two that matter the same are the same size. */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(100%, 16.5em); container-type: inline-size; }
+.pair .go { padding-inline: .6em; }
+/* With big letters on a small phone there's only room for the words. */
+@container (max-width: 11em) { .pair .go svg { display: none; } }
+.quiet { padding-inline: .95em; color: var(--ink); }
 .quiet.soft { color: var(--stone); }
-@media (max-width: 389px) { #do { font-size: 16px; column-gap: 2px; } .go { padding: 0 20px 0 18px; } .quiet { padding: 0 11px; } }
-@media (hover: hover) { .quiet:hover { background: var(--mist); } .go:hover { background: #26282c; } }
+@media (max-width: 389px) { #do { column-gap: 2px; } .go { padding-inline: 1.15em; } .quiet { padding-inline: .65em; } .pair { gap: 8px; } }
+@media (hover: hover) { .quiet:hover { background: var(--mist); } .go:hover { background: color-mix(in srgb, var(--ink) 86%, var(--paper)); } }
 @keyframes up { from { opacity: 0; transform: translateY(8px); } }
 
+/* A phone's keyboard is up, and the phone's own edge is behind it. */
+.up { --b: 0px; --foot: 16px; }
+/* And there's hardly any page left. The black button goes first, because the keyboard has a key for it, then the others, and then the small line. */
+.short .key, .tiny #do, .bare #hint { display: none; }
+.short { --foot: clamp(12px, 4vh, 16px); }
+.short #line { min-height: 0; }
+
 /* A gap in the sentence. Its blank line turns into your line. */
-.gap { position: relative; display: inline-block; vertical-align: baseline; min-width: 3.1em; height: 1.24em; line-height: 1.24; padding: 0 .06em; margin: 0 .03em; border-radius: 10px; white-space: nowrap; }
-.gap > span { position: relative; z-index: 1; }
+.gap { position: relative; display: inline-block; vertical-align: baseline; min-width: 3.1em; min-height: 1.24em; line-height: 1.24; padding: 0 .06em; margin: 0 .03em; border-radius: 10px; }
+.gap > span { position: relative; z-index: 1; pointer-events: none; }
+/* What a gap with no words in it is called, for somebody who's having the page read out. And something with no width, so an empty one sits where the words will. */
+.gap[data-is] > span:empty::before { content: "blank"; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .gap[data-is="full"] > span:empty::before, .gap[data-is="green"] > span:empty::before { content: "your line"; } .gap > span:empty::after { content: "\200b"; }
 .gap svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-.gap path { fill: none; stroke: var(--line); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .35s ease; }
+.gap path { fill: none; stroke: var(--rule); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .35s ease; }
 .gap[data-is="ask"] path, .gap[data-is="live"] path, .gap[data-is="full"] path { stroke: var(--ink); }
 .gap[data-is="ask"] path { animation: ask 1.6s ease-in-out infinite; }
 .gap[data-is="green"] path { stroke: var(--bud); transition-duration: .1s; }
-.gap::after { content: ""; position: absolute; inset: -6px -4px; }
+.gap::after { content: ""; position: absolute; inset: min(0px, (1.24em - 44px) / 2) -4px; }
 @keyframes ask { 50% { stroke-opacity: .28; } }
-.gap input { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; outline: 0; padding: 0; text-align: center; width: 5.2em; min-width: 3em; height: 1.24em; position: relative; z-index: 1; user-select: text; -webkit-user-select: text; }
+.gap input { position: absolute; z-index: 1; inset: 0; width: 100%; font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; outline: 0; padding: 0; text-align: center; user-select: text; -webkit-user-select: text; border-radius: 0; }
+/* See-through, or it'd hide your line. */
+.gap input::selection { background: color-mix(in srgb, var(--ink) 10%, transparent); color: var(--ink); }
+.gap .under { visibility: hidden; display: inline-block; vertical-align: top; max-width: 100%; overflow: hidden; white-space: pre; padding: 0 .1em; }
+/* Its words take more than one line, so they run on like any others, and its line's drawn by the whole sentence. */
+.gap.flow { display: inline; position: static; padding-block: max(0px, 23px - 1.24em); } .gap.flow > span { position: static; pointer-events: auto; } .gap.flow svg { z-index: -1; } .gap.flow::after { display: none; }
 
-#out, #live { position: absolute; z-index: 5; top: calc(8px + var(--t)); height: 44px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; animation: up .4s var(--settle) both; }
-#out { left: calc(8px + var(--l)); width: 44px; }
-#live { right: calc(12px + var(--r)); gap: 7px; padding: 0 14px 0 11px; font: 500 15px/1 var(--font); background: var(--ink); color: #fff; }
+/* The way out and the cog, one in each corner, and whether it's listening. They're small, and what you press is bigger than what you see. */
+#out, #app > #gear { position: absolute; z-index: 5; top: calc(var(--corner) + var(--t)); width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--stone); }
+#out { left: calc(var(--corner) + var(--l)); animation: up .4s var(--settle) both; }
+#app > #gear { right: calc(var(--corner) + var(--r)); }
+#out svg { width: 22px; height: 22px; }
+@media (hover: hover) { #out:hover { color: var(--ink); } }
+#live { position: absolute; z-index: 5; top: calc(var(--corner) + var(--t) + 8px); right: max(var(--edge), var(--r) + 8px); height: 28px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; gap: .35em; padding: 0 .8em 0 .6em; font: 500 14px/1 var(--font); background: var(--ink); color: var(--paper); animation: up .4s var(--settle) both; }
+#live svg { width: 16px; height: 16px; }
+#live::after { content: ""; position: absolute; inset: -8px -6px; }
 #live-icon { display: inline-flex; position: relative; }
 #live::before { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 2px var(--ink); animation: on 1.8s ease-out infinite; pointer-events: none; }
-@keyframes on { from { transform: scale(1); opacity: .5; } 70%, to { transform: scale(1.14, 1.4); opacity: 0; } }
-@media (max-width: 359px) { body { font-size: 16px; } #words { padding: 0 12px; } .go { padding: 0 20px 0 19px; gap: 8px; } .quiet { padding: 0 11px; } #live { width: 44px; padding: 0; } #live-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@keyframes on { from { transform: scale(1); opacity: .5; } 70%, to { transform: scale(1.1, 1.4); opacity: 0; } }
+/* No room for the word on a narrow one, next to its head. */
+@media (max-width: 359px) { #live { padding: 0 .55em; } #live-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 
-#knows { margin-top: 10px; display: flex; gap: 2px; justify-content: center; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+/* What it knows. If that's more than fits you can push it along, and it fades out where there's more. */
+#knows { margin-top: 10px; display: flex; gap: 2px; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
 #knows::-webkit-scrollbar { display: none; }
+#knows.more { -webkit-mask-image: linear-gradient(90deg, #0000, #000 20px calc(100% - 20px), #0000); mask-image: linear-gradient(90deg, #0000, #000 20px calc(100% - 20px), #0000); padding: 0 12px; }
 .mark { width: 48px; height: 44px; flex: none; border-radius: 14px; display: grid; place-items: center; }
-.mark svg { width: 30px; height: 24px; overflow: visible; } .mark path { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.mark svg { width: 30px; height: 24px; overflow: visible; } .mark path { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: stroke .35s ease; }
+.mark.on path { stroke: var(--bud); transition-duration: .1s; }
+@media (min-width: 1100px) and (min-height: 860px) { .mark { width: 60px; height: 54px; } .mark svg { width: 38px; height: 30px; } }
 
+#body { position: absolute; inset: 0; overflow: clip; pointer-events: none; }
 #body button { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; opacity: 0; z-index: 2; pointer-events: none; }
 #body button:focus-visible { opacity: 1; outline-offset: 0; }
 
-.side #words { align-items: flex-start; justify-content: center; text-align: left; padding: 0 28px 0 8px; }
-.side #do, .side #knows { justify-content: flex-start; }
-.side #line { text-wrap: wrap; }
+/* On its side: the robot has one half and the words have the other. */
+.side #words { top: 0; left: 50%; align-items: flex-start; text-align: left; padding: max(16px, var(--t) + 8px) max(20px, var(--r) + 8px) max(16px, var(--b) + 8px) 12px; }
+.side.bare #words { padding-bottom: 12px; }
+/* Each half has two rows by then, so they're a finger apart without all of that. */
+.side.bare #line.loose:has(.gap) { row-gap: 16px; }
+.side #line { min-height: 0; justify-items: start; }
+/* The first of its lines starts where the words do, and so does what's in a quiet button: they've all got room round them that you can't see. */
+.side #knows { margin-left: -11px; max-width: calc(100% + 11px); } .side #knows.more { margin-left: -23px; max-width: calc(100% + 23px); }
+.side #do { justify-content: flex-start; margin-left: -.95em; width: calc(100% + .95em); }
+.side .go:not(.pair .go), .side .pair { margin-left: .95em; max-width: calc(100% - .95em); }
 
 @media (prefers-reduced-motion: reduce) {
   .go, .quiet, #out, #live { animation: none; transition: none; }
   .gap[data-is="ask"] path, #live::before { animation: none; }
   #live::before { opacity: 0; }
 }
+/* The picture's gone. This is where the robot was. */
+#blank { position: absolute; z-index: 2; padding: 0 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; text-wrap: balance; color: var(--stone); } #blank .quiet { animation: none; }
+/* Its footprints, when it's in another window. */
+#trail { position: absolute; left: 0; z-index: 1; overflow: hidden; pointer-events: none; } #trail svg { display: block; } #trail use { animation: print .5s ease both; }
+@keyframes print { from { opacity: 0; } }
+:root[data-still] #trail use { animation: none; }
+
 @media (forced-colors: active) { .go { border: 2px solid ButtonText; } .gap path { stroke: CanvasText; } }
+
+/* The lights going on or off. The paper takes as long as the room does (DUSK in room.ts), and what's written on it changes over at the one grey that black and white can both be read on. That grey comes a little later on the way down than on the way up. */
+@property --paper { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
+@property --mist { syntax: "<color>"; inherits: true; initial-value: #F4F4F2; }
+@property --line { syntax: "<color>"; inherits: true; initial-value: #E8E8E5; }
+@property --ink { syntax: "<color>"; inherits: true; initial-value: #0B0C0E; }
+@property --stone { syntax: "<color>"; inherits: true; initial-value: #63676E; }
+/* What's behind the list when it's beside the robot. By day its shadow goes a long way over the floor, and nobody wants that under what they're reading. */
+@property --veil { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
+/* A blank in a sentence. In the dark it lies in the light from its eyes, where a hairline would be gone. */
+@property --rule { syntax: "<color>"; inherits: true; initial-value: #E8E8E5; }
+:root { --veil: #FFFFFFBD; --rule: #E8E8E5; } :root[data-look="dark"] { --veil: #0B0C0E00; --rule: #5A5E66; }
+:root.turning { transition: --paper .6s cubic-bezier(.33, 0, .67, 1), --veil .6s cubic-bezier(.33, 0, .67, 1), --rule .6s cubic-bezier(.33, 0, .67, 1), --mist .6s cubic-bezier(.33, 0, .67, 1), --line .6s cubic-bezier(.33, 0, .67, 1), --ink .08s linear var(--over), --stone .08s linear var(--over); --over: .235s; }
+:root.turning[data-look="dark"] { --over: .285s; }
+/* Nothing else may be on its way to a colour while the colours are moving, or it comes in late. */
+.turning :is(.go, .gap path) { transition-property: transform; }
+
+/* ---------------------------------------- the way in */
+#gear, #settings > #back { position: absolute; top: calc(8px + var(--t)); width: 44px; height: 44px; display: grid; place-items: center; border-radius: 999px; }
+#gear { right: calc(8px + var(--r)); z-index: 5; color: var(--stone); }
+#gear svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; transition: transform .7s var(--snap); }
+#gear:active svg { transform: rotate(45deg); }
+#app:not([data-step="home"]) #gear { display: none; }
+#app[data-step="home"] #live { right: calc(60px + var(--r)); }
+
+/* ---------------------------------------- where it all goes. index.ts says how big, and the robot has the rest */
+#settings { position: absolute; inset: 0; z-index: 6; pointer-events: none; font-size: 1.0625rem; line-height: 1.35; }
+#settings > * { pointer-events: auto; }
+#settings > #back { left: calc(8px + var(--l)); z-index: 2; }
+#settings #back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#settings > h1 { position: absolute; z-index: 1; top: calc(8px + var(--t)); left: calc(52px + var(--l)); font: 600 1.0625rem/44px var(--font); letter-spacing: -.016em; }
+#settings h1:focus { outline: none; }
+/* There's no room for it beside the twig. It's still there for whoever's listening. */
+@media (max-width: 21.75em) { #settings > h1 { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+.leaf { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); overflow: hidden auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scroll-padding: 40px 0 24px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; -webkit-mask-image: linear-gradient(#0000, #000 22px); mask-image: linear-gradient(#0000, #000 22px); }
+.leaf.up { animation: up .44s .06s var(--settle) both; } .leaf.in { animation: in .34s var(--settle) both; } .leaf.out { animation: out .34s var(--settle) both; }
+@keyframes up { from { opacity: 0; transform: translateY(22px); } } @keyframes in { from { opacity: 0; transform: translateX(18px); } } @keyframes out { from { opacity: 0; transform: translateX(-18px); } }
+.page { width: var(--in); margin: 0 auto; padding: 24px 20px calc(32px + var(--b)); }
+.leaf header { text-align: center; }
+.leaf h1, .called { font: 600 clamp(1.75rem, var(--big), 2.25rem)/1.16 var(--font); letter-spacing: -.04em; overflow-wrap: anywhere; text-wrap: balance; }
+.called .drawn { width: 1.8em; height: 1.2em; }
+.about { color: var(--stone); margin-top: 4px; text-wrap: balance; } .about span { display: inline-block; }
+.wide .page { margin: 0; min-height: 100%; display: flex; flex-direction: column; justify-content: center; padding: calc(28px + var(--t)) 28px calc(28px + var(--b)) 8px; }
+.wide .leaf header { text-align: left; }
+.wide .leaf { background: linear-gradient(90deg, #0000, var(--veil) 40px); }
+
+/* ---------------------------------------- the rows */
+.group { margin-top: 34px; }
+header + .group { margin-top: 20px; }
+.group h2 { font: 500 .9375rem/1.3 var(--font); letter-spacing: -.008em; color: var(--stone); margin-bottom: 4px; }
+.row { position: relative; display: flex; align-items: center; gap: 4px 14px; width: 100%; min-height: 56px; padding: 9px 0; text-align: left; }
+.row[hidden] { display: none; }
+.row:not([hidden]) ~ .row::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--line); }
+.what { flex: 1 1 0; min-width: 0; } .what > * { display: block; } .what > small { font-size: .9375rem; line-height: 1.32; color: var(--stone); margin-top: 1px; text-wrap: pretty; }
+.name, .leaf li { overflow-wrap: break-word; text-wrap: pretty; }
+.value { flex: none; max-width: 66%; color: var(--stone); text-align: right; font-variant-numeric: tabular-nums; }
+.value:empty { display: none; }
+.to { flex: none; width: 20px; height: 20px; margin: 0 -5px 0 -8px; fill: none; stroke: var(--stone); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.out.to { margin-right: -3px; }
+button.row::after { content: ""; position: absolute; z-index: -1; inset: 1px -12px 0; border-radius: 14px; background: var(--mist); opacity: 0; transition: opacity .2s; }
+button.row:active::after { opacity: 1; transition-duration: 0s; }
+@media (hover: hover) { button.row:hover::after { opacity: 1; } #gear:hover { color: var(--ink); } #back:hover { background: var(--mist); } }
+/* The ring goes round all of it, with room for the words. */
+.wide button.row::after { inset: 1px -8px 0; }
+.row:focus-visible { outline: none; } .row:focus-visible::after { opacity: 1; background: none; outline: 2px solid var(--ink); outline-offset: -2px; transition: none; }
+.foot { display: block; width: auto; height: 32px; } .value:has(.foot) { margin: -4px 4px -4px 0; }
+
+/* Letters twice the size, or a page that's zoomed right in: how it is goes under what it's called. */
+@media (max-width: 16em) { .row { flex-wrap: wrap; } .what { flex-basis: 60%; } .value:not(:has(.switch, .foot)) { order: 1; flex-basis: 100%; max-width: 100%; margin-top: -4px; text-align: left; } }
+
+/* On is on the right, big and filled in. Off is on the left, small and only an outline. */
+.switch { display: block; position: relative; width: 48px; height: 28px; border-radius: 99px; box-shadow: inset 0 0 0 2px var(--stone); transition: background-color .2s, box-shadow .2s; }
+.switch i { position: absolute; left: 4px; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--stone); transform: scale(.66); transition: transform .34s var(--settle), background-color .2s; }
+[aria-checked="true"] > .value > .switch { background: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+[aria-checked="true"] > .value > .switch i { background: var(--paper); transform: translateX(20px); }
+.turning .switch, .turning .switch i { transition-property: transform; }
+
+/* One out of three. */
+.choice { position: relative; display: flex; flex-wrap: wrap; margin-top: 8px; padding: 4px; border-radius: 28px; background: var(--mist); }
+.choice button { position: relative; flex: 1 1 auto; min-height: 44px; padding: 6px 12px; border-radius: 24px; font-weight: 500; font-size: 1rem; }
+.choice button[aria-checked="true"] { color: var(--paper); }
+.choice button:focus-visible { outline-offset: 2px; }
+.thumb { position: absolute; left: 0; top: 0; border-radius: 24px; background: var(--ink); transition: transform .4s var(--settle), width .4s var(--settle); }
+
+.leaf .line { font-size: .9375rem; color: var(--stone); margin-top: 10px; text-wrap: pretty; }
+.press { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 6px; margin-top: 26px; font-size: 1.0625rem; } .press[hidden] { display: none; }
+.press .go, .press .quiet { height: auto; min-height: 52px; animation: none; }
+.press [aria-disabled] { color: var(--stone); }
+.wide .press { justify-content: flex-start; }
+.leaf footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; margin-top: 34px; font-size: .875rem; color: var(--stone); }
+/* Their logo the way they made it, and nothing nearer to it than its mark is high. */
+.by { display: flex; flex-wrap: wrap; align-items: center; column-gap: .95em; } .by a { display: block; padding: 16px 0; color: var(--ink); } .by svg { display: block; width: auto; height: .9em; overflow: visible; }
+
+/* ---------------------------------------- the pages further in */
+.type { max-width: 320px; margin: 16px auto 0; } .type input { display: block; width: 100%; font: 600 clamp(1.75rem, var(--big), 2.25rem)/1.4 var(--font); letter-spacing: -.04em; text-align: center; color: inherit; background: none; border: 0; border-bottom: 2px solid var(--ink); border-radius: 0; padding: 2px 0 4px; outline: 0; user-select: text; -webkit-user-select: text; } .type input::selection { background: color-mix(in srgb, var(--ink) 16%, transparent); color: var(--ink); }
+.wide .type { margin-left: 0; } .wide .type input { text-align: left; }
+.leaf ol, .leaf ul { list-style: none; padding: 0; counter-reset: n; } .leaf ol { margin-top: 18px; }
+.leaf li { position: relative; padding: 15px 0; } .leaf li .go { display: flex; height: 44px; margin: 10px 0 3px; animation: none; } .leaf .goes { margin-top: 14px; } .leaf .goes li { padding: 11px 0; } .leaf li[hidden] { display: none; } .leaf li + li { border-top: 1px solid var(--line); }
+.leaf ol li { padding-left: 34px; counter-increment: n; } .leaf ol li::before { content: counter(n); position: absolute; left: 2px; color: var(--stone); font-variant-numeric: tabular-nums; }
+.said { white-space: nowrap; } .said .drawn { width: 2.5em; height: 1em; vertical-align: -.16em; } .said path { vector-effect: non-scaling-stroke; stroke-width: 1.9px; }
+.drawn { flex: none; width: 34px; height: 27px; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+.press.gone { justify-content: space-between; margin-top: 14px; } .press.gone .line { margin: 0; }
+.feet { display: block; width: min(62%, 220px); height: auto; margin: 22px auto 6px; } .wide .feet { margin-left: 0; }
+
+/* How far it's got. */
+.bar { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; } [aria-busy] > .bar { display: block; }
+.bar i { display: block; height: 100%; border-radius: 3px; background: var(--ink); transform: scaleX(var(--done, 0)); transform-origin: left; transition: transform .25s linear; }
+
+:root[data-still] :is(.leaf, .go, .quiet, #out, #live, #live::before, .gap path) { animation: none; } :root[data-still] #live::before { opacity: 0; }
+:root[data-still] :is(#gear svg, .thumb, .switch, .switch i, .go, .quiet) { transition: none; }
+@media (forced-colors: active) { .switch, .choice { border: 1px solid CanvasText; } [aria-checked="true"] > .value > .switch i, .thumb { background: Highlight; forced-color-adjust: none; } .choice button[aria-checked="true"] { color: HighlightText; forced-color-adjust: none; } .drawn { stroke: CanvasText; } }

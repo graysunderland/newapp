@@ -11,6 +11,13 @@ The site and the app
   Geist, the typeface, SIL Open Font License 1.1. We opened up some letter pairs in headlines
   MediaPipe Tasks 1.5.0 and its Pose Landmarker (lite), by Google, Apache 2.0. It finds
   where your arms and legs are. We changed it: it doesn't send reports any more
+  speech_embedding, by Google, Apache 2.0. It says what a sound was like, and that's how
+  your robot tells whether you've said something to it before. We changed it: it's
+  smaller, and code of our own runs it
+  Speech Commands, by Google, and the Multilingual Spoken Words Corpus, by MLCommons,
+  both CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). People saying words, and
+  from them we worked out which of that network's numbers change when the word does.
+  There are no recordings in the app
 
 
 How people really move

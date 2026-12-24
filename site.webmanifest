@@ -2,18 +2,47 @@
   "id": "play/",
   "name": "Twig",
   "short_name": "Twig",
-  "description": "A small robot you raise and teach. A free game.",
-  "lang": "en-GB",
+  "description": "A small robot you raise. It’s free, and it learns only from you.",
+  "lang": "en-US",
+  "dir": "ltr",
   "start_url": "play/",
-  "scope": "./",
+  "scope": "play/",
   "display": "standalone",
-  "orientation": "portrait",
+  "launch_handler": { "client_mode": "focus-existing" },
   "background_color": "#FFFFFF",
   "theme_color": "#FFFFFF",
-  "categories": ["games", "education"],
+  "color_scheme_dark": { "background_color": "#0B0C0E", "theme_color": "#0B0C0E" },
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-one-colour-512.png", "sizes": "512x512", "type": "image/png", "purpose": "monochrome" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Teach it something",
+      "short_name": "Teach it",
+      "url": "play/#teach",
+      "icons": [{ "src": "teach-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Talk to it",
+      "url": "play/#talk",
+      "icons": [{ "src": "talk-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "play/",
+      "accept": { "application/x-twig": [".twig"] },
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }],
+      "launch_type": "single-client"
+    }
+  ],
+  "share_target": {
+    "action": "play/",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "files": [{ "name": "copy", "accept": ["application/octet-stream", "application/x-twig", ".twig"] }] }
+  }
 }

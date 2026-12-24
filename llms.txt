@@ -2,19 +2,20 @@
 
 > Raise a robot. Twig is a small robot that lives on your phone. It starts with nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it.
 
-Twig is a free game. It plays in your browser, with no account. An Android app is on its way.
+Twig is a free app. It runs in your browser, with no account. An Android app is on its way.
 
 - You say its name out loud, or type it.
 - You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
-- It practises on your phone, in a small world with real weight and real falls, until it can do the move and stay on its feet. It ends up doing it its own way.
+- It practises on your phone, in a model of its own body that has weight and can fall over, and keeps whatever keeps it on its feet. It ends up doing the move its own way.
 - You pick the signal: a word, a clap, a whistle or a pat on the head. “When you whistle, it does your wave.”
-- Everything it learns stays on your phone. Nothing is sent anywhere.
+- The moment it has a name it’s born, and its own footprint comes up on the soles of its feet. It’s made from the newest block on Solana and a number only your phone knows, so no two Twigs have the same one.
+- Everything it learns stays on your phone, and you can keep a copy of all of it in one small file. The only thing it ever asks the internet is what the newest block on Solana is, once, when it’s born.
 - It works without a camera or a microphone too.
 
 The real one:
 
-- We’re planning a real robot that wakes up knowing what you taught yours. The first real ones are planned for Q3 2027. Preorder is coming soon.
-- It hasn’t been built yet, and nothing is for sale.
+- We’re planning a real one, 30 cm tall, for the robot you’ve raised to move into. The first ten are planned for Q3 2027, and we’ll lend them to homes to try.
+- Nobody’s built one yet, and you can’t buy one. It’s only a plan, so it might change, or not happen at all. Preorders open once we know we can send it.
 
 What it can’t do:
 
@@ -22,9 +23,38 @@ What it can’t do:
 - It can’t run a real robot yet.
 - There is no Twig coin and there are no prizes.
 
-## Pages
+## Raise one
 
+- [Start here](https://graysunderland.github.io/newapp/docs/): What Twig is, on one screen.
+- [Raise one](https://graysunderland.github.io/newapp/docs/raise/): The first five minutes, with a camera and a microphone or without.
+- [What it learns](https://graysunderland.github.io/newapp/docs/learns/): How you teach it, what it can learn today, and what it can’t yet.
+- [Talk to it](https://graysunderland.github.io/newapp/docs/talk/): What it says back, and why it never makes anything up.
+- [What it remembers](https://graysunderland.github.io/newapp/docs/memory/): Where every lesson lives, keeping a copy, and a new phone.
+- [Settings](https://graysunderland.github.io/newapp/docs/settings/): What each one does.
+
+## The real one
+
+- [The real one](https://graysunderland.github.io/newapp/docs/real/): How big it’ll be, and the price and date we’re planning.
+- [How it gets made](https://graysunderland.github.io/newapp/docs/making/): From the first one on a desk to the first thousand.
+
+## Under the hood
+
+- [How it works](https://graysunderland.github.io/newapp/docs/how-it-works/): From the camera to its brain, with real numbers, and how to check them.
+- [Twig and Solana](https://graysunderland.github.io/newapp/docs/solana/): Born on a block, by a recipe anybody can repeat.
+- [Safety](https://graysunderland.github.io/newapp/docs/safety/): Children, the camera, the battery, and how to report something.
+
+## The company
+
+- [Why now](https://graysunderland.github.io/newapp/docs/why/): What’s changed, who tried before, and who’s selling one today.
+- [How it makes money](https://graysunderland.github.io/newapp/docs/business/): One robot, one price, no subscription.
+- [The plan](https://graysunderland.github.io/newapp/docs/plan/): The dates, and what each step has to prove before the next one starts.
+- [What’s real today](https://graysunderland.github.io/newapp/docs/today/): What works now, what works in a simulator, and what doesn’t exist yet.
+- [What could go wrong](https://graysunderland.github.io/newapp/docs/risks/): What could stop Twig, worst first, and what we’d do about it.
+- [Questions](https://graysunderland.github.io/newapp/docs/questions/): Short answers, and how to get in touch.
+
+## The rest
+
+- [Every page of the docs as plain text](https://graysunderland.github.io/newapp/llms-full.txt): one file, for a machine to read
 - [Play](https://graysunderland.github.io/newapp/play/): raise one
-- [How it learns](https://graysunderland.github.io/newapp/how/): what goes on when you teach it something
 - [Privacy](https://graysunderland.github.io/newapp/privacy/): the camera, the microphone, and what stays on your phone
 - [Terms](https://graysunderland.github.io/newapp/terms/): the small print, in normal print

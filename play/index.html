@@ -3,18 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<meta name="color-scheme" content="only light">
+<meta name="color-scheme" content="light dark">
+<!-- How big they like their letters is up to them. -->
+<meta name="text-scale" content="scale">
 <title>Play Twig: raise a robot</title>
-<meta name="description" content="A small robot is asleep on your floor. Wake it, name it, and show it how you say hello. It learns on your phone, and nothing it sees or hears is sent anywhere.">
-<!-- It has nobody to talk to. The page can only fetch its own files, and there's nothing to send. -->
-<meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta name="description" content="A small robot is asleep on your floor. Wake it, name it, show it how you say hello, and talk to it. It learns on your phone, and nothing it sees or hears is sent anywhere.">
+<!-- The page can only fetch its own files. There's one question it asks out loud, when a robot's born: what's the newest block on Solana? These are the two addresses it asks, and apps/raise/src/lock.ts lets nothing else through to them. -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data: https://api.mainnet-beta.solana.com https://solana-rpc.publicnode.com; form-action 'none'; object-src 'none'; frame-src 'none'">
 <script>
 /* A link from before this app has a whole brain after the #, and opens in the app it was made for. */
 if (location.hash.length > 40 && !location.hash.startsWith('#s.')) location.replace('./old/' + location.hash)
 </script>
 <link rel="canonical" href="https://graysunderland.github.io/newapp/play/">
 <meta name="robots" content="max-image-preview:large">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B0C0E">
+<script>(function early(paper, ink) {
+  const d = document, r2 = d.documentElement, night = matchMedia("(prefers-color-scheme: dark)"), K = "twig.look";
+  let mine = "";
+  const kept2 = () => {
+    try {
+      const k = localStorage.getItem(K);
+      return k === "light" || k === "dark" ? k : "";
+    } catch {
+      return mine;
+    }
+  };
+  const say = () => {
+    const on = r2.dataset.look === "dark", to = kept2() || "auto";
+    d.querySelectorAll("meta[name=theme-color]").forEach((m) => {
+      m.content = on ? ink : paper;
+    });
+    d.querySelectorAll("#look input").forEach((b) => {
+      b.checked = b.value === to;
+    });
+  };
+  let off;
+  const turn = () => {
+    const to = kept2() || (night.matches ? "dark" : "light"), was = r2.dataset.look;
+    if (was !== to) {
+      if (was) {
+        r2.classList.add("turning");
+        clearTimeout(off);
+        off = setTimeout(() => r2.classList.remove("turning"), 700);
+      }
+      r2.dataset.look = to;
+      d.dispatchEvent(new Event("look"));
+    }
+    say();
+  };
+  turn();
+  d.addEventListener("DOMContentLoaded", say);
+  d.addEventListener("change", (e) => {
+    const b = e.target;
+    if (b.name !== "look") return;
+    mine = b.value === "auto" ? "" : b.value;
+    try {
+      if (mine) localStorage.setItem(K, mine);
+      else localStorage.removeItem(K);
+    } catch {
+    }
+    turn();
+  });
+  night.addEventListener("change", turn);
+  addEventListener("storage", (e) => {
+    if (e.key === K) turn();
+  });
+  if (!("popover" in HTMLElement.prototype)) d.addEventListener("click", (e) => {
+    const m = d.getElementById("menu"), t = e.target, b = t.closest("#more");
+    if (m && (b || !t.closest("#menu"))) d.getElementById("more").setAttribute("aria-expanded", String(b ? m.classList.toggle("shown") : (m.classList.remove("shown"), false)));
+  });
+})("#FFFFFF","#0B0C0E")</script>
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -24,7 +83,7 @@ if (location.hash.length > 40 && !location.hash.startsWith('#s.')) location.repl
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://graysunderland.github.io/newapp/play/">
 <meta property="og:title" content="Play Twig: raise a robot">
-<meta property="og:description" content="A small robot is asleep on your floor. Wake it, name it, and show it how you say hello. It learns on your phone, and nothing it sees or hears is sent anywhere.">
+<meta property="og:description" content="A small robot is asleep on your floor. Wake it, name it, show it how you say hello, and talk to it. It learns on your phone, and nothing it sees or hears is sent anywhere.">
 <meta property="og:image" content="https://graysunderland.github.io/newapp/og-play.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -32,29 +91,30 @@ if (location.hash.length > 40 && !location.hash.startsWith('#s.')) location.repl
 <meta property="og:image:alt" content="The words Raise yours, next to a small white robot pointing at itself.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Play Twig: raise a robot">
-<meta name="twitter:description" content="A small robot is asleep on your floor. Wake it, name it, and show it how you say hello. It learns on your phone, and nothing it sees or hears is sent anywhere.">
+<meta name="twitter:description" content="A small robot is asleep on your floor. Wake it, name it, show it how you say hello, and talk to it. It learns on your phone, and nothing it sees or hears is sent anywhere.">
 <meta name="twitter:image" content="https://graysunderland.github.io/newapp/og-play.png">
 <meta name="twitter:image:alt" content="The words Raise yours, next to a small white robot pointing at itself.">
-<link rel="preload" href="../play/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../play/style.css">
+<!-- What the app is made of, by fingerprint. Filled in when the site is built: public/stamp.mjs. -->
+<script type="application/json" id="files">{"made":"5fed91fc4a","files":[["app.js","ca817be6f00d9398e21671ce2937beca07c18389f375233a43663d69a76142de",793079,279617,0],["ear/ear.wasm","7c442afab693a4f95adf898eef126ce7c06aa601a47469a7e7e578f9a614f9c9",18053,6879,0],["ear/net.bin","eff4117bcc4b321184f5c33809b349442f6f4cba22dc37fc935ddc45e0d07745",350808,323934,0],["fonts/Geist-more.woff2","ba50d5fe9d1f76b29087e909f35dc825f68b17bda65a3811f321e791113aac39",42060,42093,0],["fonts/Geist.woff2","2978b98fc0b594dcdd01879ec2abb9c83ea38b924d28ad6c0671db61a6c6a83b",29208,29234,0],["hear.worker.js","2025913c6d3612438b66d38e870bdb23de7163a34e8d8cdbba2de7821d83a1ca",17117,8475,0],["mic.worker.js","e5e5c8f440e0dd18c892dabbe83f49064665025bc3b76a219abf161233970b18",314,240,0],["practise.worker.js","ebf61cd1efee331cf6d3dcc62e1c29b951a8e88a532640b45aef3ba97b9068c6",103998,71095,0],["still-dark.webp","e39afdcba759a2a17cf064cce11842aaa9103c54a0b70191980e17e714df1f80",16936,16012,0],["still.webp","d4b9af5085d3df4c7e0cb798d724db1eddc9eaa8db5cd98c2dfad529d3a411c9",15706,14331,0],["style.css","70df17248a664cee7030b273a5087b6719a313cc1e1a3b036cbd2e44dea82adc",28349,8065,0],["tracker/pose_lite.task","59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",5777746,4971496,1],["tracker/vision_wasm_internal.js","67b4ad679449712b3711f2979a580f893980e05e6ccec74c89149094387ed8b4",345233,83769,1],["tracker/vision_wasm_internal.wasm","19a52123f13011bc106556d5c40f5deda922e01220ebb9acca9b2c7292bd0122",13793926,3845823,1],["watch.worker.js","1c4f60795c86ed44db11d3a0158b32bba9400f5d5d949863a9a52595e09eacc0",169205,52122,1]]}</script>
+<link rel="preload" href="../play/fonts/Geist.woff2?v=2978b98fc0" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../play/style.css?v=70df17248a">
 <style>
-/* Where the words are going to be, so they're there from the first paint. The same sums as layout() in apps/raise/src/page.ts. */
-:root { --big: min(36px, 8.3vw); --under: 34px; }
-@media (max-width: 339px) { :root { --big: 27px; } }
-@media (min-width: 600px) { :root { --big: min(46px, 30px + (100vw - 600px) * .03, 5.6vh); } }
-@media (max-height: 740px) { :root { --under: 20px; } }
-@media (max-height: 640px) { :root { --under: 10px; } }
-#words { left: var(--l); right: var(--r); bottom: var(--b); height: calc(var(--big) * 2.48 + 96px + var(--under)); }
-@media (min-aspect-ratio: 6/5) and (max-height: 599px) { :root { --big: clamp(24px, 8.5vh, 38px); } #words { left: 50%; top: var(--t); height: auto; align-items: flex-start; justify-content: center; text-align: left; padding: 0 28px 0 8px; } }
-#first { position: absolute; z-index: 5; left: 0; right: 0; bottom: calc(6px + env(safe-area-inset-bottom, 0px)); margin: auto; width: max-content; padding: 12px 16px; font-size: 15px; color: var(--stone); text-decoration: none; border-radius: 999px; }
+#first { display: grid; place-items: center; min-height: 44px; padding: 0 16px; margin-bottom: -6px; font-size: .9em; color: var(--stone); text-decoration: none; }
 #first:hover { color: var(--ink); }
-#app:not([data-step="asleep"]) ~ #first { display: none; }
+.side #first { margin-left: -16px; }
+#app:not([data-step="asleep"]) #first { display: none; }
+</style>
+<style>
+/* A picture of it asleep, for before the app's here. The script under the app gives it the part of the page the robot's going to have. */
+#still { position: absolute; z-index: 1; width: 0; height: 0; overflow: visible; pointer-events: none; transition: opacity .3s ease; }
+[data-step="off"] #line { text-wrap: balance; }
 </style>
 </head>
 <body>
 <!--app-->
 <main id="app" data-step="start">
   <canvas id="gl" aria-hidden="true"></canvas>
+  <svg id="still" viewBox="0 -15 640 815" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg>
   <div id="robot" role="button" tabindex="0" aria-label="Wake it up"></div>
   <div id="body" role="group" aria-label="Its body. Pick a part, then move it with the arrow keys." hidden></div>
   <canvas id="ink" aria-hidden="true"></canvas>
@@ -65,18 +125,75 @@ if (location.hash.length > 40 && !location.hash.startsWith('#s.')) location.repl
     <p id="hint">Touch it.</p>
     <div id="do"></div>
     <div id="knows" hidden></div>
+    <a id="first" href="./old/" hidden>Your first robot’s here</a>
   </section>
-  <p id="tell" class="sr" aria-live="polite" role="status">A small robot is asleep on the floor. It knows nothing yet. You give it a name, show it how you say hello, and it practises until it can do it like you.</p>
+  <p id="tell" class="sr" aria-live="polite" role="status">A small robot is asleep on the floor. It knows nothing yet. You give it a name, show it how you say hello, and it practises until it can do it like you. Then you can talk to it.</p>
 </main>
 <!--/app-->
-<a id="first" href="./old/" hidden>Your first robot’s here</a>
 <script>
 /* Somebody who played before this app: their robot is where they left it, one press away. */
 try { const s = JSON.parse(localStorage.getItem('twig.save')); if (s && (s.met || s.from || (s.kept || []).length)) document.getElementById('first').hidden = false } catch { /* nobody's played here */ }
 /* And if you've named one here, it's asleep by name from the start. */
 try { const n = JSON.parse(localStorage.getItem('twig.spelt')); if (n) document.querySelector('#line .run').textContent = n + '’s asleep.' } catch { /* it hasn't got a name yet */ }
 </script>
-<noscript><style>#gl, #ink, #robot { display: none; }</style><p style="position: absolute; left: 24px; right: 24px; top: 40%; text-align: center">It needs JavaScript to wake up. Turn it on, or <a href="../">have a look round first</a>.</p></noscript>
-<script type="module" src="../play/app.js"></script>
+<script>
+/* Until the app's here there's a picture of it, for somebody who hasn't got one yet. One you've named on the front page counts, because it may have its own feet by now. If the app can't come, there's a plain line and a way on. The oldest browser there is has to be able to read this, so it's written the old way. */
+(function (d, w) {
+  function by(id) { return d.getElementById(id) }
+  var app = by('app'), still = by('still'), over = false, known = false, svg = 'http://www.w3.org/2000/svg'
+  function early() { return !over && app.getAttribute('data-step') === 'start' }
+  try { known = !!(JSON.parse(localStorage.getItem('twig.spelt')) || localStorage.getItem('twig.name') || localStorage.getItem('twig.start')) } catch (e) { /* nothing's kept here */ }
+  /* The same part of the page that layout() in page.ts gives the robot, for the picture and for your finger. On its side the words are next to it from the start. */
+  function put() {
+    var a = app.getBoundingClientRect(), W = a.width, H = a.height, side = W > 1.2 * H && H < 600 && W > 479, css = still.style, l, t, right, low, s
+    function at(n, v) { css[n] = v; return still.getBoundingClientRect()[n] - a[n] }
+    if (over || early()) app.className = side ? 'side' : ''
+    right = side ? W / 2 - 8 : at('left', 'calc(100% - max(var(--edge), var(--r) + 8px))'); low = side ? at('top', 'calc(100% - max(12px, var(--b)))') : H - by('words').offsetHeight - Math.max(8, Math.min(28, H * .02)); l = at('left', 'max(var(--edge), var(--l) + 8px)'); t = at('top', 'max(16px, var(--t) + 8px)')
+    css.width = Math.max(0, right - l) + 'px'; css.height = Math.max(0, low - t) + 'px'; if (early()) { s = by('robot').style; s.left = css.left; s.top = css.top; s.width = css.width; s.height = css.height } // You can touch it from the first moment as well.
+  }
+  function show() {
+    if (still.firstChild) return; var i = d.createElementNS(svg, 'image'), at = { x: -269, y: 64, width: 1357, height: 976 }, k; for (k in at) i.setAttribute(k, at[k])
+    i.setAttributeNS('http://www.w3.org/1999/xlink', 'href', d.documentElement.getAttribute('data-look') === 'dark' ? './still-dark.webp' : './still.webp'); still.style.opacity = ''; still.appendChild(i)
+  }
+  function sorry(line, hint, word, press) {
+    if (over) return; over = true; app.setAttribute('data-step', 'off'); by('robot').style.display = 'none'; by('line').textContent = line; by('hint').textContent = hint; by('tell').textContent = line + ' ' + hint
+    var b = d.createElement('button'); b.type = 'button'; b.className = 'go'; b.textContent = word; b.onclick = press; by('do').appendChild(b); show(); put()
+  }
+  function again() { location.reload() }
+  function round() { location.href = '../' }
+  w.twigFirst = { touched: false, show: show }
+  w.twigOld = function () { sorry('This browser’s too old for me.', 'Try a newer one, or another phone.', 'Have a look round', round) }
+  put(); if (!known) show(); w.addEventListener('resize', function () { if (early() || still.firstChild) put() })
+  function touch(e) { if (!early() || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return; w.twigFirst.touched = true; by('hint').textContent = 'One moment.' }
+  by('robot').addEventListener('click', touch); by('robot').addEventListener('keydown', touch)
+  setTimeout(function () { if (early()) by('hint').textContent = 'Still on my way. The internet’s slow.' }, 9000)
+  /* It didn't arrive, or this browser can't make sense of it, or something in it went wrong before it was even awake. */
+  function ours(s) { return /\/app\.js/.test(String(s)) }
+  function broke(e, where) { if (!early() || !ours(where)) return; if (e && e.name === 'SyntaxError') w.twigOld(); else sorry('I can’t wake up.', 'Something went wrong. Nothing I know is lost.', 'Try again', again) }
+  w.addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') { if (early() && ours(e.target.src)) sorry('I can’t get here.', 'The internet’s gone, or it’s very slow.', 'Try again', again) } else broke(e.error, e.filename) }, true)
+  w.addEventListener('unhandledrejection', function (e) { broke(e.reason, e.reason && e.reason.stack) })
+})(document, window)
+</script>
+<noscript>
+<style>
+#app { display: none; }
+#plain { position: fixed; top: 0; right: 0; bottom: 0; left: 0; overflow: auto; display: flex; flex-direction: column; align-items: center; text-align: center; padding: calc(14px + var(--t)) 20px calc(34px + var(--b)); }
+#plain svg { flex: 1 1 200px; min-height: 160px; width: 100%; overflow: visible; }
+#plain h1 { font: 600 min(44px, 8.3vw)/1.24 var(--font); letter-spacing: -.04em; text-wrap: balance; margin-top: 14px; }
+#plain p { color: var(--stone); margin: 6px 0 14px; }
+#plain a { flex: none; text-decoration: none; }
+#plain .night { display: none; }
+@media (prefers-color-scheme: dark) { #plain .night { display: inline; } #plain .day { display: none; } }
+@media (min-aspect-ratio: 6/5) and (max-height: 599px) { #plain { display: block; text-align: left; padding: 22vh 20px 20px 52vw; } #plain svg { position: absolute; z-index: -1; left: 8px; top: 8px; width: 48vw; height: calc(100vh - 16px); } #plain h1 { margin-top: 0; font-size: clamp(24px, 8.5vh, 38px); } }
+</style>
+<div id="plain">
+<svg viewBox="0 -15 640 815" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><image class="day" href="../play/still.webp?v=d4b9af5085" x="-269" y="64" width="1357" height="976"/><image class="night" href="../play/still-dark.webp?v=e39afdcba7" x="-269" y="64" width="1357" height="976"/></svg>
+<h1>I need JavaScript to wake up.</h1>
+<p>Turn it on, then load me again.</p>
+<a class="go" href="../">Have a look round</a>
+</div>
+</noscript>
+<script type="module" src="../play/app.js?v=ca817be6f0"></script>
+<script nomodule>twigOld()</script>
 </body>
 </html>

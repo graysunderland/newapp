@@ -3,5 +3,9 @@
   "framework": null,
   "buildCommand": "node address.mjs",
   "outputDirectory": "site",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/how", "destination": "/docs/learns/", "permanent": true },
+    { "source": "/how/", "destination": "/docs/learns/", "permanent": true }
+  ]
 }
