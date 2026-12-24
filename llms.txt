@@ -6,10 +6,10 @@ Twig is a free app. It runs in your browser, with no account. An Android app is 
 
 - You say its name out loud, or type it.
 - You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
-- It practises on your phone, in a model of its own body that has weight and can fall over, and keeps whatever keeps it on its feet. It ends up doing the move its own way.
+- It practices on your phone, in a model of its own body that has weight and can fall over, and keeps whatever keeps it on its feet. It ends up doing the move its own way.
 - You pick the signal: a word, a clap, a whistle or a pat on the head. “When you whistle, it does your wave.”
 - The moment it has a name it’s born, and its own footprint comes up on the soles of its feet. It’s made from the newest block on Solana and a number only your phone knows, so no two Twigs have the same one.
-- Everything it learns stays on your phone, and you can keep a copy of all of it in one small file. The only thing it ever asks the internet is what the newest block on Solana is, once, when it’s born.
+- Everything it learns stays on your phone, and you can keep a copy of all of it in one small file. When you name it, your phone asks a Solana server for the newest block. The question’s the same for everybody, and that server sees your internet address, the way any website does.
 - It works without a camera or a microphone too.
 
 The real one:

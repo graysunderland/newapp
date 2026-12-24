@@ -4,7 +4,7 @@ https://graysunderland.github.io/newapp/docs/
 
 Twig is a small robot you raise. It wakes up on your phone knowing nothing, and everything it knows after that comes from you.
 
-Show it how you wave. It copies you, and it usually falls over. Then it practises until it mostly stays up, and now it has a wave of its own that came from yours.
+Show it how you wave. It copies you, and it usually falls over. Then it practices until it mostly stays up, and now it has a wave of its own that came from yours.
 
 Say something to it, and it asks what it should say back. Next time, it knows.
 
@@ -44,7 +44,7 @@ A tablet or a computer works too. Turn the sound up, because it talks. On an iPh
 2. Give it a name. Press “Say it” and say one, or press “Type it”.
 3. Now it’s born. It sits down to look at its feet, and a footprint (https://graysunderland.github.io/newapp/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
-5. It has a go, and probably falls over. Then it practises, for about twelve seconds at most, and shows you its own version.
+5. It has a go, and probably falls over. Then it practices, for about twelve seconds at most, and shows you its own version.
 6. Press “Something new”, then “Show”, and do something else. It asks when to do this one. Pat its head, and that’s when.
 7. Press “Something new”, then “Talk”, and say good morning. It doesn’t know that, so it asks what to say back. Tell it, then say good morning again.
 
@@ -78,13 +78,13 @@ https://graysunderland.github.io/newapp/docs/learns/
 
 # What it learns
 
-You show it something once. It copies you, practises until its own body can mostly do it, and from then on it does it when you said.
+You show it something once. It copies you, practices until its own body can mostly do it, and from then on it does it when you said.
 
 [Picture. What happens to a move you show it. Four pictures in a row. First a person, drawn in a few lines, waving. Then a small white robot having its first go at the same wave, and tipping over. Then a faint crowd of the same robot, all having a go at once, most of them falling. Last, the robot standing up straight and waving, with the wave drawn in green because it’s learned it.]
 
 You, its first go, its practice, and what it ends up with.
 
-## It practises
+## It practices
 
 Its first go is a plain copy of you, and it often ends on the floor. Its head is big and its legs are short, so what works for you doesn’t work for it.
 
@@ -176,7 +176,7 @@ It remembers everything you’ve taught it, on the phone you taught it on. Nobod
 
 ## What it keeps
 
-Every lesson: what you showed it, how it does it now, and when it’s meant to. There’s room for hundreds. Its name, its colour, its footprint and its birthday are in there too.
+Every lesson: what you showed it, how it does it now, and when it’s meant to. There’s room for hundreds. Its name, its color, its footprint and its birthday are in there too.
 
 It’s all in the browser you raised it in, and it saves by itself. We can’t look at it, and we can’t get it back for you.
 
@@ -398,7 +398,7 @@ https://graysunderland.github.io/newapp/docs/how-it-works/
 
 # How it works
 
-You do a move once. Your phone fits it to a small robot’s body, then practises it in a model that can fall over.
+You do a move once. Your phone fits it to a small robot’s body, then practices it in a model that can fall over.
 
 ## The camera
 
@@ -427,7 +427,7 @@ We gave it 48 recorded moves.
 | Stayed up nine times in ten | 14 before practice, 32 after |
 | Fell every time | 30 before practice, 1 after |
 
-They took 704 to 3,408 goes, and 0.5 to 7 seconds each in Node, on one core of a 2.1 GHz server. Nobody’s timed it on a phone yet. The falls on the front page come from a longer run, of 4,380.
+They took 704 to 3,408 tries, and 0.5 to 7 seconds each in Node, on one core of a 2.1 GHz server. Nobody’s timed it on a phone yet. The falls on the front page come from a longer run, of 4,380.
 
 What it keeps is the orders for its motors, and they go through the physics again every time. We pick two of the goes you see: the first fall, and the good one that comes after any fall.
 
@@ -472,7 +472,7 @@ Your phone asks PublicNode, who run a public Solana server, for getLatestBlockha
 2. Add the block’s hash, turned from base58 back into its 32 bytes. If there was no block, add nothing.
 3. Add the phone’s 16 bytes.
 4. Take the SHA-256 of all that. This is its seed.
-5. Divide the seed’s last byte by seven. What’s left over picks its colour, unless you’ve picked one.
+5. Divide the seed’s last byte by seven. What’s left over picks its color, unless you’ve picked one.
 6. The seed’s first 16 bytes start sfc32, a small random number generator. Its numbers pick one of six kinds of pattern and draw it, again if any of it’s too thin for rubber.
 
 The last two are in born.js, which is the app’s own code and needs nothing else. Here are all six, for a robot we raised at 14:07 UTC on 24 December 2026. It was born on block 485,425,650 (https://explorer.solana.com/block/485425650). Paste them into the console on this page.
@@ -606,8 +606,8 @@ They come out of the box knowing what a factory put in them. In studies that lef
 ## What’s changed
 
 - Walking’s got cheap. Microduck is 25 cm tall and costs $399 (https://pollen-robotics.com/microduck/). Sony’s first robot dog was $2,500 (https://en.wikipedia.org/wiki/AIBO) in 1999.
-- Microduck learned to walk in a simulator (https://pollen-robotics.com/microduck/). So a walk can be practised before there’s a robot to put it in.
-- A phone can watch you move, and then practise the move in a body of its own. Ours does (https://graysunderland.github.io/newapp/docs/how-it-works/).
+- Microduck learned to walk in a simulator (https://pollen-robotics.com/microduck/). So a walk can be practiced before there’s a robot to put it in.
+- A phone can watch you move, and then practice the move in a body of its own. Ours does (https://graysunderland.github.io/newapp/docs/how-it-works/).
 
 ## Who tried before
 
@@ -754,7 +754,7 @@ The app works, and anybody can try it. The robot’s a drawing and a simulation.
 |---|---|---|
 | You can raise one on a phone | [Now] | Open it (https://graysunderland.github.io/newapp/play/) |
 | It learns a move from your camera, or from your finger | [Now] | Dance at it. Or say no to the camera and move its arm |
-| It practises until its own body can mostly do it | [Now] | Watch the goes count up. Some moves never come right (https://graysunderland.github.io/newapp/docs/how-it-works/#practice) |
+| It practices until its own body can mostly do it | [Now] | Watch the goes count up. Some moves never come right (https://graysunderland.github.io/newapp/docs/how-it-works/#practice) |
 | Every go’s a fresh one | [Now] | Ask for the same move twice, and look for the difference |
 | It learns when to do things | [Now] | Teach it something for two claps. Then clap three times |
 | You can talk to it, in words you’ve taught it | [Now] | Press “Talk” and ask it something it doesn’t know. It asks you |
