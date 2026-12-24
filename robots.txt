@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graysunderland.github.io/newapp/sitemap.xml
