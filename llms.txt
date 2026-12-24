@@ -51,6 +51,7 @@ What it can’t do:
 - [What’s real today](https://graysunderland.github.io/newapp/docs/today/): What works now, what works in a simulator, and what doesn’t exist yet.
 - [What could go wrong](https://graysunderland.github.io/newapp/docs/risks/): What could stop Twig, worst first, and what we’d do about it.
 - [Questions](https://graysunderland.github.io/newapp/docs/questions/): Short answers, and how to get in touch.
+- [Brand](https://graysunderland.github.io/newapp/docs/brand/): The logo, how to use it, and the files.
 
 ## The rest
 

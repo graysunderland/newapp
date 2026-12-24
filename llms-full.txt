@@ -899,3 +899,78 @@ Its birthday. The newest block goes into its footprint, and anybody can look tha
 ## Ask us something
 
 If yours isn’t here, write to us at github.com/graysunderland/newapp/issues. That’s a public page, so leave out anything private.
+
+
+---
+
+
+https://graysunderland.github.io/newapp/docs/brand/
+
+# Brand
+
+One word, one mark, one color at a time.
+
+Download the logo (https://graysunderland.github.io/newapp/brand/twig-logo.zip), as SVG and PNG.
+
+## The logo
+
+The word and the mark stand side by side, at the same height. On a picture or a busy page they go on a pill. At the top of a quiet page they don’t need one.
+
+[Picture. The logo on its pill, with the room round it marked. The word twig in black, and next to it the mark, two stems with a bud on each, the same height as the word. They’re on a green pill with round ends. A square as tall as the word fits at each end, and a strip three quarters as tall fits over them and under them.]
+
+There’s as much room at each end as the word is tall. Over and under it, there’s three quarters of that.
+
+## The mark
+
+It’s the twig on the robot’s head. That comes up when it learns something: two stems with a bud on each, and one of them always a little behind the other.
+
+[Picture. The mark, measured against a letter. The letter i from the word, and next to it the mark in a square. The mark’s two stems are each exactly as thick as the i. The gap between them is half as wide. Its buds touch the top and both sides of the square, and its round feet touch the bottom.]
+
+A stem’s as thick as a letter, and the gap’s half of that. The mark touches all four sides of its square, so it fills an icon the way a letter fills a line.
+
+The robot’s own twig has green buds. The logo never does: it’s always one color, all the way through.
+
+## Where it goes
+
+[Picture. . ]
+
+Black on green, white on black, or by itself on anything plain. Never smaller than 16 pixels tall.
+
+## Please don’t
+
+[Picture. . ]
+
+## Color
+
+Nearly everything’s black and white, so the green means something: it’s the pill, or it’s something that’s just been learned.
+
+[Picture. . ]
+
+## Type
+
+Raise a robot.
+
+It’s Geist (https://github.com/vercel/geist-font), semibold and set tight. The big words are one short sentence, with a period.
+
+## The robot
+
+[Picture. . ]
+
+White shell, black face, and feet in the color it was born with.
+
+Show it doing something it can really do, and with a person when there’s one around. It’s “it”, unless whoever raised it says otherwise.
+
+## The name
+
+In a sentence it’s Twig, with a capital. Small letters are only for the logo. In Britain and Ireland, to twig is to suddenly get it.
+
+## The files
+
+| What | For | File |
+|---|---|---|
+| The pill | Pictures, partner pages, anything busy | Green, SVG (https://graysunderland.github.io/newapp/brand/twig-pill.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-pill.png). Black, SVG (https://graysunderland.github.io/newapp/brand/twig-pill-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-pill-black.png) |
+| The logo by itself | The top of a plain page | Black, SVG (https://graysunderland.github.io/newapp/brand/twig-logo-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-logo-black.png). White, SVG (https://graysunderland.github.io/newapp/brand/twig-logo-white.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-logo-white.png) |
+| The mark | Where there’s no room for the word | Black, SVG (https://graysunderland.github.io/newapp/brand/twig-mark-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-black.png). White, SVG (https://graysunderland.github.io/newapp/brand/twig-mark-white.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-white.png) |
+| The mark in a circle | A profile picture | SVG (https://graysunderland.github.io/newapp/brand/twig-mark-round.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-round.png) |
+
+The name, the logo and the robot are ours. Use them to talk about Twig. Please don’t use them to sell something, or to make it look like it comes from us.

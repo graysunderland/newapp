@@ -1,4 +1,4 @@
-import{g as b}from"./spring-BJuQArh2.js";const{PI:h}=Math,a=h*2,o={x:22.5,y:32.5,p:2.35},s=48,R=24,$=3.2,v=1.6,t=20,g=.8,x=1.3,y=`
+import{j as b}from"./spring-yFejO1Wl.js";const{PI:h}=Math,a=h*2,o={x:22.5,y:32.5,p:2.35},s=48,R=24,$=3.2,v=1.6,t=20,u=.8,x=1.3,y=`
 vec4 sole[${s/4}];
 float soleAway(vec2 at, vec4 a, vec4 b) {
   vec2 d = at - a.xy; float p = dot(d, a.zw), q = dot(d, vec2(-a.w, a.z)) - b.z * (sqrt(${t*t}. + p * p) - ${t}.), e = max(b.x - p, p - b.y), r = max(e, 0.) + ${$} * log(1. + exp(-abs(e) / ${$}));
@@ -10,7 +10,7 @@ float soleRidge(vec2 at) {
   float f = d / sole[0].x + sole[0].z;
   for (int i = ${R/4}; i < ${s/4}; i++) if (sole[i].z != 0.) { vec2 v = at - sole[i].xy; float r = dot(v, v); if (r > 0.) f += sole[i].z * atan(v.y, v.x) * ${1/a}; near *= r / (r + 1.4); }
   vec2 k = abs(at) / vec2(${o.x}, ${o.y}), u = pow(k, vec2(${o.p-1}));
-  float a = acos(cos(fract(f) * ${a}) * sqrt(near)) * ${1/a} * sole[0].x - sole[0].y, b = ${g} - (1. - dot(k, u)) / max(${o.p} * length(u / vec2(${o.x}, ${o.y})), .02);
+  float a = acos(cos(fract(f) * ${a}) * sqrt(near)) * ${1/a} * sole[0].x - sole[0].y, b = ${u} - (1. - dot(k, u)) / max(${o.p} * length(u / vec2(${o.x}, ${o.y})), .02);
   return -max(a, b) - ${x} * log(1. + exp(-abs(a - b) / ${x}));
 }
 float soleHeight(vec2 at) { return smoothstep(-.3, 1.3, soleRidge(at)); }
