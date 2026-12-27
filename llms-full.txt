@@ -549,7 +549,7 @@ US rules cover what an app collects from under-13s. Twig keeps what you teach it
 
 ## Tell us
 
-If you spot something that isn’t right, tell us on GitHub (https://github.com/graysunderland/newapp/issues). That’s a public page, so leave out anything private.
+If you spot something that isn’t right, email us.
 
 
 ---
@@ -680,7 +680,7 @@ They go home in Q3 2027, for a month each, with people who’ve raised one. An o
 
 ## Who we want
 
-First, somebody who’s made a small robot walk. Then a safety engineer, and somebody who’s taken a product through a factory. If that’s you, tell us on GitHub (https://github.com/graysunderland/newapp/issues).
+First, somebody who’s made a small robot walk. Then a safety engineer, and somebody who’s taken a product through a factory. If that’s you, email Gray, who started Twig.
 
 This is our plan, not an offer of anything.
 
@@ -839,7 +839,7 @@ It’s born there. Solana’s newest block goes into your bot’s footprint, and
 
 ## Ask us something
 
-If yours isn’t here, ask us on GitHub (https://github.com/graysunderland/newapp/issues). That’s a public page, so leave out anything private.
+If yours isn’t here, email us.
 
 
 ---
