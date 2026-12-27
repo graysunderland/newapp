@@ -849,11 +849,11 @@ https://twigbot.app/docs/brand/
 
 # Brand
 
-Its face and its name, on a green button.
+Its face and its name, cut out of one solid button.
 
 Download the logo (https://twigbot.app/brand/twig-logo.zip), as SVG and PNG.
 
-[Picture. The logo. A green button with round ends. On it, in black, a round face with two upright eyes, and next to the face the name twig, in small heavy letters. The bar of the t runs on into the w, and the i has no dot.]
+[Picture. The logo. One solid button with round ends. Cut out of it, a round face with two upright eyes, and next to the face the name twig, in small heavy letters. The bar of the t runs on into the w, and the i has no dot. The page shows through all of it.]
 
 ## The face
 
@@ -865,43 +865,43 @@ It’s the robot’s own: dark glass, with two eyes lit up in it. The eyes are h
 
 Everything’s counted from the face, and the face is 120 across. The t’s as tall as that. The small letters are 96, four fifths of it.
 
-[Picture. The logo, measured. The logo on its green button, with lines across it. The face is 120 high and so is the t. The small letters are 96. There’s 77 between the face and the left end of the button, 77 over the face, and 77 between the last letter and the right end.]
+[Picture. The logo, measured. The logo, with lines across it. The face is 120 high and so is the t. The small letters are 96. There’s 77 between the face and the left end of the button, 77 over the face, and 77 between the last letter and the right end.]
 
 There’s 77 over the face and at both ends, so it sits right in the round end. The letters are Geist. The i has no dot, because the face already has two.
 
 ## The face by itself
 
-When there’s no room for the name, the button closes round the face. Its eyes are bigger then, because by itself it’s nearly always small.
+When there’s no room for the name, the button closes until it’s the face itself. Its eyes are bigger then, because by itself it’s nearly always small.
 
-[Picture. The logo with its name, without, and as an app. The logo on its green button. Then a green circle as high as the button, with only the face on it, and its eyes are bigger. Then the same face on a green square with round corners.]
+[Picture. The logo with its name, without, and as an app. The logo. Then the face by itself, as high as the button: a solid circle with two bigger eyes cut out of it. Then the same face in black on a green square with round corners.]
 
 ## Room around it
 
 Keep everything else one face away. At the top of a page, half a face is enough.
 
-[Picture. How much room the logo needs. The logo on its green button, with a dotted line all the way round it. Between the button and the line, over it, under it and at both ends, there’s a gray face exactly as wide as the gap.]
+[Picture. How much room the logo needs. The logo, with a dotted line all the way round it. Between the button and the line, over it, under it and at both ends, there’s a gray face exactly as wide as the gap.]
 
 The smallest it goes is 24 pixels high, or a quarter of an inch in print. Below that it’s only the face, down to 16.
 
-[Picture. The smallest it goes. The logo on its green button, 24 pixels high. Next to it, the face in a green circle, 16 pixels high.]
+[Picture. The smallest it goes. The logo, 24 pixels high. Next to it, the face by itself, 16 pixels high.]
 
 ## What goes on what
 
-Green first, on nearly anything. On green itself, leave the button out. Where green can’t go, it’s a black button on white, or a white one on black.
+Black on a light page, green on a dark one. Inside, it’s always the color of the page: the letters are holes, so never paint them in.
 
-[Picture. What the logo goes on. The green button is on white, on black and on a photo of a kitchen. On green there’s no button, only the black logo. Then a black button with a white logo is on white, and a white button with a black logo is on black.]
+[Picture. What the logo goes on. A black button on white, on a photo of a kitchen, on green and on gray. A green button on black, and a white one on black. In all six, the letters and the face are the color of whatever’s behind the button.]
 
 ## Please don’t
 
-[Picture. Four that are wrong. The face with its eyes painted white. The logo with its name first and the face after it. The logo on an orange button. The logo squeezed, so it’s too tall for how wide it is.]
+[Picture. Four that are wrong. The logo with its letters and its face painted green. The logo with its name first and the face after it. The logo on an orange button. The logo squeezed, so it’s too tall for how wide it is.]
 
 ## Color
 
-Nearly everything’s black and white, so the green means something: it’s the logo’s button, or it’s something that’s just been learned.
+Nearly everything’s black and white, so the green means something: it’s the logo in the dark, or it’s something that’s just been learned.
 
-- Ink #0B0C0E Words, and the logo
+- Ink #0B0C0E Words, and the logo on a light page
 - Paper #FFFFFF What everything’s on
-- Bud #7CE92B The button, and anything just learned
+- Bud #7CE92B The logo on a dark page, and anything just learned
 - Mist #F4F4F2 A quiet box
 - Stone #63676E Smaller words
 
@@ -927,10 +927,10 @@ In a sentence it’s Twig, with a capital. Small letters are only for the logo. 
 
 | What | For | File |
 |---|---|---|
-| The logo on its button | Nearly everywhere | Green, SVG (https://twigbot.app/brand/twig-logo-green-button.svg) or PNG (https://twigbot.app/brand/twig-logo-green-button.png)
-Black, SVG (https://twigbot.app/brand/twig-logo-black-button.svg) or PNG (https://twigbot.app/brand/twig-logo-black-button.png)
+| The logo | Nearly everywhere | Black, SVG (https://twigbot.app/brand/twig-logo-black-button.svg) or PNG (https://twigbot.app/brand/twig-logo-black-button.png)
+Green, SVG (https://twigbot.app/brand/twig-logo-green-button.svg) or PNG (https://twigbot.app/brand/twig-logo-green-button.png)
 White, SVG (https://twigbot.app/brand/twig-logo-white-button.svg) or PNG (https://twigbot.app/brand/twig-logo-white-button.png) |
-| The logo by itself | On green, and for one-color print | Black, SVG (https://twigbot.app/brand/twig-logo-black.svg) or PNG (https://twigbot.app/brand/twig-logo-black.png)
+| With no button | Stamps, stitching and engraving | Black, SVG (https://twigbot.app/brand/twig-logo-black.svg) or PNG (https://twigbot.app/brand/twig-logo-black.png)
 White, SVG (https://twigbot.app/brand/twig-logo-white.svg) or PNG (https://twigbot.app/brand/twig-logo-white.png) |
 | The face | Where there’s no room for the name | Black, SVG (https://twigbot.app/brand/twig-face-black.svg) or PNG (https://twigbot.app/brand/twig-face-black.png)
 White, SVG (https://twigbot.app/brand/twig-face-white.svg) or PNG (https://twigbot.app/brand/twig-face-white.png) |
