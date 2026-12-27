@@ -6,10 +6,10 @@
 @property --line { syntax: "<color>"; inherits: true; initial-value: #E8E8E5; }
 @property --stone { syntax: "<color>"; inherits: true; initial-value: #63676E; }
 :root { color-scheme: only light; }
-:root[data-look="dark"] { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
-@media (prefers-color-scheme: dark) { :root:not([data-look]) { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; } }
+:root[data-look="dark"] { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --logo: #7CE92B; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
+@media (prefers-color-scheme: dark) { :root:not([data-look]) { color-scheme: only dark; --ink: #FFFFFF; --paper: #0B0C0E; --logo: #7CE92B; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; } }
 /* Something that's dark whatever the page is. */
-.dark { --ink: #FFFFFF; --paper: #0B0C0E; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
+.dark { --ink: #FFFFFF; --paper: #0B0C0E; --logo: #7CE92B; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
 /* The lights going on or off. The five colours fade and everything made of them goes along, so for that moment nothing may fade by itself. */
 :root.turning { transition: --ink 420ms var(--ease), --paper 420ms var(--ease), --mist 420ms var(--ease), --line 420ms var(--ease), --stone 420ms var(--ease); }
 .turning *, .turning *::before, .turning *::after { transition-property: transform, translate, scale, rotate, opacity !important; }
@@ -18,7 +18,7 @@
 @font-face { font-family: "Geist"; src: url("./fonts/Geist.woff2?v=2978b98fc0") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("./fonts/Geist-more.woff2?v=ba50d5fe9d") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-0101, U+0103-0113, U+0116-012B, U+012E-0130, U+0132-0137, U+0139-013E, U+0141-0148, U+014A-014D, U+0150-0151, U+0154-017E, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01CD-01CE, U+01E4-01E9, U+0218-021B, U+0237, U+0259, U+0302, U+0306-0307, U+030A-030C, U+0312, U+031B, U+0326-0328, U+0400-045F, U+0490-0493, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EA0-1EF9; }
 :root {
-  --ink: #0B0C0E; --paper: #FFFFFF; --bud: #7CE92B; --mist: #F4F4F2; --line: #E8E8E5; --stone: #63676E;
+  --ink: #0B0C0E; --paper: #FFFFFF; --logo: #0B0C0E; --bud: #7CE92B; --mist: #F4F4F2; --line: #E8E8E5; --stone: #63676E;
   --font: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --snap: linear(0,0.088,0.297,0.55,0.791,0.983,1.112,1.179,1.193,1.17,1.127,1.078,1.033,0.998,0.975,0.964,0.963,0.968,0.977,0.987,0.995,1.001,1.005,1.007,1.007,1.006,1.004,1.002,1);
   --settle: linear(0,0.044,0.143,0.266,0.391,0.508,0.611,0.699,0.771,0.828,0.873,0.908,0.935,0.954,0.969,0.979,0.986,0.992,0.995,0.997,0.999,1);
@@ -49,6 +49,11 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 [data-hand] :focus-visible, [data-hand] .row:focus-visible::after { outline: none; } [data-hand] #robot:focus-visible { box-shadow: none; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The logo. It's at the top of the very first screen, and of the ones there are when it can't come, and it's as big as it is in the header of the site. After that there's a robot, and that's the face in the logo. `off` is when it isn't there. */
+#logo, #plain .logo { --high: clamp(32px, 31.2px + .2vw, 42px); height: var(--high); } :is(#logo, .logo) svg { display: block; width: calc(var(--high) * 646.18 / 282); height: 100%; margin: 0 auto; }
+#logo { position: absolute; z-index: 4; top: calc(var(--corner) + var(--t) + 8px); left: 0; right: 0; pointer-events: none; transition: opacity .25s ease, visibility .25s; }
+#logo.off { opacity: 0; visibility: hidden; }
 
 /* The words sit at the bottom, and what's in them stays put: the buttons are always where your thumb left them, and the sentence is always over them. */
 #words { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center; text-align: center; padding: 0 max(var(--edge), var(--r) + 8px) var(--foot) max(var(--edge), var(--l) + 8px); pointer-events: none; }
@@ -134,7 +139,8 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 #body button { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; opacity: 0; z-index: 2; pointer-events: none; }
 #body button:focus-visible { opacity: 1; outline-offset: 0; }
 
-/* On its side: the robot has one half and the words have the other. */
+/* On its side: the robot has one half and the words have the other, and the logo's over the words. */
+.side #logo { left: calc(50% + 12px); right: auto; }
 .side #words { top: 0; left: 50%; align-items: flex-start; text-align: left; padding: max(16px, var(--t) + 8px) max(20px, var(--r) + 8px) max(16px, var(--b) + 8px) 12px; }
 .side.bare #words { padding-bottom: 12px; }
 /* Each half has two rows by then, so they're a finger apart without all of that. */
@@ -146,7 +152,7 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 .side .go:not(.pair .go), .side .pair { margin-left: .95em; max-width: calc(100% - .95em); }
 
 @media (prefers-reduced-motion: reduce) {
-  .go, .quiet, #out, #live { animation: none; transition: none; }
+  .go, .quiet, #out, #live { animation: none; transition: none; } #logo { transition: none; }
   .gap[data-is="ask"] path, #live::before { animation: none; }
   #live::before { opacity: 0; }
 }

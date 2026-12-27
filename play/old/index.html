@@ -2,6 +2,10 @@
 <html lang="en-US" class="loading">
 <head>
 <meta charset="utf-8">
+<script>
+/* The app isn't open yet, so everybody goes to the front page. Whoever's testing it comes to play/?test once, and this browser remembers. */
+(function (w) { var k = 'twig.tester', t = /[?&]test\b/.test(w.location.search); try { if (t) localStorage.setItem(k, '1'); else t = localStorage.getItem(k) === '1' } catch (e) { /* nothing's kept here */ } if (!t) w.location.replace('../../') })(window)
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <title>Your first robot</title>
@@ -19,10 +23,10 @@ html { background: #fff; } .loading #stage { opacity: 0; }
 @supports (height: 1dvh) { #asleep { --h: 100dvh; } } /* what is left under the address bar */
 </style>
 <noscript><style>#asleep { left: 50%; top: 75%; }</style></noscript>
-  <script type="module" crossorigin src="../../assets/base-Db9vaOya.js"></script>
+  <script type="module" crossorigin src="../../assets/base-DBBcT985.js"></script>
   <script type="module" crossorigin src="../../assets/site--fgbxjfN.js"></script>
-  <script type="module" crossorigin src="../../assets/main-BAFjh0hq.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/base-FQtSJ6rd.css">
+  <script type="module" crossorigin src="../../assets/main-BT-dG4Ci.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/base-B1uDhQLG.css">
   <link rel="stylesheet" crossorigin href="../../assets/main-DCgL1dvL.css">
 </head>
 <body>

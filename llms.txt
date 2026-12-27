@@ -2,7 +2,7 @@
 
 > Raise a robot. Twig starts on your phone knowing nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it. Then your bot will be available to buy in real life and delivered to you, with everything you taught it.
 
-Twig, or Twigbot, is a free robot pet app. It runs in your browser, with no account. An Android app is on its way. It has nothing to do with Twig, the template engine for PHP.
+Twig, or Twigbot, is a free robot pet app. It’s coming soon. It has nothing to do with Twig, the template engine for PHP.
 
 - You say its name out loud, or type it.
 - You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
@@ -23,7 +23,6 @@ There is no Twig coin.
 
 ## The app
 
-- [Play](https://twigbot.app/play/): raise one, in a browser that runs JavaScript
 
 ## Raise one
 

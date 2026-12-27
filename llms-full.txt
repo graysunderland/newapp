@@ -10,7 +10,7 @@ Then it comes home. Your bot will be available to buy in real life and delivered
 
 ## Raise one
 
-Wake it, name it and show it how you say hello (https://twigbot.app/docs/raise/). It’s free, and it takes about five minutes.
+Wake it, name it and show it how you say hello (https://twigbot.app/docs/raise/). It’s free, and it takes about five minutes. The app opens soon.
 
 ## Take it home
 
@@ -20,7 +20,7 @@ How big it is, and how you’ll get yours (https://twigbot.app/docs/real/).
 
 From your phone to your front door, with dates (https://twigbot.app/docs/plan/). Then why now (https://twigbot.app/docs/why/), and how it makes money (https://twigbot.app/docs/business/).
 
-[Now] means you can use it today. [In simulation] means its body does it on our computers. [Next] means we’re making it. What works today (https://twigbot.app/docs/today/) has the full list.
+[Now] means it’s built, in the app that’s about to open. [In simulation] means its body does it on our computers. [Next] means we’re making it. What works today (https://twigbot.app/docs/today/) has the full list.
 
 
 ---
@@ -30,13 +30,13 @@ https://twigbot.app/docs/raise/
 
 # Raise one
 
-You need a phone and something to show it. A wave will do.
+You need a phone and something to show it. A wave will do. The app opens soon.
 
 A tablet or a computer works too. Turn the sound up, because it talks. On an iPhone, take it off silent.
 
 ## The first five minutes
 
-1. Open it (https://twigbot.app/play/). It’s asleep. Touch it, and it wakes up.
+1. Open the app. It’s asleep. Touch it, and it wakes up.
 2. Give it a name. Say one, or type it.
 3. Now it’s born. It sits down to look at its feet, and a footprint (https://twigbot.app/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
@@ -268,7 +268,7 @@ As tall as a school ruler, plus its twig.
 
 ## How you’ll get yours
 
-1. Raise it on your phone (https://twigbot.app/docs/raise/). That’s free, and you can start now.
+1. Raise it on your phone (https://twigbot.app/docs/raise/). That’s free, and the app opens soon.
 2. When preorders open, order it in the app.
 3. We make it yours, in its own color, with its own footprint on the soles.
 4. It’s delivered to you.
@@ -303,7 +303,7 @@ Your bot itself isn’t in there. It’s on your phone, waiting to move in.
 
 ## When
 
-The first ten go home in Q3 2027, with people who’ve raised one. Yours follows in 2028. Preorders open in the app first, so raise yours now and it’ll be ready.
+The first ten go home in Q3 2027, with people who’ve raised one. Yours follows in 2028. Preorders open in the app first.
 
 The plan (https://twigbot.app/docs/plan/) has every step on the way there.
 
@@ -657,7 +657,7 @@ From your phone to your front door. Every step has a date, and something to prov
 
 | When | What happens | What it proves |
 |---|---|---|
-| Now | You can raise one on your phone | It learns from you, and there’s only one of yours |
+| Now | The app’s built, and it’s about to open | It learns from you, and there’s only one of yours |
 | By March 22, 2027 | A thousand people have raised one, and had it a month | They keep it. A hundred still open theirs |
 | By March 31 | An arm on a desk does what a phone taught it | What you teach your bot works in a real body |
 | By April 30 | The first whole one stands up | Ten minutes on its own feet, with nobody holding it |
@@ -692,13 +692,13 @@ https://twigbot.app/docs/today/
 
 # What works today
 
-You can raise one right now. Here’s everything it does, and how to see it for yourself.
+The app’s built, and it opens soon. Here’s everything it does, and how to see it for yourself.
 
 ## Now
 
 | What it does | See for yourself |
 |---|---|
-| You raise it on your phone | Open it (https://twigbot.app/play/) |
+| You raise it on your phone | It opens soon |
 | It learns a move from your camera, or from your finger | Dance at it. Or take hold of its arm and move it |
 | It practices in a body that can fall over | Watch the tries count up |
 | It never does a move the same way twice | Ask for the same move twice, and look for the difference |
@@ -809,7 +809,7 @@ Nothing. Raising one is free, and there’s no account.
 
 ### Can I buy a real one?
 
-Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Raise yours now, and it’ll be ready. Your bot, for real (https://twigbot.app/docs/real/) has the rest.
+Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Your bot, for real (https://twigbot.app/docs/real/) has the rest.
 
 ### Will it really know what I taught it?
 
