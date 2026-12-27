@@ -4,6 +4,6 @@
 
 Raise a robot on your phone, then bring it home. It starts with nothing, and everything it ever knows comes from you.
 
-**[Raise yours](https://graysunderland.github.io/newapp/play/)** · [Docs](https://graysunderland.github.io/newapp/docs/) · [The plan](https://graysunderland.github.io/newapp/docs/plan/)
+**[Have a look](https://graysunderland.github.io/newapp/)** · The app’s coming soon · [Docs](https://graysunderland.github.io/newapp/docs/) · [The plan](https://graysunderland.github.io/newapp/docs/plan/)
 
 This is the built site. Something not right? [Tell us](https://github.com/graysunderland/newapp/issues).
