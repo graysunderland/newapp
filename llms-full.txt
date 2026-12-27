@@ -1,4 +1,4 @@
-https://graysunderland.github.io/newapp/docs/
+https://twigbot.app/docs/
 
 # Start here
 
@@ -10,23 +10,23 @@ Then it comes home. Your bot will be available to buy in real life and delivered
 
 ## Raise one
 
-Wake it, name it and show it how you say hello (https://graysunderland.github.io/newapp/docs/raise/). It’s free, and it takes about five minutes.
+Wake it, name it and show it how you say hello (https://twigbot.app/docs/raise/). It’s free, and it takes about five minutes.
 
 ## Take it home
 
-How big it is, and how you’ll get yours (https://graysunderland.github.io/newapp/docs/real/).
+How big it is, and how you’ll get yours (https://twigbot.app/docs/real/).
 
 ## Where it’s going
 
-From your phone to your front door, with dates (https://graysunderland.github.io/newapp/docs/plan/). Then why now (https://graysunderland.github.io/newapp/docs/why/), and how it makes money (https://graysunderland.github.io/newapp/docs/business/).
+From your phone to your front door, with dates (https://twigbot.app/docs/plan/). Then why now (https://twigbot.app/docs/why/), and how it makes money (https://twigbot.app/docs/business/).
 
-[Now] means you can use it today. [In simulation] means its body does it on our computers. [Next] means we’re making it. What works today (https://graysunderland.github.io/newapp/docs/today/) has the full list.
+[Now] means you can use it today. [In simulation] means its body does it on our computers. [Next] means we’re making it. What works today (https://twigbot.app/docs/today/) has the full list.
 
 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/raise/
+https://twigbot.app/docs/raise/
 
 # Raise one
 
@@ -36,9 +36,9 @@ A tablet or a computer works too. Turn the sound up, because it talks. On an iPh
 
 ## The first five minutes
 
-1. Open it (https://graysunderland.github.io/newapp/play/). It’s asleep. Touch it, and it wakes up.
+1. Open it (https://twigbot.app/play/). It’s asleep. Touch it, and it wakes up.
 2. Give it a name. Say one, or type it.
-3. Now it’s born. It sits down to look at its feet, and a footprint (https://graysunderland.github.io/newapp/docs/solana/) comes up on them that no other Twig has.
+3. Now it’s born. It sits down to look at its feet, and a footprint (https://twigbot.app/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
 5. It tries, and usually falls over. Then it practices for up to twelve seconds, and shows you its own version.
 6. Press “Something new”, then “Show”, and do something else. It asks when to do this one. Pat its head, and that’s when.
@@ -50,27 +50,27 @@ Then put your phone away. Next time you look, it says hello the way you showed i
 
 Your phone asks if that’s all right, and about the microphone too, because you can say something instead. The first time, it fetches its eyes, which is about 10 MB.
 
-Lean your phone on something and step back until you’re in the picture. The sofa’s fine, because it only needs your head and your arms. It stops when you stop moving, and what it sees stays on your phone (https://graysunderland.github.io/newapp/docs/safety/#camera).
+Lean your phone on something and step back until you’re in the picture. The sofa’s fine, because it only needs your head and your arms. It stops when you stop moving, and what it sees stays on your phone (https://twigbot.app/docs/safety/#camera).
 
 ## Without a camera or a microphone
 
 Take hold of its hand, its foot or its head and move it, then let go. On a keyboard, press Tab to get to one of them, move it with the arrow keys, and press Enter.
 
-You can type its name, and what you say to it (https://graysunderland.github.io/newapp/docs/talk/). When it asks when to do something, pat its head or poke its tummy.
+You can type its name, and what you say to it (https://twigbot.app/docs/talk/). When it asks when to do something, pat its head or poke its tummy.
 
-Told your phone no, and changed your mind? Settings has the steps (https://graysunderland.github.io/newapp/docs/settings/#teach).
+Told your phone no, and changed your mind? Settings has the steps (https://twigbot.app/docs/settings/#teach).
 
 ## Put it on your phone
 
 Once you’ve opened it, it works with no internet. So does the camera, if you’ve used it before. For an icon of its own, press the gear, then “Put it on your home screen”.
 
-On an iPhone, do that before you raise one, because what’s on your home screen can’t see what’s in Safari (https://webkit.org/tracking-prevention/). Already got one? Keep a copy (https://graysunderland.github.io/newapp/docs/memory/#copy) and open it there.
+On an iPhone, do that before you raise one, because what’s on your home screen can’t see what’s in Safari (https://webkit.org/tracking-prevention/). Already got one? Keep a copy (https://twigbot.app/docs/memory/#copy) and open it there.
 
 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/learns/
+https://twigbot.app/docs/learns/
 
 # What it learns
 
@@ -104,7 +104,7 @@ Any move you can show it, and anything you can say. It starts by asking for thre
 |---|---|
 | A dance, or any other move | Show the camera, for up to six seconds. Or move it yourself, for up to eight |
 | Something to say | Say it while it’s watching you |
-| What to say back to you | Talk to it (https://graysunderland.github.io/newapp/docs/talk/) |
+| What to say back to you | Talk to it (https://twigbot.app/docs/talk/) |
 | Its name | Say it or type it |
 
 ## What it learns next
@@ -120,7 +120,7 @@ Any move you can show it, and anything you can say. It starts by asking for thre
 ---
 
 
-https://graysunderland.github.io/newapp/docs/talk/
+https://twigbot.app/docs/talk/
 
 # Talk to it
 
@@ -147,17 +147,17 @@ Once it knows a few things, it sometimes speaks first, with something you’ve s
 
 ## It goes by the sound
 
-It keeps what “good morning” sounded like, and holds the next thing you say up against it. So a word you made up works as well as a real one. It’s best with the voice that taught it, in a quiet room (https://graysunderland.github.io/newapp/docs/how-it-works/#ears).
+It keeps what “good morning” sounded like, and holds the next thing you say up against it. So a word you made up works as well as a real one. It’s best with the voice that taught it, in a quiet room (https://twigbot.app/docs/how-it-works/#ears).
 
 ## When it’s listening
 
-The screen says “Listening”. Press that and its ears shut. They shut by themselves after about a minute and a half of quiet. It keeps numbers, one set to recognize the sound and one to say it back. The recording’s thrown away (https://graysunderland.github.io/newapp/docs/safety/#camera).
+The screen says “Listening”. Press that and its ears shut. They shut by themselves after about a minute and a half of quiet. It keeps numbers, one set to recognize the sound and one to say it back. The recording’s thrown away (https://twigbot.app/docs/safety/#camera).
 
 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/memory/
+https://twigbot.app/docs/memory/
 
 # What it remembers
 
@@ -179,7 +179,7 @@ That file is your robot. Whoever has it has yours, dance and all, so look after 
 
 - Clearing your browser’s data clears your robot too.
 - A private window forgets it when you close it.
-- Safari clears any site (https://webkit.org/tracking-prevention/) you haven’t touched in seven days of using Safari. It never does that to an app on your home screen, so put it there (https://graysunderland.github.io/newapp/docs/raise/#home-screen).
+- Safari clears any site (https://webkit.org/tracking-prevention/) you haven’t touched in seven days of using Safari. It never does that to an app on your home screen, so put it there (https://twigbot.app/docs/raise/#home-screen).
 
 Each browser on your phone has a robot of its own. If yours isn’t there, open the one you started in.
 
@@ -191,7 +191,7 @@ Keep both and there are two of it from then on, each learning its own things.
 
 ## Make it forget
 
-Under the buttons there’s a small line for each thing it knows. Press one, then “Forget that”. You’ve got a few seconds to change your mind. Settings (https://graysunderland.github.io/newapp/docs/settings/#delete) has a button for everything at once.
+Under the buttons there’s a small line for each thing it knows. Press one, then “Forget that”. You’ve got a few seconds to change your mind. Settings (https://twigbot.app/docs/settings/#delete) has a button for everything at once.
 
 ## If something goes wrong
 
@@ -203,7 +203,7 @@ Under the buttons there’s a small line for each thing it knows. Press one, the
 ---
 
 
-https://graysunderland.github.io/newapp/docs/settings/
+https://twigbot.app/docs/settings/
 
 # Settings
 
@@ -240,13 +240,13 @@ The gear’s there whenever the screen says “Show me something, or talk to me�
 
 | Setting | What it does |
 |---|---|
-| Keep a copy | Puts everything it knows in a file that’s yours (https://graysunderland.github.io/newapp/docs/memory/#copy) |
+| Keep a copy | Puts everything it knows in a file that’s yours (https://twigbot.app/docs/memory/#copy) |
 | Bring one back | Opens a copy, and asks before it swaps out a robot that’s here already |
-| An older memory | Saves the old one as a file. Only there if its memory wouldn’t open (https://graysunderland.github.io/newapp/docs/memory/#wrong) |
+| An older memory | Saves the old one as a file. Only there if its memory wouldn’t open (https://twigbot.app/docs/memory/#wrong) |
 | Room it takes | A little over 20 MB, once it has its eyes |
 | Works without the internet | Says if it’s ready, and fetches its eyes so the camera works offline too |
 | There’s a newer Twig | Only there when there is one. It comes in by itself the next time you open it |
-| Put it on your home screen | Gives it an icon of its own (https://graysunderland.github.io/newapp/docs/raise/#home-screen) |
+| Put it on your home screen | Gives it an icon of its own (https://twigbot.app/docs/raise/#home-screen) |
 
 ## Delete everything
 
@@ -256,7 +256,7 @@ It says what will go, offers you a copy, and asks once more. Then it’s asleep 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/real/
+https://twigbot.app/docs/real/
 
 # Your bot, for real
 
@@ -268,7 +268,7 @@ As tall as a school ruler, plus its twig.
 
 ## How you’ll get yours
 
-1. Raise it on your phone (https://graysunderland.github.io/newapp/docs/raise/). That’s free, and you can start now.
+1. Raise it on your phone (https://twigbot.app/docs/raise/). That’s free, and you can start now.
 2. When preorders open, order it in the app.
 3. We make it yours, in its own color, with its own footprint on the soles.
 4. It’s delivered to you.
@@ -305,11 +305,11 @@ Your bot itself isn’t in there. It’s on your phone, waiting to move in.
 
 The first ten go home in Q3 2027, with people who’ve raised one. Yours follows in 2028. Preorders open in the app first, so raise yours now and it’ll be ready.
 
-The plan (https://graysunderland.github.io/newapp/docs/plan/) has every step on the way there.
+The plan (https://twigbot.app/docs/plan/) has every step on the way there.
 
 ## The small print
 
-It’s for anyone 13 and up. Safety (https://graysunderland.github.io/newapp/docs/safety/) has the rest.
+It’s for anyone 13 and up. Safety (https://twigbot.app/docs/safety/) has the rest.
 
 It has a radio in it, so US rules have us say this, word for word:
 
@@ -321,7 +321,7 @@ In plain words, it goes on sale once it’s approved. Anybody selling one before
 ---
 
 
-https://graysunderland.github.io/newapp/docs/making/
+https://twigbot.app/docs/making/
 
 # How it gets made
 
@@ -356,13 +356,13 @@ The dance has about half the lean and sway of the person who did it. Shoves, tur
 
 [Next] The first one will be printed and put together by hand. So will the ten and the hundred. The thousand will come out of molds, with a test at the end of the line, so the last one’s as good as the first.
 
-The plan (https://graysunderland.github.io/newapp/docs/plan/#steps) has every date up to yours.
+The plan (https://twigbot.app/docs/plan/#steps) has every date up to yours.
 
 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/how-it-works/
+https://twigbot.app/docs/how-it-works/
 
 # How it works
 
@@ -409,18 +409,18 @@ One small file, with each move as joint angles. It ends with eight bytes of SHA-
 
 ## What’s ours
 
-The robot, the physics, the practice and the brain file. three.js draws it, and everybody else’s work is on a list (https://graysunderland.github.io/newapp/licences.txt).
+The robot, the physics, the practice and the brain file. three.js draws it, and everybody else’s work is on a list (https://twigbot.app/licences.txt).
 
 ## Check it yourself
 
-- Keep the network panel open while you raise one. Nothing from tracker/ shows up until you press the camera, and all that’s sent is one question (https://graysunderland.github.io/newapp/docs/solana/#born), for Solana’s newest block.
+- Keep the network panel open while you raise one. Nothing from tracker/ shows up until you press the camera, and all that’s sent is one question (https://twigbot.app/docs/solana/#born), for Solana’s newest block.
 - In the console, twig.story.brain.lessons lists what it knows.
 
 
 ---
 
 
-https://graysunderland.github.io/newapp/docs/solana/
+https://twigbot.app/docs/solana/
 
 # Twig and Solana
 
@@ -509,7 +509,7 @@ Twig isn’t made, sponsored or endorsed by the Solana Foundation.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/safety/
+https://twigbot.app/docs/safety/
 
 # Safety
 
@@ -525,13 +525,13 @@ Anyone 13 and up. When you’re showing it a dance, clear some room and look out
 
 Your phone turns you into lines, and your voice into numbers. The picture and the recording are thrown away as it goes.
 
-One question does go out. When you name it, your phone asks a public Solana server (https://graysunderland.github.io/newapp/docs/solana/#born), run by PublicNode, for the newest block, or Solana’s own if that’s slow. Whichever it asks sees your internet address, as any website does.
+One question does go out. When you name it, your phone asks a public Solana server (https://twigbot.app/docs/solana/#born), run by PublicNode, for the newest block, or Solana’s own if that’s slow. Whichever it asks sees your internet address, as any website does.
 
 [Next] On the real one, you can see the lens. A green light means it’s looking, an orange one means it’s listening, and a switch on the back of its head cuts both. Nobody can look through it from somewhere else.
 
 ## No chatbot
 
-From January 1, 2027, California bans toys with a companion chatbot in them (https://sd18.senate.ca.gov/news/first-nation-ai-toy-moratorium-signed-law) for under-16s, and New York’s ban (https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) starts in February. Twig hasn’t got one. Every word it says (https://graysunderland.github.io/newapp/docs/talk/#never) was taught to it by somebody at home. A lawyer checks it against both laws before the first one’s sold.
+From January 1, 2027, California bans toys with a companion chatbot in them (https://sd18.senate.ca.gov/news/first-nation-ai-toy-moratorium-signed-law) for under-16s, and New York’s ban (https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) starts in February. Twig hasn’t got one. Every word it says (https://twigbot.app/docs/talk/#never) was taught to it by somebody at home. A lawyer checks it against both laws before the first one’s sold.
 
 ## The real one’s tests
 
@@ -555,7 +555,7 @@ If you spot something that isn’t right, email us.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/why/
+https://twigbot.app/docs/why/
 
 # Why now
 
@@ -574,7 +574,7 @@ Twig starts at the other end. You raise it for free, on the phone you’ve alrea
 ## What’s changed
 
 - Small robots walk. Microduck (https://pollen-robotics.com/microduck/) is 25 cm tall, and it learned to do it in a simulator, so a walk can be ready before there’s a body to put it in.
-- Your phone can watch you move and then practice the move in a body of its own. Ours does it in seconds (https://graysunderland.github.io/newapp/docs/how-it-works/).
+- Your phone can watch you move and then practice the move in a body of its own. Ours does it in seconds (https://twigbot.app/docs/how-it-works/).
 - People buy them. Reports put Microduck’s orders at 20,000 (https://dealroom.co/news/165607-bordeaux-built-microduck-robots-pass-20-000-preorders-after-jensen-huang/).
 
 ## Who came before
@@ -608,7 +608,7 @@ Over 98 million Tamagotchis (https://en.wikipedia.org/wiki/Tamagotchi) have been
 ---
 
 
-https://graysunderland.github.io/newapp/docs/business/
+https://twigbot.app/docs/business/
 
 # How it makes money
 
@@ -647,7 +647,7 @@ This is our plan, not an offer of anything.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/plan/
+https://twigbot.app/docs/plan/
 
 # The plan
 
@@ -688,7 +688,7 @@ This is our plan, not an offer of anything.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/today/
+https://twigbot.app/docs/today/
 
 # What works today
 
@@ -698,21 +698,21 @@ You can raise one right now. Here’s everything it does, and how to see it for 
 
 | What it does | See for yourself |
 |---|---|
-| You raise it on your phone | Open it (https://graysunderland.github.io/newapp/play/) |
+| You raise it on your phone | Open it (https://twigbot.app/play/) |
 | It learns a move from your camera, or from your finger | Dance at it. Or take hold of its arm and move it |
 | It practices in a body that can fall over | Watch the tries count up |
 | It never does a move the same way twice | Ask for the same move twice, and look for the difference |
 | It does things on cue | Teach it something for two claps. Then clap three times |
 | You can talk to it, in words you’ve taught it | Press “Talk” and ask it something it doesn’t know. It asks you |
 | It remembers all of it | Close it, and open it again tomorrow |
-| It’s born on a Solana block, with a footprint of its own | Look the block up in “Its feet”, in settings. Then make its feet again (https://graysunderland.github.io/newapp/docs/solana/#recipe) yourself |
+| It’s born on a Solana block, with a footprint of its own | Look the block up in “Its feet”, in settings. Then make its feet again (https://twigbot.app/docs/solana/#recipe) yourself |
 | You can keep a copy, and bring it back | Keep one, delete everything, then open it |
 | It works with no internet | Open it once, turn the internet off and open it again |
-| What it sees and hears stays on your phone | Watch the network panel (https://graysunderland.github.io/newapp/docs/how-it-works/#check) |
+| What it sees and hears stays on your phone | Watch the network panel (https://twigbot.app/docs/how-it-works/#check) |
 
 ## In simulation
 
-Its body walks and dances on our computers. In each test, 46 out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator) stayed up. Next we build it.
+Its body walks and dances on our computers. In each test, 46 out of 48 (https://twigbot.app/docs/making/#simulator) stayed up. Next we build it.
 
 ## Next
 
@@ -720,10 +720,10 @@ Its body walks and dances on our computers. In each test, 46 out of 48 (https://
 |---|---|
 | The first real one, standing up | By April 30, 2027 |
 | The first ten, at home with people who raised them | Q3 2027 |
-| Yours, ordered in the app and delivered to you (https://graysunderland.github.io/newapp/docs/real/) | 2028 |
+| Yours, ordered in the app and delivered to you (https://twigbot.app/docs/real/) | 2028 |
 | An Android app | 2027 |
-| Knowing what things are (https://graysunderland.github.io/newapp/docs/learns/#next), and small jobs | 2027 |
-| Its whole brain on Solana (https://graysunderland.github.io/newapp/docs/solana/#later), if you want it there | 2027 |
+| Knowing what things are (https://twigbot.app/docs/learns/#next), and small jobs | 2027 |
+| Its whole brain on Solana (https://twigbot.app/docs/solana/#later), if you want it there | 2027 |
 
 Last checked December 27, 2026.
 
@@ -731,7 +731,7 @@ Last checked December 27, 2026.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/risks/
+https://twigbot.app/docs/risks/
 
 # The hard parts
 
@@ -739,7 +739,7 @@ Making a robot people love is hard. These are the parts that decide it, and what
 
 ## You have to love yours
 
-If you don’t keep the one on your phone, you won’t want it at home. So that’s the first thing we prove (https://graysunderland.github.io/newapp/docs/plan/#keep), with a thousand people, before there’s a body.
+If you don’t keep the one on your phone, you won’t want it at home. So that’s the first thing we prove (https://twigbot.app/docs/plan/#keep), with a thousand people, before there’s a body.
 
 ## It has to still be yours
 
@@ -747,11 +747,11 @@ A real body’s slower than the one on your phone, and you can hear its motors. 
 
 ## It has to walk
 
-In simulation it does, 46 times out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator). A real floor’s the hardest engineering we’ve got, so our first hire (https://graysunderland.github.io/newapp/docs/plan/#hire) will be somebody who’s already made a small robot walk.
+In simulation it does, 46 times out of 48 (https://twigbot.app/docs/making/#simulator). A real floor’s the hardest engineering we’ve got, so our first hire (https://twigbot.app/docs/plan/#hire) will be somebody who’s already made a small robot walk.
 
 ## It has to be safe
 
-It’s got a battery, joints that move and a small ball. So an outside engineer (https://graysunderland.github.io/newapp/docs/safety/#body) has to sign off on the first ten, and an insurer has to cover them, before one goes home. An independent lab has to pass it before we sell one.
+It’s got a battery, joints that move and a small ball. So an outside engineer (https://twigbot.app/docs/safety/#body) has to sign off on the first ten, and an insurer has to cover them, before one goes home. An independent lab has to pass it before we sell one.
 
 ## It has to be worth making
 
@@ -759,15 +759,15 @@ Motors are the biggest cost in it, and they get cheaper the more we buy. So we g
 
 ## The money has to last
 
-Anki and Moxie’s maker (https://graysunderland.github.io/newapp/docs/why/#tried) both closed when a round of funding fell through. We build in steps, and we don’t make a thousand until people have ordered them.
+Anki and Moxie’s maker (https://twigbot.app/docs/why/#tried) both closed when a round of funding fell through. We build in steps, and we don’t make a thousand until people have ordered them.
 
 ## Somebody bigger will try
 
-Microduck comes from the robotics team at Hugging Face (https://pollen-robotics.com/microduck/press-kit/), which NVIDIA agreed to buy (https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) in September. They’ve got a robot. We’ll have everybody who’s already raised one (https://graysunderland.github.io/newapp/docs/why/#copy), and that doesn’t come in a box.
+Microduck comes from the robotics team at Hugging Face (https://pollen-robotics.com/microduck/press-kit/), which NVIDIA agreed to buy (https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/) in September. They’ve got a robot. We’ll have everybody who’s already raised one (https://twigbot.app/docs/why/#copy), and that doesn’t come in a box.
 
 ## You have to trust it
 
-It needs eyes to see you. So there’s a light when it’s looking, and a switch that cuts it off (https://graysunderland.github.io/newapp/docs/safety/#camera).
+It needs eyes to see you. So there’s a light when it’s looking, and a switch that cuts it off (https://twigbot.app/docs/safety/#camera).
 
 ## We need a second motor maker
 
@@ -777,7 +777,7 @@ Every motor in the design comes from one company. We line up another before we m
 ---
 
 
-https://graysunderland.github.io/newapp/docs/questions/
+https://twigbot.app/docs/questions/
 
 # Questions
 
@@ -787,15 +787,15 @@ Short answers, and a link if there’s more.
 
 ### What can I teach it?
 
-Any move you can show it, anything you can say, and when to do each one. What it learns (https://graysunderland.github.io/newapp/docs/learns/) has the list, and what’s next.
+Any move you can show it, anything you can say, and when to do each one. What it learns (https://twigbot.app/docs/learns/) has the list, and what’s next.
 
 ### Can I chat with it?
 
-You can talk to it, and it answers with what you’ve taught it. Say something new, and it asks what to say to that. There’s no chatbot in it. Talk to it (https://graysunderland.github.io/newapp/docs/talk/) shows how it goes.
+You can talk to it, and it answers with what you’ve taught it. Say something new, and it asks what to say to that. There’s no chatbot in it. Talk to it (https://twigbot.app/docs/talk/) shows how it goes.
 
 ### Will it remember everything?
 
-Yes, everything you teach it. It’s kept on your phone, so keep a copy (https://graysunderland.github.io/newapp/docs/memory/#copy) as well.
+Yes, everything you teach it. It’s kept on your phone, so keep a copy (https://twigbot.app/docs/memory/#copy) as well.
 
 ### Is mine really the only one like it?
 
@@ -809,7 +809,7 @@ Nothing. Raising one is free, and there’s no account.
 
 ### Can I buy a real one?
 
-Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Raise yours now, and it’ll be ready. Your bot, for real (https://graysunderland.github.io/newapp/docs/real/) has the rest.
+Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Raise yours now, and it’ll be ready. Your bot, for real (https://twigbot.app/docs/real/) has the rest.
 
 ### Will it really know what I taught it?
 
@@ -827,7 +827,7 @@ It stays on your phone and keeps working. The real one’s designed to run with 
 
 ### What’s different from the robots that came before?
 
-They arrived as strangers. You raise this one first, so it’s yours before you’ve paid for anything. Why now (https://graysunderland.github.io/newapp/docs/why/) has who came before.
+They arrived as strangers. You raise this one first, so it’s yours before you’ve paid for anything. Why now (https://twigbot.app/docs/why/) has who came before.
 
 ### Are the robots on the front page real people’s?
 
@@ -835,7 +835,7 @@ No, we drew the crowd. The app doesn’t count anybody yet. When it does, it’l
 
 ### What’s it got to do with Solana?
 
-It’s born there. Solana’s newest block goes into your bot’s footprint, and anybody can look it up (https://graysunderland.github.io/newapp/docs/solana/). You don’t need a wallet, and there’s no coin.
+It’s born there. Solana’s newest block goes into your bot’s footprint, and anybody can look it up (https://twigbot.app/docs/solana/). You don’t need a wallet, and there’s no coin.
 
 ## Ask us something
 
@@ -845,37 +845,51 @@ If yours isn’t here, email us.
 ---
 
 
-https://graysunderland.github.io/newapp/docs/brand/
+https://twigbot.app/docs/brand/
 
 # Brand
 
-One word and one mark, in one color.
+Its face and its name, on a green button.
 
-Download the logo (https://graysunderland.github.io/newapp/brand/twig-logo.zip), as SVG and PNG.
+Download the logo (https://twigbot.app/brand/twig-logo.zip), as SVG and PNG.
 
-## The logo
+[Picture. The logo. A green button with round ends. On it, in black, a round face with two upright eyes, and next to the face the name twig, in small heavy letters. The bar of the t runs on into the w, and the i has no dot.]
 
-The word and the mark stand side by side at the same height, on a green pill. That’s how it looks at the top of every page. When there’s no room for the word, the pill closes around the mark and it’s a circle.
+## The face
 
-[Picture. The logo on its pill, with the room round it marked. The word twig in black, and next to it the mark, two stems with a bud on each, the same height as the word. They’re on a green pill with round ends. A square as tall as the word fits at each end, and a strip three quarters as tall fits over them and under them.]
+It’s the robot’s own: dark glass, with two eyes lit up in it. The eyes are holes, so they’re lit by whatever’s behind. At the top of every page it blinks.
 
-There’s as much room at each end as the word is tall. Over and under it, there’s three quarters of that. At the top of a page it can be tighter, down to half.
+[Picture. The robot’s head, and the face in the logo. On the left, the head of a small white robot, straight on. Its face is black glass with two white eyes lit up in it, and on top there’s a twig with two green buds. On the right, on green, the face from the logo: a black circle with two eyes cut through it, so the eyes are green.]
 
-## The mark
+## How it’s measured
 
-It’s the twig on the robot’s head. That comes up when it learns something: two stems with a bud on each, and one of them always a little behind the other.
+Everything’s counted from the face, and the face is 120 across. The t’s as tall as that. The small letters are 96, four fifths of it.
 
-[Picture. The mark, measured against a letter. The letter i from the word, and next to it the mark in a square. The mark’s two stems are each exactly as thick as the i. The gap between them is half as wide. Its buds touch the top and both sides of the square, and its round feet touch the bottom.]
+[Picture. The logo, measured. The logo on its green button, with lines across it. The face is 120 high and so is the t. The small letters are 96. There’s 77 between the face and the left end of the button, 77 over the face, and 77 between the last letter and the right end.]
 
-A stem’s as thick as a letter, and the gap’s half of that. The mark touches all four sides of its square, so it fills an icon the way a letter fills a line.
+There’s 77 over the face and at both ends, so it sits right in the round end. The letters are Geist. The i has no dot, because the face already has two.
 
-The robot’s own twig has green buds. The logo never does: it’s always one color, all the way through.
+## When there’s no room
 
-## Where it goes
+The button closes round the face. By itself the face has bigger eyes, because it’s nearly always small.
 
 [Picture. . ]
 
-Black on green first. White on black, or by itself, where green won’t work. Never smaller than 16 pixels tall.
+## Room around it
+
+Keep everything else one face away. At the top of a page, half a face is enough.
+
+[Picture. How much room the logo needs. The logo on its green button, with a dotted line all the way round it. Between the button and the line, over it, under it and at both ends, there’s a gray face exactly as wide as the gap.]
+
+It’s never under 24 pixels high, or a quarter of an inch in print. Below that it’s only the face, and that stops at 16.
+
+[Picture. . ]
+
+## What goes on what
+
+Green first. The button goes on anything but green, and there the logo goes without it. Where green can’t go, it’s black on white or white on black.
+
+[Picture. . ]
 
 ## Please don’t
 
@@ -909,9 +923,14 @@ In a sentence it’s Twig, with a capital. Small letters are only for the logo. 
 
 | What | For | File |
 |---|---|---|
-| The pill | Nearly everywhere | Green, SVG (https://graysunderland.github.io/newapp/brand/twig-pill.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-pill.png). Black, SVG (https://graysunderland.github.io/newapp/brand/twig-pill-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-pill-black.png) |
-| The logo by itself | One-color print, or where green won’t work | Black, SVG (https://graysunderland.github.io/newapp/brand/twig-logo-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-logo-black.png). White, SVG (https://graysunderland.github.io/newapp/brand/twig-logo-white.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-logo-white.png) |
-| The mark | Where there’s no room for the word | Black, SVG (https://graysunderland.github.io/newapp/brand/twig-mark-black.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-black.png). White, SVG (https://graysunderland.github.io/newapp/brand/twig-mark-white.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-white.png) |
-| The mark in a circle | A profile picture | SVG (https://graysunderland.github.io/newapp/brand/twig-mark-round.svg), PNG (https://graysunderland.github.io/newapp/brand/twig-mark-round.png) |
+| The logo on its button | Nearly everywhere | Green, SVG (https://twigbot.app/brand/twig-logo-green-button.svg) or PNG (https://twigbot.app/brand/twig-logo-green-button.png)
+Black, SVG (https://twigbot.app/brand/twig-logo-black-button.svg) or PNG (https://twigbot.app/brand/twig-logo-black-button.png)
+White, SVG (https://twigbot.app/brand/twig-logo-white-button.svg) or PNG (https://twigbot.app/brand/twig-logo-white-button.png) |
+| The logo by itself | On green, and for one-color print | Black, SVG (https://twigbot.app/brand/twig-logo-black.svg) or PNG (https://twigbot.app/brand/twig-logo-black.png)
+White, SVG (https://twigbot.app/brand/twig-logo-white.svg) or PNG (https://twigbot.app/brand/twig-logo-white.png) |
+| The face | Where there’s no room for the name | Black, SVG (https://twigbot.app/brand/twig-face-black.svg) or PNG (https://twigbot.app/brand/twig-face-black.png)
+White, SVG (https://twigbot.app/brand/twig-face-white.svg) or PNG (https://twigbot.app/brand/twig-face-white.png) |
+| The face in a circle | A profile picture | SVG (https://twigbot.app/brand/twig-face-circle.svg) or PNG (https://twigbot.app/brand/twig-face-circle.png) |
+| The face in a square | An app’s icon. The phone rounds the corners itself | SVG (https://twigbot.app/brand/twig-face-square.svg) or PNG (https://twigbot.app/brand/twig-face-square.png) |
 
 The name, the logo and the robot are ours. Use them to talk about Twig. Please don’t use them to sell something, or to make it look like it comes from us.

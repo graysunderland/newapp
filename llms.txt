@@ -23,37 +23,37 @@ There is no Twig coin.
 
 ## Raise one
 
-- [Start here](https://graysunderland.github.io/newapp/docs/): What Twig is, on one screen.
-- [Raise one](https://graysunderland.github.io/newapp/docs/raise/): Your first five minutes with it.
-- [What it learns](https://graysunderland.github.io/newapp/docs/learns/): How you teach it, everything it can learn, and what’s next.
-- [Talk to it](https://graysunderland.github.io/newapp/docs/talk/): Every word it says came from you.
-- [What it remembers](https://graysunderland.github.io/newapp/docs/memory/): All of it. How to keep a copy, and move to a new phone.
-- [Settings](https://graysunderland.github.io/newapp/docs/settings/): What each one does.
+- [Start here](https://twigbot.app/docs/): What Twig is, on one screen.
+- [Raise one](https://twigbot.app/docs/raise/): Your first five minutes with it.
+- [What it learns](https://twigbot.app/docs/learns/): How you teach it, everything it can learn, and what’s next.
+- [Talk to it](https://twigbot.app/docs/talk/): Every word it says came from you.
+- [What it remembers](https://twigbot.app/docs/memory/): All of it. How to keep a copy, and move to a new phone.
+- [Settings](https://twigbot.app/docs/settings/): What each one does.
 
 ## The real one
 
-- [Your bot, for real](https://graysunderland.github.io/newapp/docs/real/): How big it is, what it does and how you’ll get yours.
-- [How it gets made](https://graysunderland.github.io/newapp/docs/making/): One, then ten, then a hundred, then a thousand.
+- [Your bot, for real](https://twigbot.app/docs/real/): How big it is, what it does and how you’ll get yours.
+- [How it gets made](https://twigbot.app/docs/making/): One, then ten, then a hundred, then a thousand.
 
 ## Under the hood
 
-- [How it works](https://graysunderland.github.io/newapp/docs/how-it-works/): From the camera to its brain, with the numbers, and how to check them.
-- [Twig and Solana](https://graysunderland.github.io/newapp/docs/solana/): Born on a block, by a recipe anybody can repeat.
-- [Safety](https://graysunderland.github.io/newapp/docs/safety/): What it sees, and the tests every real one passes.
+- [How it works](https://twigbot.app/docs/how-it-works/): From the camera to its brain, with the numbers, and how to check them.
+- [Twig and Solana](https://twigbot.app/docs/solana/): Born on a block, by a recipe anybody can repeat.
+- [Safety](https://twigbot.app/docs/safety/): What it sees, and the tests every real one passes.
 
 ## The company
 
-- [Why now](https://graysunderland.github.io/newapp/docs/why/): Every home robot arrived a stranger. Yours won’t.
-- [How it makes money](https://graysunderland.github.io/newapp/docs/business/): The app’s free. The robot’s the product.
-- [The plan](https://graysunderland.github.io/newapp/docs/plan/): From your phone to your front door, step by step.
-- [What works today](https://graysunderland.github.io/newapp/docs/today/): Everything it does now, how to see it for yourself, and what’s next.
-- [The hard parts](https://graysunderland.github.io/newapp/docs/risks/): What decides it, and what we do about each one.
-- [Questions](https://graysunderland.github.io/newapp/docs/questions/): Short answers, and how to get in touch.
-- [Brand](https://graysunderland.github.io/newapp/docs/brand/): The logo, how to use it, and the files.
+- [Why now](https://twigbot.app/docs/why/): Every home robot arrived a stranger. Yours won’t.
+- [How it makes money](https://twigbot.app/docs/business/): The app’s free. The robot’s the product.
+- [The plan](https://twigbot.app/docs/plan/): From your phone to your front door, step by step.
+- [What works today](https://twigbot.app/docs/today/): Everything it does now, how to see it for yourself, and what’s next.
+- [The hard parts](https://twigbot.app/docs/risks/): What decides it, and what we do about each one.
+- [Questions](https://twigbot.app/docs/questions/): Short answers, and how to get in touch.
+- [Brand](https://twigbot.app/docs/brand/): The logo, how to use it, and the files.
 
 ## The rest
 
-- [Every page of the docs as plain text](https://graysunderland.github.io/newapp/llms-full.txt): one file, for a machine to read
-- [Play](https://graysunderland.github.io/newapp/play/): raise one
-- [Privacy](https://graysunderland.github.io/newapp/privacy/): the camera, the microphone, and what stays on your phone
-- [Terms](https://graysunderland.github.io/newapp/terms/): the small print, in normal print
+- [Every page of the docs as plain text](https://twigbot.app/llms-full.txt): one file, for a machine to read
+- [Play](https://twigbot.app/play/): raise one
+- [Privacy](https://twigbot.app/privacy/): the camera, the microphone, and what stays on your phone
+- [Terms](https://twigbot.app/terms/): the small print, in normal print
