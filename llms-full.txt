@@ -857,7 +857,7 @@ Download the logo (https://twigbot.app/brand/twig-logo.zip), as SVG and PNG.
 
 ## The face
 
-It’s the robot’s own: dark glass, with two eyes lit up in it. The eyes are holes, so they’re lit by whatever’s behind. At the top of every page it blinks.
+It’s the robot’s own: dark glass, with two eyes lit up in it. The eyes are holes, so they’re lit by whatever’s behind. At the top of a page, it blinks.
 
 [Picture. The robot’s head, and the face in the logo. On the left, the head of a small white robot, straight on. Its face is black glass with two white eyes lit up in it, and on top there’s a twig with two green buds. On the right, on green, the face from the logo: a black circle with two eyes cut through it, so the eyes are green.]
 
@@ -869,11 +869,11 @@ Everything’s counted from the face, and the face is 120 across. The t’s as t
 
 There’s 77 over the face and at both ends, so it sits right in the round end. The letters are Geist. The i has no dot, because the face already has two.
 
-## When there’s no room
+## The face by itself
 
-The button closes round the face. By itself the face has bigger eyes, because it’s nearly always small.
+When there’s no room for the name, the button closes round the face. Its eyes are bigger then, because by itself it’s nearly always small.
 
-[Picture. . ]
+[Picture. The logo with its name, without, and as an app. The logo on its green button. Then a green circle as high as the button, with only the face on it, and its eyes are bigger. Then the same face on a green square with round corners.]
 
 ## Room around it
 
@@ -881,25 +881,29 @@ Keep everything else one face away. At the top of a page, half a face is enough.
 
 [Picture. How much room the logo needs. The logo on its green button, with a dotted line all the way round it. Between the button and the line, over it, under it and at both ends, there’s a gray face exactly as wide as the gap.]
 
-It’s never under 24 pixels high, or a quarter of an inch in print. Below that it’s only the face, and that stops at 16.
+The smallest it goes is 24 pixels high, or a quarter of an inch in print. Below that it’s only the face, down to 16.
 
-[Picture. . ]
+[Picture. The smallest it goes. The logo on its green button, 24 pixels high. Next to it, the face in a green circle, 16 pixels high.]
 
 ## What goes on what
 
-Green first. The button goes on anything but green, and there the logo goes without it. Where green can’t go, it’s black on white or white on black.
+Green first, on nearly anything. On green itself, leave the button out. Where green can’t go, it’s a black button on white, or a white one on black.
 
-[Picture. . ]
+[Picture. What the logo goes on. The green button is on white, on black and on a photo of a kitchen. On green there’s no button, only the black logo. Then a black button with a white logo is on white, and a white button with a black logo is on black.]
 
 ## Please don’t
 
-[Picture. . ]
+[Picture. Four that are wrong. The face with its eyes painted white. The logo with its name first and the face after it. The logo on an orange button. The logo squeezed, so it’s too tall for how wide it is.]
 
 ## Color
 
-Nearly everything’s black and white, so the green means something: it’s the pill, or it’s something that’s just been learned.
+Nearly everything’s black and white, so the green means something: it’s the logo’s button, or it’s something that’s just been learned.
 
-[Picture. . ]
+- Ink #0B0C0E Words, and the logo
+- Paper #FFFFFF What everything’s on
+- Bud #7CE92B The button, and anything just learned
+- Mist #F4F4F2 A quiet box
+- Stone #63676E Smaller words
 
 ## Type
 
@@ -931,6 +935,6 @@ White, SVG (https://twigbot.app/brand/twig-logo-white.svg) or PNG (https://twigb
 | The face | Where there’s no room for the name | Black, SVG (https://twigbot.app/brand/twig-face-black.svg) or PNG (https://twigbot.app/brand/twig-face-black.png)
 White, SVG (https://twigbot.app/brand/twig-face-white.svg) or PNG (https://twigbot.app/brand/twig-face-white.png) |
 | The face in a circle | A profile picture | SVG (https://twigbot.app/brand/twig-face-circle.svg) or PNG (https://twigbot.app/brand/twig-face-circle.png) |
-| The face in a square | An app’s icon. The phone rounds the corners itself | SVG (https://twigbot.app/brand/twig-face-square.svg) or PNG (https://twigbot.app/brand/twig-face-square.png) |
+| The face in a square | An app’s icon. The phone rounds the corners | SVG (https://twigbot.app/brand/twig-face-square.svg) or PNG (https://twigbot.app/brand/twig-face-square.png) |
 
 The name, the logo and the robot are ours. Use them to talk about Twig. Please don’t use them to sell something, or to make it look like it comes from us.
