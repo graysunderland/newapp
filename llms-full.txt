@@ -6,21 +6,21 @@ Twig is a robot you raise. It wakes up on your phone knowing nothing, and everyt
 
 Show it how you wave. It copies you and falls over, then practices until it’s got a wave of its own. Say good morning, and it asks what to say back. Tomorrow it knows.
 
-Then it comes home. Your bot will be available to buy in real life and delivered to you, 30 cm tall, with everything you taught it.
+Then it comes home. Your bot will be available to buy in real life and delivered to you, with everything you taught it. It’s about a foot tall.
 
 ## Raise one
 
-Wake it, name it and show it how you say hello (https://graysunderland.github.io/newapp/docs/raise/). It’s free, there’s no account, and it takes about five minutes.
+Wake it, name it and show it how you say hello (https://graysunderland.github.io/newapp/docs/raise/). It’s free, and it takes about five minutes.
 
 ## Take it home
 
-How big it is, what it does and how you’ll get yours (https://graysunderland.github.io/newapp/docs/real/).
+How big it is, and how you’ll get yours (https://graysunderland.github.io/newapp/docs/real/).
 
 ## Where it’s going
 
-From your phone to your front door, with dates (https://graysunderland.github.io/newapp/docs/plan/).
+From your phone to your front door, with dates (https://graysunderland.github.io/newapp/docs/plan/). Then why now (https://graysunderland.github.io/newapp/docs/why/), and how it makes money (https://graysunderland.github.io/newapp/docs/business/).
 
-[Now] means you can use it today. [In simulation] means the real body’s doing it on our computers. [Next] means we’re making it. What works today (https://graysunderland.github.io/newapp/docs/today/) has the lot.
+[Now] means you can use it today. [In simulation] means its body does it on our computers. [Next] means we’re making it. What works today (https://graysunderland.github.io/newapp/docs/today/) has the full list.
 
 
 ---
@@ -40,7 +40,7 @@ A tablet or a computer works too. Turn the sound up, because it talks. On an iPh
 2. Give it a name. Say one, or type it.
 3. Now it’s born. It sits down to look at its feet, and a footprint (https://graysunderland.github.io/newapp/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
-5. It has a go, and usually falls over. Then it practices for up to twelve seconds, and shows you its own version.
+5. It tries, and usually falls over. Then it practices for up to twelve seconds, and shows you its own version.
 6. Press “Something new”, then “Show”, and do something else. It asks when to do this one. Pat its head, and that’s when.
 7. Press “Something new”, then “Talk”, and say good morning. It asks what to say back. Tell it, then say good morning again.
 
@@ -62,7 +62,7 @@ Told your phone no, and changed your mind? Settings has the steps (https://grays
 
 ## Put it on your phone
 
-Once you’ve opened it, it works with no internet. So does the camera, if you’ve used it before. For an icon of its own, press the cog, then “Put it on your home screen”.
+Once you’ve opened it, it works with no internet. So does the camera, if you’ve used it before. For an icon of its own, press the gear, then “Put it on your home screen”.
 
 On an iPhone, do that before you raise one, because what’s on your home screen can’t see what’s in Safari (https://webkit.org/tracking-prevention/). Already got one? Keep a copy (https://graysunderland.github.io/newapp/docs/memory/#copy) and open it there.
 
@@ -74,19 +74,19 @@ https://graysunderland.github.io/newapp/docs/learns/
 
 # What it learns
 
-Show it something once. It copies you, practices in a body of its own, and from then on it does it when you said.
+Show it something once. It copies you, practices in a body of its own, and from then on it does it on cue.
 
-[Picture. What happens to a move you show it. Four pictures in a row. First a person, drawn in a few lines, waving. Then a small white robot having its first go at the same wave, and tipping over. Then a faint crowd of the same robot, all having a go at once, most of them falling. Last, the robot standing up straight and waving, with the wave drawn in green because it’s learned it.]
+[Picture. What happens to a move you show it. Four pictures in a row. First a person, drawn in a few lines, waving. Then a small white robot trying the same wave for the first time, and tipping over. Then a faint crowd of the same robot, all trying at once, most of them falling. Last, the robot standing up straight and waving, with the wave drawn in green because it’s learned it.]
 
-You, its first go, its practice, and what it ends up with.
+You, its first try, its practice, and what it ends up with.
 
 ## It practices
 
-Its first go is a straight copy of you, and it often ends on the floor. Its head is big and its legs are short, so what works for you doesn’t work for it.
+Its first try is a straight copy of you, and it often ends on the floor. Its head is big and its legs are short, so what works for you doesn’t work for it.
 
-So it practices. Its body has weight and there’s a floor to fall on. It has hundreds of goes, sometimes thousands, and keeps what stays up and still looks like you.
+So it practices. Its body has weight and there’s a floor to fall on. It tries hundreds of times, sometimes thousands, and keeps what stays up and still looks like you.
 
-What comes out is your move, done its way. No two goes are quite the same.
+What comes out is your move, done its way. No two are quite the same.
 
 ## You say when
 
@@ -135,7 +135,7 @@ Press “Talk”, or “Type it” if you’d rather not say it out loud. Say yo
 | “Good morning” | Says it back, because that’s what you taught it |
 | “Dance” | Does your dance |
 | “What’s for dinner?” | Says “What’s for dinner?” in its own voice, and waits to be told |
-| “Beans on toast” | Keeps that. Ask it again tomorrow, and that’s its answer |
+| “Tacos” | Keeps that. Ask it again tomorrow, and that’s its answer |
 
 When two things sound alike, it says the one it thinks you meant, and you press “Yes” or “No”. If it picks the wrong one, press “Not that”.
 
@@ -143,7 +143,7 @@ When two things sound alike, it says the one it thinks you meant, and you press 
 
 There’s no chatbot in it, and nothing in it writes sentences. Every word it says was said or typed to it first. So yours talks like your house, and nobody else’s does. The only sounds of its own are little ones, like “hm”.
 
-Once it knows a few things it starts going first, with something you’ve said to it.
+Once it knows a few things, it sometimes speaks first, with something you’ve said to it.
 
 ## It goes by the sound
 
@@ -151,7 +151,7 @@ It keeps what “good morning” sounded like, and holds the next thing you say 
 
 ## When it’s listening
 
-The screen says “Listening”. Press that and its ears shut. They shut by themselves after about a minute and a half of quiet. It keeps numbers, one lot to know the sound again by and one to say it back with. The recording’s thrown away (https://graysunderland.github.io/newapp/docs/safety/#camera).
+The screen says “Listening”. Press that and its ears shut. They shut by themselves after about a minute and a half of quiet. It keeps numbers, one set to recognize the sound and one to say it back. The recording’s thrown away (https://graysunderland.github.io/newapp/docs/safety/#camera).
 
 
 ---
@@ -171,7 +171,7 @@ It’s kept in the browser you raised it in, and it saves by itself. We can’t 
 
 ## Keep a copy
 
-There’s only one of yours, so keep a spare. Press the cog, then “Keep a copy”. Everything it knows goes into one small file, like “Biscuit 24 Dec 2026.twig”. On an iPhone, choose “Save to Files”. Anywhere else, it’s with your downloads.
+There’s only one of yours, so keep a spare. Press the gear, then “Keep a copy”. Everything it knows goes into one small file, like “Biscuit 24 Dec 2026.twig”. On an iPhone, choose “Save to Files”. Anywhere else, it’s with your downloads.
 
 That file is your robot. Whoever has it has yours, dance and all, so look after it.
 
@@ -207,9 +207,9 @@ https://graysunderland.github.io/newapp/docs/settings/
 
 # Settings
 
-Press the cog, at the top right. Your robot stands above the list, and whatever you change happens to it while you watch.
+Press the gear, at the top right. Your robot stands above the list, and whatever you change happens to it while you watch.
 
-The cog’s there whenever the screen says “Show me something, or talk to me”. Anywhere else, “Not now” gets you to that.
+The gear’s there whenever the screen says “Show me something, or talk to me”. Anywhere else, “Not now” gets you to that.
 
 ## Your robot
 
@@ -252,10 +252,6 @@ The cog’s there whenever the screen says “Show me something, or talk to me�
 
 It says what will go, offers you a copy, and asks once more. Then it’s asleep on the floor again with nothing on its feet. Without a copy, it can’t come back.
 
-## What you won’t find
-
-A switch for tracking, because there’s no tracking. Or one for notifications, because it never sends any.
-
 
 ---
 
@@ -264,7 +260,7 @@ https://graysunderland.github.io/newapp/docs/real/
 
 # Your bot, for real
 
-Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ones go home in Q3 2027.
+Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home in Q3 2027, and yours follows in 2028.
 
 [Picture. How big it is, next to a mug and a phone. A small white robot stands on a table, with a twig on its head. A line like a ruler goes from the table to the top of its head and says 30 cm. The twig sticks up past it. The mug beside it is about a third as tall, and the phone about half.]
 
@@ -278,9 +274,9 @@ As tall as a school ruler, plus its twig.
 4. It’s delivered to you.
 5. Hold your phone to it. Your bot moves across, opens its eyes, knows its name and says hello the way you do.
 
-Then you carry on teaching it, on your phone or by moving its arms yourself.
+Then you keep teaching it, on your phone or by moving its arms yourself.
 
-Every robot we send out is one somebody raised. We don’t sell blank ones.
+Every robot we send out will be one somebody raised. We won’t sell blank ones.
 
 ## What it is
 
@@ -288,8 +284,8 @@ This is the design we’re building to.
 
 | What | How much |
 |---|---|
-| Height | 30 cm, and its twig on top of that |
-| Weight | About 1.1 kg |
+| Height | 12 inches (30 cm), and its twig on top of that |
+| Weight | About 2.4 lb (1.1 kg) |
 | Moving | It walks, turns at the waist, and opens and closes both hands |
 | Motors | 25, from its ankles to its twig |
 | Lifting | A small egg, at arm’s length |
@@ -307,13 +303,13 @@ Your bot itself isn’t in there. It’s on your phone, waiting to move in.
 
 ## When
 
-The first ten go home in Q3 2027, with people who’ve raised one. Preorders are coming, in the app. Raise yours now, and it’ll be ready.
+The first ten go home in Q3 2027, with people who’ve raised one. Yours follows in 2028. Preorders open in the app first, so raise yours now and it’ll be ready.
 
 The plan (https://graysunderland.github.io/newapp/docs/plan/) has every step on the way there.
 
 ## The small print
 
-It’s for people of 13 and over. Safety (https://graysunderland.github.io/newapp/docs/safety/) says why.
+It’s for anyone 13 and up. Safety (https://graysunderland.github.io/newapp/docs/safety/) has the rest.
 
 It has a radio in it, so US rules have us say this, word for word:
 
@@ -337,14 +333,14 @@ It’s designed, and it walks and dances in simulation. Next it stands on a desk
 
 ## In simulation
 
-[In simulation] We run the body before we build it. The design goes into MuJoCo, Google DeepMind’s open simulator, and every test is run on 48 of them at once, each a little different in its weight, motors, battery and floor. That way, what works in there isn’t only working on a perfect day.
+[In simulation] We run the body before we build it. The design goes into MuJoCo, Google DeepMind’s open simulator, and every test is run on 48 of them at once, each a little different in its weight, motors, battery and floor. So what works in there works on a bad day too.
 
 | What it did | Stayed up, out of 48 |
 |---|---|
 | A real person’s dance for four seconds, both feet down | 46 |
 | Walked for ten seconds on a flat floor, at 6 cm a second | 46 |
 
-The dance has about half the lean and sway of the person who did it. Shoves, turns and slopes are next. We ran these on 24 December 2026.
+The dance has about half the lean and sway of the person who did it. Shoves, turns and slopes are next. We ran these on December 24, 2026.
 
 ## What the first one proves
 
@@ -354,13 +350,13 @@ The dance has about half the lean and sway of the person who did it. Shoves, tur
 2. The arm gives when you push it, so you can teach it with your hands.
 3. The whole body stands up, and then it walks.
 4. It gets up by itself after a fall.
-5. Somebody’s bot moves in from their phone, and goes on learning.
+5. Somebody’s bot moves in from their phone, and keeps learning.
 
 ## One, ten, a hundred, a thousand
 
-[Next] The first one’s printed and put together by hand. So are the ten and the hundred. The thousand come out of molds, with a test at the end of the line, so the last one’s as good as the first.
+[Next] The first one will be printed and put together by hand. So will the ten and the hundred. The thousand will come out of molds, with a test at the end of the line, so the last one’s as good as the first.
 
-The plan (https://graysunderland.github.io/newapp/docs/plan/#steps) has the dates.
+The plan (https://graysunderland.github.io/newapp/docs/plan/#steps) has every date up to yours.
 
 
 ---
@@ -374,7 +370,7 @@ You do a move once. Your phone fits it to a small robot’s body, then practices
 
 ## The camera
 
-Google’s MediaPipe Pose Landmarker finds you: 33 points, up to 30 times a second. We run the lite one, with its usage reports cut out. The picture goes once it’s been read, and the points go once your move’s worked out.
+Google’s MediaPipe Pose Landmarker finds you: 33 points, up to 30 times a second. We run the lite one, with its usage reports cut out. The picture’s thrown away once it’s been read, and so are the points, once your move’s worked out.
 
 ## Your body to its body
 
@@ -382,13 +378,13 @@ Its arms are 6 cm long and its head’s bigger than its body, so it can’t copy
 
 ## Its physics
 
-The model’s ours, written in C with Featherstone’s algorithm (https://en.wikipedia.org/wiki/Featherstone%27s_algorithm), and it runs as WebAssembly. It’s 1.13 kg, in 21 parts with 20 motors. Each second of its time takes 250 steps, and the motors get new orders 50 times.
+The model’s ours, written in C with Featherstone’s algorithm (https://en.wikipedia.org/wiki/Featherstone%27s_algorithm), and it runs as WebAssembly. It’s 1.13 kg, in 21 parts with 20 motors. The real one has five more, in its twig, hands and arms. Each second of its time takes 250 steps, and the motors get new orders 50 times.
 
 It’s only as strong as motors you can buy: 1.37 N·m at most for the 14 big ones, and 0.20 for the small.
 
 ## Practice
 
-First it plays your move straight back. Then a crowd of it tries, each with 12 to 84 numbers changed, like how far it leans. Each crowd gets a bad day of its own: a slippier floor, a flatter battery, a nudge. The better half decide what the next one tries. That’s CMA-ES, with no neural network.
+First it plays your move straight back. Then a crowd of it tries, each with 12 to 84 numbers changed, like how far it leans. Each crowd gets a bad day of its own: a slicker floor, a weaker battery, a nudge. The better half decide what the next one tries. That’s CMA-ES, with no neural network.
 
 It’s got it when nine in ten stay up on days it hasn’t seen. It gives itself twelve seconds, then keeps the best it found.
 
@@ -399,9 +395,9 @@ We gave it 48 recorded moves:
 | Stayed up nine times in ten | 14 | 32 |
 | Fell every time | 30 | 1 |
 
-They took 704 to 3,408 tries, and 0.5 to 7 seconds each, on one core of a 2.1 GHz server.
+They took 704 to 3,408 tries, and 0.5 to 7 seconds each, on one core of a 2.1 GHz server. The one on the front page took 4,380, because we let it keep going.
 
-What it keeps is the orders for its motors, and they go through the physics again every time, so every go is a live one. We pick two of the goes you see while it’s learning: the first fall, and the good one after it.
+What it keeps is the orders for its motors. They go through the physics again every time, so no two are the same.
 
 ## Its ears
 
@@ -417,7 +413,7 @@ The robot, the physics, the practice and the brain file. three.js draws it, and 
 
 ## Check it yourself
 
-- Keep the network panel open while you raise one. Nothing from tracker/ turns up until you press the camera, and all that’s sent is one question (https://graysunderland.github.io/newapp/docs/solana/#born), for Solana’s newest block.
+- Keep the network panel open while you raise one. Nothing from tracker/ shows up until you press the camera, and all that’s sent is one question (https://graysunderland.github.io/newapp/docs/solana/#born), for Solana’s newest block.
 - In the console, twig.story.brain.lessons lists what it knows.
 
 
@@ -434,7 +430,7 @@ When you name your robot it’s born, and Solana’s newest finished block goes 
 
 [Now] A block is one page of Solana’s record. Its hash only exists once it’s made, so a robot with that hash in its feet can’t be older than the block. The other half is 16 random bytes your phone makes up and never sends, which is why there’s only one of yours.
 
-Your phone asks PublicNode, who run a public Solana server, for getLatestBlockhash, finalized. Solana’s own server is the spare. If nobody’s answered in two and a half seconds, it’s born without a block and says so.
+Your phone asks PublicNode, which runs a public Solana server, for getLatestBlockhash, finalized. Solana’s own server is the spare. If nobody’s answered in two and a half seconds, it’s born without a block and says so.
 
 ## Make the same feet
 
@@ -445,7 +441,7 @@ Your phone asks PublicNode, who run a public Solana server, for getLatestBlockha
 5. Divide the seed’s last byte by seven. What’s left over picks its color, unless you’ve picked one.
 6. The seed’s first 16 bytes start sfc32, a small random number generator. Its numbers pick one of six kinds of pattern and draw it, again if any of it’s too thin for rubber.
 
-The last two are in born.js, which is the app’s own code and needs nothing else. Here are all six, for a robot we raised at 14:07 UTC on 24 December 2026. It was born on block 485,425,650 (https://explorer.solana.com/block/485425650). Paste them into the console on this page.
+The last two are in born.js, which is the app’s own code and needs nothing else. Here are all six, for a robot we raised at 14:07 UTC on December 24, 2026. It was born on block 485,425,650 (https://explorer.solana.com/block/485425650). Paste them into the console on this page.
 
 ```
 const hash = 'Fr6Kta9P9hJa5qMEyHHBRQ15LV3GzZQBv8jRiAAYp9Wg'
@@ -493,17 +489,15 @@ We made 400 of them twice, in Chrome and in Node, and they matched to the last b
 
 “Its feet”, in the app’s settings, shows the block and looks it up on Solana’s explorer. In the console, twig.story.brain.birth has the hash, and the phone’s bytes as dice. The hash should match. The two times should be a few seconds apart at most, and either can come first, because one’s your phone’s clock and the other’s Solana’s.
 
-What the block proves is the earliest your robot could have been born.
-
 ## Our program
 
-[Next] It keeps a robot’s brain, up to 900 bytes, in an account only its owner can change or close. There’s no admin and no fee. It’s written, and its 47 tests pass.
+[Next] It keeps a small brain, up to 900 bytes, in its owner’s own account, and there’s no fee. It’s written, and its 47 tests pass.
 
-Now it gets a review from outside and a build anybody can verify. Then it goes to mainnet and into the app, at 7wqWi6uhwfsVALcgNxGSqPgCFhYtt8RJDBcGcmjHjU4f, and we give up the one key that could change it.
+Next, somebody outside reviews it, with a build anybody can verify. Then it goes to mainnet and into the app, at 7wqWi6uhwfsVALcgNxGSqPgCFhYtt8RJDBcGcmjHjU4f, and we give up the one key that could change it. After that, only its owner can touch a brain.
 
 ## Its whole brain, on Solana
 
-[Next] Everything your bot knows, kept on Solana if you want it there, and locked so only you can open it. Lose your phone, and you’ve still got your bot. What goes on a public chain stays there, so it’s off until you say so.
+[Next] The program above holds about one move. After it comes everything your bot knows, kept on Solana if you want it there, and locked so only you can open it. Lose your phone, and you’ve still got your bot. What goes on a public chain stays there, so it’s off until you say so.
 
 ## Paying with Solana
 
@@ -523,7 +517,7 @@ What it sees and hears stays on your phone. And no real one goes on sale until i
 
 ## Who it’s for
 
-People of 13 and over. When you’re showing it a dance, clear some room and look out for anyone small.
+Anyone 13 and up. When you’re showing it a dance, clear some room and look out for anyone small.
 
 ## The camera and the microphone
 
@@ -537,17 +531,17 @@ One question does go out. When you name it, your phone asks a public Solana serv
 
 ## No chatbot
 
-From 1 January 2027 California bans toys with a companion chatbot in them (https://sd18.senate.ca.gov/news/first-nation-ai-toy-moratorium-signed-law) for under-16s, and New York’s ban (https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) starts in February. Twig hasn’t got one. Every word it says (https://graysunderland.github.io/newapp/docs/talk/#never) was taught to it by somebody at home. A lawyer checks it against both laws before the first one’s sold.
+From January 1, 2027, California bans toys with a companion chatbot in them (https://sd18.senate.ca.gov/news/first-nation-ai-toy-moratorium-signed-law) for under-16s, and New York’s ban (https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) starts in February. Twig hasn’t got one. Every word it says (https://graysunderland.github.io/newapp/docs/talk/#never) was taught to it by somebody at home. A lawyer checks it against both laws before the first one’s sold.
 
 ## The real one’s tests
 
-[Next] An engineer from outside signs off the first ten before any of them goes home. Then an independent lab tests its safety, its battery and its radio, and it goes on sale once it’s passed all three.
+[Next] An outside engineer signs off on the first ten before any of them goes home. Then an independent lab tests its safety, its battery and its radio, and it goes on sale once it’s passed all three.
 
 [In simulation] A guard, on a chip of its own, limits how fast and how hard its arm moves, whatever it’s been taught. We gave a simulated arm 40,000 brains full of nonsense. Without the guard, every one went too fast, jerked or hit the table. With it, none did.
 
 ## The ball
 
-[Next] The real one comes with a ball to teach its hands with. It’s 25 mm across, and the US bans any ball of 44.4 mm or less (https://www.cpsc.gov/s3fs-public/282.pdf) from things made for under-threes, because they can choke on it. So it comes in a tin that takes two hands to open, and if there are small children at home, we leave it out.
+[Next] The real one comes with a ball to teach its hands with. It’s about an inch across, and the US bans any ball of 1.75 inches or less (https://www.cpsc.gov/s3fs-public/282.pdf) from things made for under-threes, because they can choke on it. So it comes in a tin that takes two hands to open, and if there are small children at home, we leave it out.
 
 ## Children’s privacy
 
@@ -555,7 +549,7 @@ US rules cover what an app collects from under-13s. Twig keeps what you teach it
 
 ## Tell us
 
-If you spot something that isn’t right, write to us at github.com/graysunderland/newapp/issues. That’s a public page, so leave out anything private.
+If you spot something that isn’t right, tell us on GitHub (https://github.com/graysunderland/newapp/issues). That’s a public page, so leave out anything private.
 
 
 ---
@@ -565,7 +559,7 @@ https://graysunderland.github.io/newapp/docs/why/
 
 # Why now
 
-Every home robot so far has turned up a stranger. Yours turns up already knowing you, because you raised it first.
+Every home robot so far has arrived a stranger. Yours arrives already knowing you, because you raised it first.
 
 [Picture. One brain, first in a phone and then on a table. On the left, marked Now, a phone with a small white robot in it, waving. On the right, marked Next, the same robot stands on a table, doing the same wave. A green line runs from the twig on the first one’s head to the twig on the second one’s.]
 
@@ -575,7 +569,7 @@ The same brain, in a phone and then on a table.
 
 A home robot comes out of the box knowing what a factory put in it. In studies that left robots in people’s homes, many people used them less and less, or stopped (https://arxiv.org/html/2205.09052).
 
-Twig starts at the other end. You raise it for nothing, on the phone you’ve already got. By the time it has a body it’s got your name for it, your hello and your bad dancing, and there isn’t another one like it.
+Twig starts at the other end. You raise it for free, on the phone you’ve already got. By the time it has a body it’s got your name for it, your hello and your bad dancing, and there isn’t another one like it.
 
 ## What’s changed
 
@@ -647,7 +641,7 @@ The Toniebox shows how far that goes. It plays a story when a child stands a fig
 - Anything about you, or a place for ads. The app sends us nothing.
 - A coin. There isn’t one.
 
-This page says where we’re going. It isn’t an offer of anything.
+This is our plan, not an offer of anything.
 
 
 ---
@@ -657,38 +651,38 @@ https://graysunderland.github.io/newapp/docs/plan/
 
 # The plan
 
-From your phone to your front door. Every step has a date, and something to prove before the next one starts.
+From your phone to your front door. Every step has a date, and something to prove.
 
 ## The steps
 
 | When | What happens | What it proves |
 |---|---|---|
 | Now | You can raise one on your phone | It learns from you, and there’s only one of yours |
-| By 22 March 2027 | A thousand people raise one | They keep it. A hundred still open theirs a month later |
-| By 31 March | An arm on a desk does what a phone taught it | What you teach your bot works in a real body |
-| By 30 April | The first whole one stands up | Ten minutes on its own feet, with nobody holding it |
-| By 31 May | It walks | Ten steps across a table, eight times out of ten |
-| By 30 June | Somebody new raises one, and it moves into the body | The whole thing, from end to end |
+| By March 22, 2027 | A thousand people have raised one, and had it a month | They keep it. A hundred still open theirs |
+| By March 31 | An arm on a desk does what a phone taught it | What you teach your bot works in a real body |
+| By April 30 | The first whole one stands up | Ten minutes on its own feet, with nobody holding it |
+| By May 31 | It walks | Ten steps across a table, eight times out of ten |
+| By June 30 | Somebody new raises one, and it moves into the body | The whole thing, from end to end |
 | Q3 2027 | The first ten go home | People live with theirs |
 | 2028 | Yours does | You order it in the app, and it’s delivered to you |
 
-These are the targets we’re building to. We don’t pay for a step until the one before it works.
+These are the targets we’re building to.
 
 ## The one that matters most
 
 Do people keep the one they raise? Out of the first thousand, we want a hundred still opening theirs a month later. If they love it on a phone, they’ll want it at home.
 
-The app counts nobody today. When it does, it’ll ask first.
+We’ll count only the people who say yes, starting with the first thousand.
 
 ## The first ten
 
-They go home in Q3 2027 with people who’ve raised one, for a month. An engineer from outside signs off every one of them first. What we learn from those ten goes into yours.
+They go home in Q3 2027, for a month each, with people who’ve raised one. An outside engineer signs off on every one of them first. What we learn from those ten goes into yours.
 
 ## Who we want
 
-First, somebody who’s made a small robot walk. Then a safety engineer, and somebody who’s taken a product through a factory. If that’s you, write to us at github.com/graysunderland/newapp/issues.
+First, somebody who’s made a small robot walk. Then a safety engineer, and somebody who’s taken a product through a factory. If that’s you, tell us on GitHub (https://github.com/graysunderland/newapp/issues).
 
-This page says where we’re going. It isn’t an offer of anything.
+This is our plan, not an offer of anything.
 
 
 ---
@@ -706,9 +700,9 @@ You can raise one right now. Here’s everything it does, and how to see it for 
 |---|---|
 | You raise it on your phone | Open it (https://graysunderland.github.io/newapp/play/) |
 | It learns a move from your camera, or from your finger | Dance at it. Or take hold of its arm and move it |
-| It practices in a body that can fall over | Watch the goes count up |
-| Every go’s a fresh one | Ask for the same move twice, and look for the difference |
-| It does things when you said | Teach it something for two claps. Then clap three times |
+| It practices in a body that can fall over | Watch the tries count up |
+| It never does a move the same way twice | Ask for the same move twice, and look for the difference |
+| It does things on cue | Teach it something for two claps. Then clap three times |
 | You can talk to it, in words you’ve taught it | Press “Talk” and ask it something it doesn’t know. It asks you |
 | It remembers all of it | Close it, and open it again tomorrow |
 | It’s born on a Solana block, with a footprint of its own | Look the block up in “Its feet”, in settings. Then make its feet again (https://graysunderland.github.io/newapp/docs/solana/#recipe) yourself |
@@ -718,20 +712,20 @@ You can raise one right now. Here’s everything it does, and how to see it for 
 
 ## In simulation
 
-The real body dances and walks. Forty-six out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator) stayed up for both.
+Its body walks and dances on our computers. In each test, 46 out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator) stayed up. Next we build it.
 
 ## Next
 
 | What’s coming | When |
 |---|---|
-| The first real one, standing up | By 30 April 2027 |
+| The first real one, standing up | By April 30, 2027 |
 | The first ten, at home with people who raised them | Q3 2027 |
 | Yours, ordered in the app and delivered to you (https://graysunderland.github.io/newapp/docs/real/) | 2028 |
 | An Android app | 2027 |
 | Knowing what things are (https://graysunderland.github.io/newapp/docs/learns/#next), and small jobs | 2027 |
 | Its whole brain on Solana (https://graysunderland.github.io/newapp/docs/solana/#later), if you want it there | 2027 |
 
-Last checked 27 December 2026.
+Last checked December 27, 2026.
 
 
 ---
@@ -753,17 +747,17 @@ A real body’s slower than the one on your phone, and you can hear its motors. 
 
 ## It has to walk
 
-In simulation it does, 46 times out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator). A real floor’s the hardest engineering we’ve got, so the first person we hire (https://graysunderland.github.io/newapp/docs/plan/#hire) has made a small robot walk before.
+In simulation it does, 46 times out of 48 (https://graysunderland.github.io/newapp/docs/making/#simulator). A real floor’s the hardest engineering we’ve got, so our first hire (https://graysunderland.github.io/newapp/docs/plan/#hire) will be somebody who’s already made a small robot walk.
 
 ## It has to be safe
 
-It’s got a battery, joints that move and a small ball. An engineer from outside (https://graysunderland.github.io/newapp/docs/safety/#body) signs off the first ten and an insurer covers them. A test house passes it before we sell one.
+It’s got a battery, joints that move and a small ball. So an outside engineer (https://graysunderland.github.io/newapp/docs/safety/#body) has to sign off on the first ten, and an insurer has to cover them, before one goes home. An independent lab has to pass it before we sell one.
 
 ## It has to be worth making
 
-Motors are the biggest cost in it, and they come down the more we buy. So we go from ten to a hundred to a thousand, and design cost out at every step.
+Motors are the biggest cost in it, and they get cheaper the more we buy. So we go from ten to a hundred to a thousand, and take cost out of the design at every step.
 
-## We have to get to the end
+## The money has to last
 
 Anki and Moxie’s maker (https://graysunderland.github.io/newapp/docs/why/#tried) both closed when a round of funding fell through. We build in steps, and we don’t make a thousand until people have ordered them.
 
@@ -795,7 +789,7 @@ Short answers, and a link if there’s more.
 
 Any move you can show it, anything you can say, and when to do each one. What it learns (https://graysunderland.github.io/newapp/docs/learns/) has the list, and what’s next.
 
-### Can I chat to it?
+### Can I chat with it?
 
 You can talk to it, and it answers with what you’ve taught it. Say something new, and it asks what to say to that. There’s no chatbot in it. Talk to it (https://graysunderland.github.io/newapp/docs/talk/) shows how it goes.
 
@@ -815,29 +809,29 @@ Nothing. Raising one is free, and there’s no account.
 
 ### Can I buy a real one?
 
-Soon. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ones go home in Q3 2027, so raise yours now. Your bot, for real (https://graysunderland.github.io/newapp/docs/real/) has the rest.
+Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Raise yours now, and it’ll be ready. Your bot, for real (https://graysunderland.github.io/newapp/docs/real/) has the rest.
 
 ### Will it really know what I taught it?
 
 Yes. That’s the whole point of it. Your bot moves out of your phone and into its body, and everything you taught it goes too.
 
-### Can I go on teaching it?
+### Can I keep teaching it?
 
 Yes, on your phone or by moving its arms yourself.
 
 ### What happens to mine if you stop?
 
-It stays on your phone and carries on working. The real one’s designed to run with no internet and nothing from us.
+It stays on your phone and keeps working. The real one’s designed to run with no internet and nothing from us.
 
 ## The company
 
 ### What’s different from the robots that came before?
 
-They turned up as strangers. You raise this one first, so it’s yours before you’ve paid for anything. Why now (https://graysunderland.github.io/newapp/docs/why/) has who came before.
+They arrived as strangers. You raise this one first, so it’s yours before you’ve paid for anything. Why now (https://graysunderland.github.io/newapp/docs/why/) has who came before.
 
 ### Are the robots on the front page real people’s?
 
-No, we drew the crowd. The app doesn’t count anybody, so we can’t say how many people have raised one. When it does count, it’ll ask first.
+No, we drew the crowd. The app doesn’t count anybody yet. When it does, it’ll ask first.
 
 ### What’s it got to do with Solana?
 
@@ -845,7 +839,7 @@ It’s born there. Solana’s newest block goes into your bot’s footprint, and
 
 ## Ask us something
 
-If yours isn’t here, write to us at github.com/graysunderland/newapp/issues. That’s a public page, so leave out anything private.
+If yours isn’t here, ask us on GitHub (https://github.com/graysunderland/newapp/issues). That’s a public page, so leave out anything private.
 
 
 ---
@@ -855,13 +849,13 @@ https://graysunderland.github.io/newapp/docs/brand/
 
 # Brand
 
-One word, one mark, one color at a time.
+One word and one mark, in one color.
 
 Download the logo (https://graysunderland.github.io/newapp/brand/twig-logo.zip), as SVG and PNG.
 
 ## The logo
 
-The word and the mark stand side by side at the same height, on a green pill. That’s how it looks at the top of every page. When there’s no room for the word, the pill closes round the mark and it’s a circle.
+The word and the mark stand side by side at the same height, on a green pill. That’s how it looks at the top of every page. When there’s no room for the word, the pill closes around the mark and it’s a circle.
 
 [Picture. The logo on its pill, with the room round it marked. The word twig in black, and next to it the mark, two stems with a bud on each, the same height as the word. They’re on a green pill with round ends. A square as tall as the word fits at each end, and a strip three quarters as tall fits over them and under them.]
 

@@ -15,9 +15,9 @@ Twig is a free app. It runs in your browser, with no account. An Android app is 
 
 Your bot, for real:
 
-- It’s 30 cm tall, it walks, and it has two hands that open and close. It’s designed from parts you can buy today, and in simulation it walks and dances.
-- Every one we send out is one somebody raised. It arrives with its own footprint on its soles, and it knows everything it was taught.
-- The first ten go home in Q3 2027. Nothing is for sale yet.
+- It’s about a foot tall (30 cm), it walks, and it has two hands that open and close. It’s designed from parts you can buy today, and in simulation it walks and dances.
+- Every one we send out will be one somebody raised. It arrives with its own footprint on its soles, and it knows everything it was taught.
+- The first ten go home in Q3 2027, and yours follows in 2028. Nothing is for sale yet.
 
 There is no Twig coin.
 
@@ -43,7 +43,7 @@ There is no Twig coin.
 
 ## The company
 
-- [Why now](https://graysunderland.github.io/newapp/docs/why/): Every home robot turned up a stranger. Yours won’t.
+- [Why now](https://graysunderland.github.io/newapp/docs/why/): Every home robot arrived a stranger. Yours won’t.
 - [How it makes money](https://graysunderland.github.io/newapp/docs/business/): The app’s free. The robot’s the product.
 - [The plan](https://graysunderland.github.io/newapp/docs/plan/): From your phone to your front door, step by step.
 - [What works today](https://graysunderland.github.io/newapp/docs/today/): Everything it does now, how to see it for yourself, and what’s next.
