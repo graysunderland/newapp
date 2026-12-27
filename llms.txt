@@ -1,6 +1,6 @@
 # Twig
 
-> Raise a robot. Twig is a small robot that lives on your phone. It starts with nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it.
+> Raise a robot. Twig starts on your phone knowing nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it. Then your bot will be available to buy in real life and delivered to you, with everything you taught it.
 
 Twig is a free app. It runs in your browser, with no account. An Android app is on its way.
 
@@ -8,48 +8,46 @@ Twig is a free app. It runs in your browser, with no account. An Android app is 
 - You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
 - It practices on your phone, in a model of its own body that has weight and can fall over, and keeps whatever keeps it on its feet. It ends up doing the move its own way.
 - You pick the signal: a word, a clap, a whistle or a pat on the head. “When you whistle, it does your wave.”
+- You can talk to it. It answers with what you’ve taught it, and if it doesn’t know that one, it asks you. Every word it says came from you, and there’s no chatbot in it.
 - The moment it has a name it’s born, and its own footprint comes up on the soles of its feet. It’s made from the newest block on Solana and a number only your phone knows, so no two Twigs have the same one.
 - Everything it learns stays on your phone, and you can keep a copy of all of it in one small file. When you name it, your phone asks a Solana server for the newest block. The question’s the same for everybody, and that server sees your internet address, the way any website does.
 - It works without a camera or a microphone too.
 
-The real one:
+Your bot, for real:
 
-- We’re planning a real one, 30 cm tall, for the robot you’ve raised to move into. The first ten are planned for Q3 2027, and we’ll lend them to homes to try.
-- Nobody’s built one yet, and you can’t buy one. It’s only a plan, so it might change, or not happen at all. Preorders open once we know we can send it.
+- It’s 30 cm tall, it walks, and it has two hands that open and close. It’s designed from parts you can buy today, and in simulation it walks and dances.
+- Every one we send out is one somebody raised. It arrives with its own footprint on its soles, and it knows everything it was taught.
+- The first ten go home in Q3 2027. Nothing is for sale yet.
 
-What it can’t do:
-
-- It isn’t a chatbot, and it won’t make things up.
-- It can’t run a real robot yet.
-- There is no Twig coin and there are no prizes.
+There is no Twig coin.
 
 ## Raise one
 
 - [Start here](https://graysunderland.github.io/newapp/docs/): What Twig is, on one screen.
-- [Raise one](https://graysunderland.github.io/newapp/docs/raise/): The first five minutes, with a camera and a microphone or without.
-- [What it learns](https://graysunderland.github.io/newapp/docs/learns/): How you teach it, what it can learn today, and what it can’t yet.
-- [Talk to it](https://graysunderland.github.io/newapp/docs/talk/): What it says back, and why it never makes anything up.
-- [What it remembers](https://graysunderland.github.io/newapp/docs/memory/): Where every lesson lives, keeping a copy, and a new phone.
+- [Raise one](https://graysunderland.github.io/newapp/docs/raise/): Your first five minutes with it.
+- [What it learns](https://graysunderland.github.io/newapp/docs/learns/): How you teach it, everything it can learn, and what’s next.
+- [Talk to it](https://graysunderland.github.io/newapp/docs/talk/): Every word it says came from you.
+- [What it remembers](https://graysunderland.github.io/newapp/docs/memory/): All of it. How to keep a copy, and move to a new phone.
 - [Settings](https://graysunderland.github.io/newapp/docs/settings/): What each one does.
 
 ## The real one
 
-- [The real one](https://graysunderland.github.io/newapp/docs/real/): How big it’ll be, and the price and date we’re planning.
-- [How it gets made](https://graysunderland.github.io/newapp/docs/making/): From the first one on a desk to the first thousand.
+- [Your bot, for real](https://graysunderland.github.io/newapp/docs/real/): How big it is, what it does and how you’ll get yours.
+- [How it gets made](https://graysunderland.github.io/newapp/docs/making/): One, then ten, then a hundred, then a thousand.
 
 ## Under the hood
 
-- [How it works](https://graysunderland.github.io/newapp/docs/how-it-works/): From the camera to its brain, with real numbers, and how to check them.
+- [How it works](https://graysunderland.github.io/newapp/docs/how-it-works/): From the camera to its brain, with the numbers, and how to check them.
 - [Twig and Solana](https://graysunderland.github.io/newapp/docs/solana/): Born on a block, by a recipe anybody can repeat.
-- [Safety](https://graysunderland.github.io/newapp/docs/safety/): Children, the camera, the battery, and how to report something.
+- [Safety](https://graysunderland.github.io/newapp/docs/safety/): What it sees, and the tests every real one passes.
 
 ## The company
 
-- [Why now](https://graysunderland.github.io/newapp/docs/why/): What’s changed, who tried before, and who’s selling one today.
-- [How it makes money](https://graysunderland.github.io/newapp/docs/business/): One robot, one price, no subscription.
-- [The plan](https://graysunderland.github.io/newapp/docs/plan/): The dates, and what each step has to prove before the next one starts.
-- [What’s real today](https://graysunderland.github.io/newapp/docs/today/): What works now, what works in a simulator, and what doesn’t exist yet.
-- [What could go wrong](https://graysunderland.github.io/newapp/docs/risks/): What could stop Twig, worst first, and what we’d do about it.
+- [Why now](https://graysunderland.github.io/newapp/docs/why/): Every home robot turned up a stranger. Yours won’t.
+- [How it makes money](https://graysunderland.github.io/newapp/docs/business/): The app’s free. The robot’s the product.
+- [The plan](https://graysunderland.github.io/newapp/docs/plan/): From your phone to your front door, step by step.
+- [What works today](https://graysunderland.github.io/newapp/docs/today/): Everything it does now, how to see it for yourself, and what’s next.
+- [The hard parts](https://graysunderland.github.io/newapp/docs/risks/): What decides it, and what we do about each one.
 - [Questions](https://graysunderland.github.io/newapp/docs/questions/): Short answers, and how to get in touch.
 - [Brand](https://graysunderland.github.io/newapp/docs/brand/): The logo, how to use it, and the files.
 
