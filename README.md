@@ -2,8 +2,8 @@
 
 # Twig
 
-Raise a robot. It starts with nothing, and everything it ever knows comes from you.
+Raise a robot on your phone, then bring it home. It starts with nothing, and everything it ever knows comes from you.
 
-**[Raise yours](https://graysunderland.github.io/newapp/play/)** · [How it learns](https://graysunderland.github.io/newapp/how/)
+**[Raise yours](https://graysunderland.github.io/newapp/play/)** · [Docs](https://graysunderland.github.io/newapp/docs/) · [The plan](https://graysunderland.github.io/newapp/docs/plan/)
 
 This is the built site. Something not right? [Tell us](https://github.com/graysunderland/newapp/issues).
