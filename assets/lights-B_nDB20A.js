@@ -116,7 +116,7 @@ float along(vec2 g) {
 #endif
 `;function F(e){const t=(o,n,p=!1)=>{e.includes(o)||console.warn(`The stage has changed. The front page can't find where to put its lights (“${o.slice(0,40)}”).`),e=e.replace(o,()=>p?o+n:n+o)};t(`void main() {
   row = vI.x;`,$),t("/* Its left eye is on the viewer's right. */",z),t("vec4 wet = T(",L);const i=e.indexOf(`#ifndef PAGE
-  /* A ball of light.`),a=e.indexOf("#endif",i);return i<0||a<0?console.warn("The stage has changed. The front page can’t find its ball of light."):e=e.slice(0,i)+k+e.slice(a+6),t("/* On a page there is nothing behind it but the page. */",I),e}function D(e){const t=(o,n)=>{e.includes(o)||console.warn(`The stage has changed. The front page can’t find a light on its floor (“${o.slice(0,40)}”).`),e=e.replace(o,`${o}
+  /* A ball of light.`),a=e.indexOf("#endif",i);return i<0||a<0?console.warn("The stage has changed. The front page can’t find its ball of light."):e=e.slice(0,i)+k+e.slice(a+6),t("/* On a page there is nothing behind it but the page. */",I),t("vec3(.93) * (.80 + .22 * full)"," * (1. - .47 * hush)",!0),e}function D(e){const t=(o,n)=>{e.includes(o)||console.warn(`The stage has changed. The front page can’t find a light on its floor (“${o.slice(0,40)}”).`),e=e.replace(o,`${o}
 #ifdef LIT
  * ${n}
 #endif

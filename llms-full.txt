@@ -348,7 +348,7 @@ As tall as a school ruler, plus its twig.
 4. It’s delivered to you.
 5. Hold your phone to it. Your bot moves across, opens its eyes, knows its name and says hello the way you do.
 
-- Then you keep teaching it, on your phone or by moving its arms yourself. You feed it and put it to bed (https://twigbot.app/docs/care/#real) from the same app.
+Then you keep teaching it, on your phone or by moving its arms yourself. You feed it and put it to bed (https://twigbot.app/docs/care/#real) from the same app.
 
 Every robot we send out will be one somebody raised. We won’t sell blank ones.
 
@@ -411,10 +411,10 @@ It’s designed, and in simulation it walks and copies people’s moves. Next it
 
 | What it did | Stayed up, out of 48 |
 |---|---|
-| A real person’s dance for four seconds, both feet down | 46 |
+| A real person’s move for four seconds, both feet down | 46 |
 | Walked for ten seconds on a flat floor, at 6 cm a second | 46 |
 
-The dance has about half the lean and sway of the person who did it. Shoves, turns and slopes are next. We ran these on December 24, 2026.
+The move has about half the lean and sway of the person who did it. Shoves, turns and slopes are next. We ran these on December 24, 2026.
 
 ## What the first one proves
 
@@ -664,7 +664,7 @@ They all had to sell a robot to somebody who’d never met it. We don’t. And w
 
 ## Who’s closest
 
-Sony’s aibo learns up to 30 tricks if you move its front paws (https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970107.html). Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another. Here are ten robot pets you can buy today (https://twigbot.app/robot-pets/), and what each one really does.
+Sony’s aibo learns up to 30 tricks if you move its front paws (https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970107.html). Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another. Here are ten robot pets (https://twigbot.app/robot-pets/), and what each one really does.
 
 ## What nobody can copy
 

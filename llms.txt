@@ -56,7 +56,7 @@ There is no Twig coin.
 ## More to read
 
 - [Robot names](https://twigbot.app/robot-names/): Hundreds of good ones, and a robot to try them on.
-- [Robot pets](https://twigbot.app/robot-pets/): Ten you can buy today, and what each one really does.
+- [Robot pets](https://twigbot.app/robot-pets/): Ten of them, and what each one really does.
 - [Virtual pets](https://twigbot.app/virtual-pets/): From an egg on a keychain to a robot at your door.
 
 ## Optional
