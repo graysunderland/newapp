@@ -6,6 +6,8 @@ Twig is a robot you raise. It wakes up on your phone knowing nothing, and everyt
 
 Show it how you wave. It copies you and falls over, then practices until it’s got a wave of its own. Say good morning, and it asks what to say back. Tomorrow it knows.
 
+It needs you, too. It gets hungry, bored, dusty and sleepy, and you look after it (https://twigbot.app/docs/care/). It asks the way you taught it to.
+
 Then it comes home. Your bot will be available to buy in real life and delivered to you, with everything you taught it. It’s about a foot tall.
 
 ## Raise one
@@ -41,10 +43,14 @@ A tablet or a computer works too. Turn the sound up, because it talks. On an iPh
 3. Now it’s born. It sits down to look at its feet, and a footprint (https://twigbot.app/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
 5. It tries, and usually falls over. Then it practices for up to twelve seconds, and shows you its own version.
-6. Press “Something new”, then “Show”, and do something else. It asks when to do this one. Pat its head, and that’s when.
-7. Press “Something new”, then “Talk”, and say good morning. It asks what to say back. Tell it, then say good morning again.
+6. Learning makes it hungry. Show it what you do when you’re hungry, and from now on that’s how it asks. Then give it its dinner (https://twigbot.app/docs/care/).
+7. Rub your thumbprint off its face, play one game, and pull the light down. It has a minute’s nap, and practices your hello in its sleep.
 
-Then put your phone away. Next time you look, it says hello the way you showed it.
+Then put your phone away. Next time you look, it’s up already, and it says hello the way you showed it.
+
+## After that
+
+Press “Show” and do something else. It asks when to do this one. Pat its head, and that’s when. Press “Talk” and say good morning. It asks what to say back, so tell it, then say good morning again.
 
 ## With a camera
 
@@ -98,11 +104,11 @@ Once it’s got it, it asks when to do it. Pick one:
 
 ## What you can teach it now
 
-Any move you can show it, and anything you can say. It starts by asking for three things: how you say hello, how you say thank you, and how you dance when nobody’s looking. After that it’s up to you. For ideas, press “Show”, then “Like what?”.
+Any move you can show it, and anything you can say. It starts by asking how you say hello. It asks for the rest when it needs them: what you do when you’re hungry, how you yawn, how you say goodnight. After that it’s up to you. For ideas, press “Show”, then “Like what?”.
 
 | What | How you teach it |
 |---|---|
-| A dance, or any other move | Show the camera, for up to six seconds. Or move it yourself, for up to eight |
+| A move | Show the camera, for up to six seconds. Or move it yourself, for up to eight |
 | Something to say | Say it while it’s watching you |
 | What to say back to you | Talk to it (https://twigbot.app/docs/talk/) |
 | Its name | Say it or type it |
@@ -128,12 +134,12 @@ Say something, and it answers with what you’ve taught it. If it doesn’t know
 
 ## How it goes
 
-Press “Talk”, or “Type it” if you’d rather not say it out loud. Say yours knows two things so far, “good morning” and your dance:
+Press “Talk”, or “Type it” if you’d rather not say it out loud. Say yours knows two things so far, “good morning” and your big stretch:
 
 | You say | What it does |
 |---|---|
 | “Good morning” | Says it back, because that’s what you taught it |
-| “Dance” | Does your dance |
+| “Stretch” | Does your stretch |
 | “What’s for dinner?” | Says “What’s for dinner?” in its own voice, and waits to be told |
 | “Tacos” | Keeps that. Ask it again tomorrow, and that’s its answer |
 
@@ -157,6 +163,62 @@ The screen says “Listening”. Press that and its ears shut. They shut by them
 ---
 
 
+https://twigbot.app/docs/care/
+
+# Looking after it
+
+It gets hungry, bored, dusty and sleepy. It asks the way you taught it to.
+
+## How it asks
+
+You show it what you do when you’re hungry, and that’s how it asks for dinner. Its yawn is your yawn. So you know what yours wants from across the room, and nobody else does.
+
+Get there before it needs words and it’s all hearts.
+
+## What it needs
+
+| What | What you’ll see | What you do |
+|---|---|---|
+| Food | The light in its tummy goes down | Carry a light up to its mouth, or catch a color with your camera |
+| Play | It fidgets the way you do | Play one of its games. Teaching it something counts too |
+| A wipe | Dust, and your fingerprints on its glass | Rub its face |
+| Bed | It yawns, and leans on nothing | Pull the light down |
+
+It was born with a favorite color, one it can’t stand, and a spot where it’s ticklish. It won’t tell you which. You find out.
+
+## Its games
+
+| Game | How it goes |
+|---|---|
+| Which way? | Guess which way it’ll look. It always gives it away, and only yours does it like that |
+| Peekaboo | Cover its eyes, and let go just before it peeks |
+
+## At night
+
+It goes to bed at half past ten, and after a few good nights it keeps your hours. While it’s asleep it practices what you taught it. It dreams about it too, in the color of its dinner.
+
+A good day makes a better night. Put it to bed fed, played with and clean, and it practices three things and not one.
+
+## Who it turns into
+
+It picks things up from how you treat it. Rub its head a lot, and it starts leaning into your finger. Say good night every night, and it lies down when the light goes. After a month it makes up a move of its own, out of two of yours.
+
+It’s all under “Life”: how old it is, what it got from you, and a line for every day in the colors it ate.
+
+## When you’re away
+
+It waits. After a day and a half it folds itself up and gathers dust. Wipe its glass, and its eyes open under your finger.
+
+It never dies, and nothing you’ve taught it is ever lost.
+
+## When the real one’s home
+
+[Next] You look after it from the same app. Tired is its battery, so it yawns your yawn and you carry it to its seat. It still wants dinner, and you hold your phone up to its face. Then you wipe its glass, with a cloth this time.
+
+
+---
+
+
 https://twigbot.app/docs/memory/
 
 # What it remembers
@@ -171,9 +233,9 @@ It’s kept in the browser you raised it in, and it saves by itself. We can’t 
 
 ## Keep a copy
 
-There’s only one of yours, so keep a spare. Press the gear, then “Keep a copy”. Everything it knows goes into one small file, like “Biscuit 24 Dec 2026.twig”. On an iPhone, choose “Save to Files”. Anywhere else, it’s with your downloads.
+There’s only one of yours, so keep a spare. Open “Life”, then press “Keep a copy”. Everything it knows goes into one small file, like “Biscuit Dec 24 2026.twig”. On an iPhone, choose “Save to Files”. Anywhere else, it’s with your downloads.
 
-That file is your robot. Whoever has it has yours, dance and all, so look after it.
+That file is your robot. Whoever has it has yours, hello and all, so look after it.
 
 ## Keep it safe
 
@@ -191,7 +253,7 @@ Keep both and there are two of it from then on, each learning its own things.
 
 ## Make it forget
 
-Under the buttons there’s a small line for each thing it knows. Press one, then “Forget that”. You’ve got a few seconds to change your mind. Settings (https://twigbot.app/docs/settings/#delete) has a button for everything at once.
+Everything it knows is under “Brain”. Press one, then “Forget that”. While you’re still on that page you can bring it back. Settings (https://twigbot.app/docs/settings/#delete) has a button for everything at once.
 
 ## If something goes wrong
 
@@ -209,15 +271,13 @@ https://twigbot.app/docs/settings/
 
 Press the gear, at the top right. Your robot stands above the list, and whatever you change happens to it while you watch.
 
-The gear’s there whenever the screen says “Show me something, or talk to me”. Anywhere else, “Not now” gets you to that.
+The gear’s on Home, Brain and Life, the three words along the bottom. Brain has everything it knows: press one to see it again, change it or make it forget. Life has its birthday, its feet and what it got from you.
 
 ## Your robot
 
 | Setting | What it does |
 |---|---|
 | Change its name | It keeps everything it knows, and its feet stay the same |
-| Its feet | Its footprint, its birthday and its Solana block, with a picture to share |
-| What it knows | Every lesson. Press one to see it again, change it or make it forget |
 
 ## Look, sound and movement
 
@@ -274,7 +334,7 @@ As tall as a school ruler, plus its twig.
 4. It’s delivered to you.
 5. Hold your phone to it. Your bot moves across, opens its eyes, knows its name and says hello the way you do.
 
-Then you keep teaching it, on your phone or by moving its arms yourself.
+- Then you keep teaching it, on your phone or by moving its arms yourself. You feed it and put it to bed (https://twigbot.app/docs/care/#real) from the same app.
 
 Every robot we send out will be one somebody raised. We won’t sell blank ones.
 
@@ -289,7 +349,7 @@ This is the design we’re building to.
 | Moving | It walks, turns at the waist, and opens and closes both hands |
 | Motors | 25, from its ankles to its twig |
 | Lifting | A small egg, at arm’s length |
-| Battery | About four hours sitting with you, less when it’s dancing |
+| Battery | About four hours sitting with you, less when it’s up and about |
 | Internet | It doesn’t need any |
 
 ## In the box
@@ -325,7 +385,7 @@ https://twigbot.app/docs/making/
 
 # How it gets made
 
-It’s designed, and it walks and dances in simulation. Next it stands on a desk. Then ten go home, then a hundred, then a thousand.
+It’s designed, and in simulation it walks and copies people’s moves. Next it stands on a desk. Then ten go home, then a hundred, then a thousand.
 
 ## The design
 
@@ -517,7 +577,7 @@ What it sees and hears stays on your phone. And no real one goes on sale until i
 
 ## Who it’s for
 
-Anyone 13 and up. When you’re showing it a dance, clear some room and look out for anyone small.
+Anyone 13 and up. When you’re showing it a big move, clear some room and look out for anyone small.
 
 ## The camera and the microphone
 
@@ -569,7 +629,7 @@ The same brain, in a phone and then on a table.
 
 A home robot comes out of the box knowing what a factory put in it. In studies that left robots in people’s homes, many people used them less and less, or stopped (https://arxiv.org/html/2205.09052).
 
-Twig starts at the other end. You raise it for free, on the phone you’ve already got. By the time it has a body it’s got your name for it, your hello and your bad dancing, and there isn’t another one like it.
+Twig starts at the other end. You raise it for free, on the phone you’ve already got. By the time it has a body it’s got your name for it, your hello and your yawn, and there isn’t another one like it.
 
 ## What’s changed
 
@@ -629,7 +689,7 @@ In the nineties Bandai had to guess. It made far more toy pets than people wante
 [Next] A bot you live with keeps wanting things:
 
 - new soles with its own footprint on them, and new knees
-- clothes
+- clothes and new shells, tried on in the app first
 - a second seat to charge on, for another room
 - a second body for the same brain
 
@@ -637,6 +697,7 @@ The Toniebox shows how far that goes. It plays a story when a child stands a fig
 
 ## What’s never for sale
 
+- Looking after it. Its food, its games and its sleep are free, for good.
 - What you’ve taught it. It’s yours.
 - Anything about you, or a place for ads. The app sends us nothing.
 - A coin. There isn’t one.
@@ -699,20 +760,22 @@ The app’s built, and it opens soon. Here’s everything it does, and how to se
 | What it does | See for yourself |
 |---|---|
 | You raise it on your phone | It opens soon |
-| It learns a move from your camera, or from your finger | Dance at it. Or take hold of its arm and move it |
+| It learns a move from your camera, or from your finger | Wave at it. Or take hold of its arm and move it |
 | It practices in a body that can fall over | Watch the tries count up |
 | It never does a move the same way twice | Ask for the same move twice, and look for the difference |
 | It does things on cue | Teach it something for two claps. Then clap three times |
 | You can talk to it, in words you’ve taught it | Press “Talk” and ask it something it doesn’t know. It asks you |
+| It gets hungry, bored, dusty and sleepy, and asks the way you do (https://twigbot.app/docs/care/) | Skip its lunch, and watch what it does |
+| It practices in its sleep, and dreams about it | Turn its light off, and keep watching its face |
 | It remembers all of it | Close it, and open it again tomorrow |
-| It’s born on a Solana block, with a footprint of its own | Look the block up in “Its feet”, in settings. Then make its feet again (https://twigbot.app/docs/solana/#recipe) yourself |
+| It’s born on a Solana block, with a footprint of its own | Look the block up in “My feet”, under “Life”. Then make its feet again (https://twigbot.app/docs/solana/#recipe) yourself |
 | You can keep a copy, and bring it back | Keep one, delete everything, then open it |
 | It works with no internet | Open it once, turn the internet off and open it again |
 | What it sees and hears stays on your phone | Watch the network panel (https://twigbot.app/docs/how-it-works/#check) |
 
 ## In simulation
 
-Its body walks and dances on our computers. In each test, 46 out of 48 (https://twigbot.app/docs/making/#simulator) stayed up. Next we build it.
+On our computers its body walks and copies people’s moves. In each test, 46 out of 48 (https://twigbot.app/docs/making/#simulator) stayed up. Next we build it.
 
 ## Next
 
@@ -725,7 +788,7 @@ Its body walks and dances on our computers. In each test, 46 out of 48 (https://
 | Knowing what things are (https://twigbot.app/docs/learns/#next), and small jobs | 2027 |
 | Its whole brain on Solana (https://twigbot.app/docs/solana/#later), if you want it there | 2027 |
 
-Last checked December 27, 2026.
+Last checked December 30, 2026.
 
 
 ---
@@ -793,6 +856,10 @@ Any move you can show it, anything you can say, and when to do each one. What it
 
 You can talk to it, and it answers with what you’ve taught it. Say something new, and it asks what to say to that. There’s no chatbot in it. Talk to it (https://twigbot.app/docs/talk/) shows how it goes.
 
+### Do I have to look after it?
+
+It gets hungry, bored, dusty and sleepy, and it asks. Looking after it (https://twigbot.app/docs/care/) has all of it. Leave it for a week and it folds itself up and waits. It never gets ill, and it never dies.
+
 ### Will it remember everything?
 
 Yes, everything you teach it. It’s kept on your phone, so keep a copy (https://twigbot.app/docs/memory/#copy) as well.
@@ -817,7 +884,7 @@ Yes. That’s the whole point of it. Your bot moves out of your phone and into i
 
 ### Can I keep teaching it?
 
-Yes, on your phone or by moving its arms yourself.
+Yes, on your phone or by moving its arms yourself. You feed it, clean it and put it to bed from the same app too.
 
 ### What happens to mine if you stop?
 

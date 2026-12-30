@@ -30,6 +30,7 @@ There is no Twig coin.
 - [Raise one](https://twigbot.app/docs/raise/): Your first five minutes with it.
 - [What it learns](https://twigbot.app/docs/learns/): How you teach it, everything it can learn, and what’s next.
 - [Talk to it](https://twigbot.app/docs/talk/): Every word it says came from you.
+- [Looking after it](https://twigbot.app/docs/care/): Food, games, a clean face and bed. And who it turns into.
 - [What it remembers](https://twigbot.app/docs/memory/): All of it. How to keep a copy, and move to a new phone.
 - [Settings](https://twigbot.app/docs/settings/): What each one does.
 

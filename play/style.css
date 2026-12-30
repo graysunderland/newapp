@@ -2,6 +2,7 @@
 /* Each of them is a real colour here, not just some words, so the page can fade from one look to the other as one thing. */
 @property --ink { syntax: "<color>"; inherits: true; initial-value: #0B0C0E; }
 @property --paper { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
+@property --logo { syntax: "<color>"; inherits: true; initial-value: #0B0C0E; }
 @property --mist { syntax: "<color>"; inherits: true; initial-value: #F4F4F2; }
 @property --line { syntax: "<color>"; inherits: true; initial-value: #E8E8E5; }
 @property --stone { syntax: "<color>"; inherits: true; initial-value: #63676E; }
@@ -11,7 +12,7 @@
 /* Something that's dark whatever the page is. */
 .dark { --ink: #FFFFFF; --paper: #0B0C0E; --logo: #7CE92B; --mist: #17181B; --line: #2A2C31; --stone: #A0A4AB; }
 /* The lights going on or off. The five colours fade and everything made of them goes along, so for that moment nothing may fade by itself. */
-:root.turning { transition: --ink 420ms var(--ease), --paper 420ms var(--ease), --mist 420ms var(--ease), --line 420ms var(--ease), --stone 420ms var(--ease); }
+:root.turning { transition: --ink 420ms var(--ease), --paper 420ms var(--ease), --logo 420ms var(--ease), --mist 420ms var(--ease), --line 420ms var(--ease), --stone 420ms var(--ease); }
 .turning *, .turning *::before, .turning *::after { transition-property: transform, translate, scale, rotate, opacity !important; }
 @media (prefers-reduced-motion: reduce) { :root.turning { transition: none; } }
 
@@ -39,6 +40,21 @@ html, body { height: 100%; background: var(--paper); color: var(--ink); overflow
 body { font: 400 var(--small)/1.4 var(--font); letter-spacing: -.011em; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; user-select: none; -webkit-user-select: none; }
 #app { position: relative; width: 100%; height: 100%; background: var(--paper); overflow: hidden; }
 canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+/* Home, Brain and Life. They have the bottom of the page, or its left side when the phone's lying down, and everything else keeps clear of them: that's what --bar and --rail are for. */
+/* The rail's as wide as its words are when somebody likes big letters. On a phone that's lying down there's only so much of that to go round. */
+:root { --bar: 0px; --rail: 0px; } #app { --word: max(14px, .88 * var(--small)); } @media (max-height: 599px) { #app.side { --word: min(max(14px, .88 * var(--small)), 21px); } } #app.placed { --bar: calc(50px + var(--b)); } #app.placed.side { --bar: 0px; --rail: calc(max(70px, 3.1 * var(--word) + 14px) + var(--l)); } #app.placed:not(.side) { --foot: calc(var(--bar) + clamp(6px, 1.6vh, 18px)); }
+#places { position: absolute; z-index: 7; left: 0; right: 0; bottom: 0; height: var(--bar); padding: 0 calc(8px + var(--r)) var(--b) calc(8px + var(--l)); display: none; justify-content: center; align-items: stretch; gap: 4px; font-size: var(--word); } .placed #places { display: flex; }
+#places button { position: relative; flex: 0 1 max(96px, 3em); min-width: 0; padding: 0 4px 9px; font-weight: 500; line-height: 1.2; color: var(--stone); transition: color .2s; } #places button[aria-current] { color: var(--ink); } #places button:focus-visible { outline-offset: -4px; border-radius: 14px; }
+#places span { position: relative; } #places button:active span { opacity: .6; }
+/* The one you're in is signed. */
+#places i { position: absolute; left: 50%; bottom: 5px; width: 34px; height: 10px; margin-left: -17px; pointer-events: none; } #places svg { display: block; width: 100%; height: 100%; } #places path { stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-dasharray: 1; animation: sign .55s .04s var(--settle) both; } @keyframes sign { from { stroke-dashoffset: 1; } }
+/* A bud, on the word there's something new behind. */
+#places .new span::after { content: ""; position: absolute; left: calc(100% + 3px); top: -.05em; width: 8px; height: 8px; border-radius: 50%; background: var(--bud); animation: bud .5s var(--snap) both; } @keyframes bud { from { transform: scale(0); } }
+.side #places { top: 0; right: auto; width: var(--rail); height: auto; padding: 0 0 0 var(--l); flex-direction: column; justify-content: center; gap: 6px; } .side #places button { flex: 0 0 56px; }
+@media (hover: hover) { #places button:hover { color: var(--ink); } }
+:root[data-still] #places path, :root[data-still] #places .new span::after { animation: none; } @media (forced-colors: active) { #places path { stroke: Highlight; } #places .new span::after { background: Highlight; forced-color-adjust: none; } }
+/* Up close there's more of it than fits. It goes off into the page before the words start, the way a photo of somebody does. */
+#app:is([data-step="wipe"], [data-step="catch"]):not(.side) > canvas:first-of-type { -webkit-mask-image: linear-gradient(#000 calc(var(--shot) - 7rem), #0000 calc(var(--shot) + .25rem)); mask-image: linear-gradient(#000 calc(var(--shot) - 7rem), #0000 calc(var(--shot) + .25rem)); }
 #ink { pointer-events: none; z-index: 3; }
 #robot { position: absolute; z-index: 1; touch-action: none; outline: none; cursor: pointer; border-radius: 28px; }
 #robot:focus-visible { box-shadow: inset 0 0 0 3px var(--ink); }
@@ -73,7 +89,7 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 .go { display: inline-flex; align-items: center; justify-content: center; gap: .55em; background: var(--ink); color: var(--paper); }
 .go:active, .quiet:active { transform: scale(.95); transition-duration: .08s; }
 .go svg, #live svg, #out svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.go svg { margin-left: -.2em; }
+.go svg { margin-left: -.2em; } .go.after { flex-direction: row-reverse; } .go.after svg { margin: 0 -.2em 0 0; }
 /* Two that matter the same are the same size. */
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(100%, 16.5em); container-type: inline-size; }
 .pair .go { padding-inline: .6em; }
@@ -126,6 +142,37 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 /* No room for the word on a narrow one, next to its head. */
 @media (max-width: 359px) { #live { padding: 0 .55em; } #live-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 
+/* The light's being pulled down, and the words change over in the middle of that. */
+:root.turning.dusk { transition: --ink .14s linear, --stone .14s linear; }
+/* Looking after it. Something to press for each thing it needs, with its name under it. When there isn't much of one left there's a ring round it that says how much. When it's asking for one, that's the black one, and the pair over it steps back. */
+#needs { --ring: calc(var(--tap) + 4px); display: flex; justify-content: center; gap: calc((100% - 4 * var(--ring)) / 3); width: min(100%, 16.5em); margin-top: 18px; }
+.need { position: relative; width: var(--ring); display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: max(12px, .78em); line-height: 1.3; color: var(--stone); animation: up .5s var(--settle) both; } .need b { position: relative; width: var(--ring); height: var(--ring); border-radius: 50%; transition: transform .5s var(--snap); } .need span:empty { display: none; } .need.asks span { color: var(--ink); font-weight: 500; } .need:nth-child(2) { animation-delay: .04s; } .need:nth-child(3) { animation-delay: .08s; } .need:nth-child(4) { animation-delay: .12s; }
+.need::after { content: ""; position: absolute; inset: -6px -8px; } @media (max-width: 599px) and (max-height: 459px) { .need::after { inset: -6px -3px; } }
+.need:active b { transform: scale(.92); transition-duration: .08s; }
+.need .ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 3.5; } .need .all { stroke: var(--line); } .need .now { stroke: var(--ink); stroke-linecap: round; transition: stroke-dasharray .7s var(--settle), stroke .3s; } .drain .now { transition: stroke-dasharray 1.7s cubic-bezier(.5, 0, .2, 1); }
+.need i { position: absolute; inset: 11%; border-radius: 50%; display: grid; place-items: center; background: var(--mist); color: var(--ink); transition: background .3s, color .3s; } .need i svg { width: 58%; height: 58%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.need.asks i { background: var(--ink); color: var(--paper); } 
+.second .pair .go { background: var(--mist); color: var(--ink); }
+.need.more .now { animation: fill .9s var(--settle); } @keyframes fill { 0%, 45% { stroke: var(--bud); } }
+/* A short phone held upright, or one that's lying down with no height to spare: the icons say it, and the names are still read out. */
+@media (max-height: 619px) and (max-aspect-ratio: 6/5) { #needs { margin-top: 12px; } .need > span { display: none; } }
+@media (max-height: 459px) { .column .need > span { display: none; } }
+/* On its side they go down the edge, where the other thumb is. */
+.column #needs:not(.one) { position: absolute; top: 50%; right: max(20px, var(--r) + 8px); width: auto; margin: 0; flex-direction: column; justify-content: center; gap: 12px; transform: translateY(-50%); } .column #words:has(#needs:not([hidden], .one)) { padding-right: calc(max(20px, var(--r) + 8px) + var(--tap) + 28px); }
+/* Something round to pick: a light to eat, or a game. */
+#plate { display: flex; justify-content: space-between; align-items: flex-start; width: min(100%, max(16.5em, 4 * var(--tap) + 68px)); margin-top: 16px; } @media (max-width: 300px) { #plate { padding-inline: 6px; } }
+/* Then there's nothing between them and the words, and nothing between the words and the way out while its face is being wiped. */
+#words:has(#plate:not([hidden])) #do:empty, [data-step="wipe"] #do:empty { display: none; }
+.round { --d: calc(var(--tap) + 8px); width: min(var(--d), 22%); display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: max(12px, .82em); line-height: 1.3; color: var(--stone); white-space: nowrap; touch-action: none; user-select: none; -webkit-user-select: none; animation: up .5s var(--settle) both; } .round:nth-child(2) { animation-delay: .04s; } .round:nth-child(3) { animation-delay: .08s; } .round:nth-child(4) { animation-delay: .12s; } .round:nth-child(5) { animation-delay: .16s; }
+/* On its own it's what you press to take a picture, so it's where that always is, and a size up. */
+#plate > :only-child { margin-inline: auto; width: var(--d); } @media (min-height: 560px) { #plate > :only-child { --d: calc(var(--tap) + 22px); } }
+.round b { width: 100%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--mist); color: var(--ink); transition: background .3s, color .3s, box-shadow .4s, transform .5s var(--snap); } .round b svg { width: 42%; height: 42%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.round.lit b { background: radial-gradient(circle at 50% 46%, #fff 0 14%, color-mix(in srgb, var(--c) 55%, #fff) 34%, var(--c) 72%); box-shadow: 0 0 22px color-mix(in srgb, var(--c) 50%, transparent); }
+.round.gone b { background: none; box-shadow: inset 0 0 0 2px var(--line); } .round.empty b { background: none; box-shadow: none; border: 2px dashed var(--stone); } .round.asks b { background: var(--ink); color: var(--paper); }
+.round:active b { transform: scale(.93); transition-duration: .08s; } #plate.many { width: 100%; max-width: 21em; } #plate.many .round { width: min(var(--d), 17.4%); }
+@media (hover: hover) { .round.empty:hover b { background: var(--mist); } .round:not(.lit, .gone, .empty, .asks):hover b { background: var(--line); } }
+@media (hover: hover) { .need:hover i { background: var(--line); } .need.asks:hover i { background: color-mix(in srgb, var(--ink) 86%, var(--paper)); } .second .pair .go:hover { background: var(--line); } }
+
 /* What it knows. If that's more than fits you can push it along, and it fades out where there's more. */
 #knows { margin-top: 10px; display: flex; gap: 2px; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
 #knows::-webkit-scrollbar { display: none; }
@@ -148,14 +195,17 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 .side #line { min-height: 0; justify-items: start; }
 /* The first of its lines starts where the words do, and so does what's in a quiet button: they've all got room round them that you can't see. */
 .side #knows { margin-left: -11px; max-width: calc(100% + 11px); } .side #knows.more { margin-left: -23px; max-width: calc(100% + 23px); }
+.side #plate { margin-top: 12px; } .side #needs { margin-top: 14px; justify-content: flex-start; }
 .side #do { justify-content: flex-start; margin-left: -.95em; width: calc(100% + .95em); }
 .side .go:not(.pair .go), .side .pair { margin-left: .95em; max-width: calc(100% - .95em); }
 
 @media (prefers-reduced-motion: reduce) {
-  .go, .quiet, #out, #live { animation: none; transition: none; } #logo { transition: none; }
+  .go, .quiet, #out, #live, .need, .round, .need.more .now { animation: none; transition: none; } #logo, .need .now, .need b, .need i, .round b { transition: none; }
   .gap[data-is="ask"] path, #live::before { animation: none; }
   #live::before { opacity: 0; }
 }
+/* A light it saved for you, and what the whole room does when you take it. */
+.shine { position: absolute; z-index: 2; inset: -20%; pointer-events: none; background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--c) 82%, transparent), transparent 60%); }
 /* The picture's gone. This is where the robot was. */
 #blank { position: absolute; z-index: 2; padding: 0 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; text-wrap: balance; color: var(--stone); } #blank .quiet { animation: none; }
 /* Its footprints, when it's in another window. */
@@ -163,7 +213,7 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 @keyframes print { from { opacity: 0; } }
 :root[data-still] #trail use { animation: none; }
 
-@media (forced-colors: active) { .go { border: 2px solid ButtonText; } .gap path { stroke: CanvasText; } }
+@media (forced-colors: active) { .go { border: 2px solid ButtonText; } .need .now { stroke: ButtonText; } .need .all { stroke: GrayText; } .need.asks i { background: Highlight; color: HighlightText; forced-color-adjust: none; } .gap path { stroke: CanvasText; } }
 
 /* The lights going on or off. The paper takes as long as the room does (DUSK in room.ts), and what's written on it changes over at the one grey that black and white can both be read on. That grey comes a little later on the way down than on the way up. */
 @property --paper { syntax: "<color>"; inherits: true; initial-value: #FFFFFF; }
@@ -186,7 +236,7 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 #gear { right: calc(8px + var(--r)); z-index: 5; color: var(--stone); }
 #gear svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; transition: transform .7s var(--snap); }
 #gear:active svg { transform: rotate(45deg); }
-#app:not([data-step="home"]) #gear { display: none; }
+#app:not([data-step="home"], [data-step="asleep"].placed, .cog) #gear { display: none; }
 #app[data-step="home"] #live { right: calc(60px + var(--r)); }
 
 /* ---------------------------------------- where it all goes. index.ts says how big, and the robot has the rest */
@@ -210,15 +260,31 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 .wide .leaf header { text-align: left; }
 .wide .leaf { background: linear-gradient(90deg, #0000, var(--veil) 40px); }
 
+/* ---------------------------------------- its brain and its life */
+/* The list goes on under the three words, so it fades out just before it gets there. */
+.placed .leaf { -webkit-mask-image: linear-gradient(#0000, #000 22px calc(100% - 26px), #0000); mask-image: linear-gradient(#0000, #000 22px calc(100% - 26px), #0000); }
+#settings[data-place] .page { padding-bottom: 40px; }
+#settings[data-place] .leaf .press .go { min-height: 48px; }
+/* A line for every day, one beside the other, in the light it ate. */
+.lived { text-align: center; } .days { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; margin: 0 auto; touch-action: pan-y; }
+.days i { flex: none; width: 9px; height: 58px; display: grid; place-items: center; } .days i::before { content: ""; width: 4px; height: var(--tall); border-radius: 4px; background: var(--c); transition: transform .35s var(--snap); animation: grown .5s calc(var(--i) * 9ms) var(--settle) both; transform-origin: 50% 50%; } .days i.on::before { transform: scale(1.75, 1.22); }
+@keyframes grown { from { scale: 1 0; } }
+.lived .line { min-height: 1.4em; margin-top: 4px; } .wide .lived { text-align: left; } .wide .days { justify-content: flex-start; margin-left: -2px; }
+.alldays .quiet { min-height: 44px; font-size: .9375rem; animation: none; }
+/* A color it told you about. */
+.taste { display: inline-flex; align-items: center; gap: .5em; } .taste i { width: 1em; height: 1em; border-radius: 50%; background: radial-gradient(circle at 50% 44%, #fff 0 8%, color-mix(in srgb, var(--c) 60%, #fff) 30%, var(--c) 74%); }
+.drawn.blank { stroke: var(--rule); stroke-dasharray: .1 5; }
+:root[data-still] .days i::before { animation: none; transition: none; }
+
 /* ---------------------------------------- the rows */
 .group { margin-top: 34px; }
-header + .group { margin-top: 20px; }
+header + .group { margin-top: 20px; } header + .group:has(h2) { margin-top: 32px; }
 .group h2 { font: 500 .9375rem/1.3 var(--font); letter-spacing: -.008em; color: var(--stone); margin-bottom: 4px; }
 .row { position: relative; display: flex; align-items: center; gap: 4px 14px; width: 100%; min-height: 56px; padding: 9px 0; text-align: left; }
 .row[hidden] { display: none; }
 .row:not([hidden]) ~ .row::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--line); }
 .what { flex: 1 1 0; min-width: 0; } .what > * { display: block; } .what > small { font-size: .9375rem; line-height: 1.32; color: var(--stone); margin-top: 1px; text-wrap: pretty; }
-.name, .leaf li { overflow-wrap: break-word; text-wrap: pretty; }
+.name, .value, .leaf li { overflow-wrap: break-word; text-wrap: pretty; }
 .value { flex: none; max-width: 66%; color: var(--stone); text-align: right; font-variant-numeric: tabular-nums; }
 .value:empty { display: none; }
 .to { flex: none; width: 20px; height: 20px; margin: 0 -5px 0 -8px; fill: none; stroke: var(--stone); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
