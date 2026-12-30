@@ -66,7 +66,7 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 [role="button"] { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
-[data-hand] :focus-visible, [data-hand] .row:focus-visible::after { outline: none; } [data-hand] #robot:focus-visible { box-shadow: none; }
+[data-bare] :focus-visible, [data-bare] .row:focus-visible::after { outline: none; } [data-bare] #robot:focus-visible { box-shadow: none; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
@@ -181,11 +181,14 @@ button { font: inherit; letter-spacing: inherit; color: inherit; background: non
 #words:has(#plate:not([hidden])) #do:empty, [data-step="wipe"] #do:empty { display: none; }
 .round { --d: calc(var(--tap) + 8px); width: min(var(--d), 22%); display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: min(max(12px, .7647em), max(12px, .85 * var(--name))); line-height: 1.3; color: var(--stone); touch-action: none; user-select: none; -webkit-user-select: none; animation: up .5s var(--settle) both; } .round:nth-child(2) { animation-delay: .04s; } .round:nth-child(3) { animation-delay: .08s; } .round:nth-child(4) { animation-delay: .12s; } .round:nth-child(5) { animation-delay: .16s; }
 
-.round span { margin: 0 -.4em; text-align: center; text-wrap: balance; }
+
+.round span { margin: 0 calc(-1 * max(0px, min(.4em, 22px - 1.4em))); text-align: center; text-wrap: balance; }
 
 #plate > :only-child { margin-inline: auto; width: var(--d); } @media (min-height: 560px) { #plate > :only-child { --d: calc(var(--tap) + 22px); } }
 .round b { width: 100%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--mist); color: var(--ink); transition: background .3s, color .3s, box-shadow .4s, transform .5s var(--snap); } .round b svg { width: 42%; height: 42%; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
 .round.lit b { background: radial-gradient(circle at 50% 46%, #fff 0 14%, color-mix(in srgb, var(--c) 55%, #fff) 34%, var(--c) 72%); box-shadow: 0 0 22px color-mix(in srgb, var(--c) 50%, transparent); }
+
+:root:not([data-look="dark"]) .round.pale.lit b { box-shadow: 0 0 22px color-mix(in srgb, var(--c) 50%, transparent), inset 0 0 0 1.5px var(--rule); }
 .round.gone b { background: none; box-shadow: inset 0 0 0 2px var(--line); } .round.empty b { background: none; box-shadow: none; border: 2px dashed var(--stone); } .round.asks b { background: var(--ink); color: var(--paper); }
 .round:active b { transform: scale(.93); transition-duration: .08s; } #plate.many { width: 100%; max-width: 21em; } #plate.many .round { width: 20%; } #plate.many .round b { width: min(var(--d), 100% - 8px); }
 @media (hover: hover) { .round.empty:hover b { background: var(--mist); } .round:not(.lit, .gone, .empty, .asks):hover b { background: var(--line); } }
@@ -418,7 +421,7 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 .discs :is([data-badge="way"], [data-badge="dark"], [data-badge="huff"]) .name { padding: 0; }
 :is(.newest > button, .discs button) > .disc { transition: transform .5s var(--snap); } :is(.newest > button, .discs button):active > .disc { transform: scale(.95); transition-duration: .08s; }
 @media (hover: hover) { :is(.newest > button, .discs button):hover > .disc { transform: scale(1.04); } }
-:is(.newest > button, .discs button):focus-visible { outline: none; } :is(.newest > button, .discs button):focus-visible > .disc { outline: 3px solid var(--ink); outline-offset: 3px; } [data-hand] :is(.newest > button, .discs button):focus-visible > .disc { outline: none; }
+:is(.newest > button, .discs button):focus-visible { outline: none; } :is(.newest > button, .discs button):focus-visible > .disc { outline: 3px solid var(--ink); outline-offset: 3px; } [data-bare] :is(.newest > button, .discs button):focus-visible > .disc { outline: none; }
 
 .out > .disc { visibility: hidden; }
 
