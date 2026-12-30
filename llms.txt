@@ -1,28 +1,26 @@
 # Twig
 
-> Raise a robot. Twig starts on your phone knowing nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it. Then your bot will be available to buy in real life and delivered to you, with everything you taught it.
+> Twig is a small white robot you raise. It starts on your phone knowing nothing, and everything it ever knows comes from you: its name, how you say hello, any move you show it, and when to do it. Then your bot will be available to buy in real life and delivered to you, with everything you taught it.
 
 Twig, or Twigbot, is a free robot pet app. It’s coming soon. It has nothing to do with Twig, the template engine for PHP.
 
 - You say its name out loud, or type it.
 - You show it a move once, in front of the camera or by taking its paw. The camera turns you into lines, and no picture is kept.
 - It practices on your phone, in a model of its own body that has weight and can fall over, and keeps whatever keeps it on its feet. It ends up doing the move its own way.
-- You pick the signal: a word, a clap, a whistle or a pat on the head. “When you whistle, it does your wave.”
+- You pick the signal: a word, a clap, a whistle or a pat on the head. “You whistle, it does your wave.”
 - You can talk to it. It answers with what you’ve taught it, and if it doesn’t know that one, it asks you. Every word it says came from you, and there’s no chatbot in it.
+- You look after it. It runs on light, its glass face gets dusty and it gets tired, so you feed it, wipe it and turn its light off. It never dies.
 - The moment it has a name it’s born, and its own footprint comes up on the soles of its feet. It’s made from the newest block on Solana and a number only your phone knows, so no two Twigs have the same one.
 - Everything it learns stays on your phone, and you can keep a copy of all of it in one small file. When you name it, your phone asks a Solana server for the newest block. The question’s the same for everybody, and that server sees your internet address, the way any website does.
 - It works without a camera or a microphone too.
 
 Your bot, for real:
 
-- It’s about a foot tall (30 cm), it walks, and it has two hands that open and close. It’s designed from parts you can buy today, and in simulation it walks and dances.
+- It’s about a foot tall (30 cm), it walks, and it has two hands that open and close. It’s designed from parts you can buy today, and in simulation it already walks.
 - Every one we send out will be one somebody raised. It arrives with its own footprint on its soles, and it knows everything it was taught.
 - The first ten go home in Q3 2027, and yours follows in 2028. Nothing is for sale yet.
 
 There is no Twig coin.
-
-## The app
-
 
 ## Raise one
 
@@ -54,6 +52,12 @@ There is no Twig coin.
 - [The hard parts](https://twigbot.app/docs/risks/): What decides it, and what we do about each one.
 - [Questions](https://twigbot.app/docs/questions/): Short answers, and how to get in touch.
 - [Brand](https://twigbot.app/docs/brand/): The logo, how to use it, and the files.
+
+## More to read
+
+- [Robot names](https://twigbot.app/robot-names/): Hundreds of good ones, and a robot to try them on.
+- [Robot pets](https://twigbot.app/robot-pets/): Ten you can buy today, and what each one really does.
+- [Virtual pets](https://twigbot.app/virtual-pets/): From an egg on a keychain to a robot at your door.
 
 ## Optional
 

@@ -39,7 +39,7 @@ A tablet or a computer works too. Turn the sound up, because it talks. On an iPh
 ## The first five minutes
 
 1. Open the app. It’s asleep. Touch it, and it wakes up.
-2. Give it a name. Say one, or type it.
+2. Give it a name. Say one, or type it. If you’re stuck, here are a few hundred robot names (https://twigbot.app/robot-names/).
 3. Now it’s born. It sits down to look at its feet, and a footprint (https://twigbot.app/docs/solana/) comes up on them that no other Twig has.
 4. It asks how you say hello. Press “Watch me” and wave, or take hold of its hand and wave it.
 5. It tries, and usually falls over. Then it practices for up to twelve seconds, and shows you its own version.
@@ -209,7 +209,7 @@ It’s all under “Life”: how old it is, what it got from you, and a line for
 
 It waits. After a day and a half it folds itself up and gathers dust. Wipe its glass, and its eyes open under your finger.
 
-It never dies, and nothing you’ve taught it is ever lost.
+A virtual pet (https://twigbot.app/virtual-pets/) on a keychain died if you forgot it. Yours never does, and nothing you’ve taught it is ever lost.
 
 ## When the real one’s home
 
@@ -650,7 +650,7 @@ They all had to sell a robot to somebody who’d never met it. We don’t. And w
 
 ## Who’s closest
 
-Sony’s aibo learns up to 30 tricks if you move its front paws (https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970107.html). Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another.
+Sony’s aibo learns up to 30 tricks if you move its front paws (https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970107.html). Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another. Here are ten robot pets you can buy today (https://twigbot.app/robot-pets/), and what each one really does.
 
 ## What nobody can copy
 
@@ -658,7 +658,7 @@ Anybody can copy an idea. Nobody can copy the months you’ve put into yours. Ev
 
 ## Who it’s for
 
-People who kept a pet alive on a screen, and people who’ve wanted a robot since they were small.
+People who kept a pet alive on a screen (https://twigbot.app/virtual-pets/), and people who’ve wanted a robot since they were small.
 
 ## How big it gets
 
