@@ -183,8 +183,15 @@ Get there before it needs words and it’s all hearts.
 | Play | It fidgets the way you do | Play one of its games. Teaching it something counts too |
 | A wipe | Dust, and your fingerprints on its glass | Rub its face |
 | Bed | It yawns, and leans on nothing | Pull the light down |
+| A bug | It blinks slowly and leaves half its dinner. Then something small runs across its glass | Put your thumb on it when it stops. It comes now and then, and there’s always a second one |
 
 It was born with a favorite color, one it can’t stand, and a spot where it’s ticklish. It won’t tell you which. You find out.
+
+## When it’s upset
+
+It can be sad, scared, mad or hurt, and it always has a reason. Press “Why?” and it acts it out for you.
+
+What helps depends on which. If the twig on its head is hanging, it wants you: stay, and keep a finger on it. If it’s looking away, it wants a minute. If it was you, say sorry. It comes round every time, and if you’re good to it, it stands a bit nearer than it did.
 
 ## Its games
 
@@ -197,7 +204,7 @@ It was born with a favorite color, one it can’t stand, and a spot where it’s
 
 ## At night
 
-It goes to bed at half past ten, and after a few good nights it keeps your hours. While it’s asleep it practices what you taught it. It dreams about it too, in the color of its dinner.
+It goes to bed at half past ten, and after a few good nights it keeps your hours. While it’s asleep it practices what you taught it. It dreams about it too, in the color of its dinner. In the morning it tells you what it dreamed, and it’s never quite how the day went.
 
 A good day makes a better night. Put it to bed fed, played with and clean, and it practices three things and not one.
 
@@ -205,7 +212,9 @@ A good day makes a better night. Put it to bed fed, played with and clean, and i
 
 It picks things up from how you treat it. Rub its head a lot, and it starts leaning into your finger. Say good night every night, and it lies down when the light goes. After a month it makes up a move of its own, out of two of yours.
 
-It’s all under “Life”: how old it is, what it got from you, and a line for every day in the colors it ate.
+In about four weeks it knows who it is, and that’s up to you. It tries a few on first.
+
+It’s all under “Life”: how old it is, how near you it stands, what it got from you, and its diary. That’s one line a night. Press one and it does it again.
 
 ## When you’re away
 
@@ -285,7 +294,7 @@ https://twigbot.app/docs/settings/
 
 Press the gear, at the top right. Your robot stands above the list, and whatever you change happens to it while you watch.
 
-The gear’s on Home, Brain and Life, the three words along the bottom. Brain has everything it knows: press one to see it again, change it or make it forget. Life has its birthday, its badges, its wardrobe and what it got from you.
+The gear’s on Home, Brain and Life, the three words along the bottom. Brain has everything it knows: press one to see it again, change it or make it forget. Life has who it is, its diary, its badges, its wardrobe and what it got from you.
 
 ## Your robot
 
@@ -301,6 +310,8 @@ The gear’s on Home, Brain and Life, the three words along the bottom. Brain ha
 | Sound | Turned off, its mouth still moves and nothing comes out |
 | Buzz | Lets it shake your phone a little, if your phone can |
 | Keep still | Less movement, always. Turned off, it goes by how your phone’s set |
+| Big feelings | It can shout, sulk and go out. Turned off, it goes quiet instead. Only there if you’ve said you’re 18 |
+| Calls | How much it can bother you: never, barely or a bit. Only our Android app can call you, and only if you’ve said it may |
 
 ## How you teach it
 
@@ -873,7 +884,23 @@ You can talk to it, and it answers with what you’ve taught it. Say something n
 
 ### Do I have to look after it?
 
-It gets hungry, bored, dusty and sleepy, and it asks. Looking after it (https://twigbot.app/docs/care/) has all of it. Leave it for a week and it folds itself up and waits. It never gets ill, and it never dies.
+It gets hungry, bored, dusty and sleepy, and it asks. Now and then it gets a bug, and you catch that with your thumb. Looking after it (https://twigbot.app/docs/care/) has all of it. Leave it for a week and it folds itself up and waits. It never dies.
+
+### Can it get upset with me?
+
+Yes. Tell it off for something it didn’t do, or poke it while it’s crying, and you’ll know. Press “Why?” and it shows you what did it. Then you stay, or you say sorry, or you leave it a minute. It always comes round. When it’s upset (https://twigbot.app/docs/care/#upset) has how.
+
+### Will mine turn out like everybody else’s?
+
+No. It takes about four weeks to turn into somebody, and who that is depends on what you two did. When it knows, it’ll tell you which nights did it.
+
+### Will it send me notifications?
+
+Only in our Android app, and only if you’ve said it may. Once a day at most, or twice if you’d like more. Never between 10 at night and 8 in the morning, and only when it’s true.
+
+### What does it know about me?
+
+What you two do together, because that’s how it knows how it feels about you. It writes one line a night about it, and you can read all of them. It stays on your phone. Privacy (https://twigbot.app/privacy/) has the rest.
 
 ### Will it remember everything?
 

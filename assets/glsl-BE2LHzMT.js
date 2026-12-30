@@ -1,4 +1,4 @@
-import{l as e,B as a,R as z,S as u,N as $}from"./layout-DfGBERML.js";import{C as g,b as i,E as y,D as k,L as n,H as h,a as l,B as T}from"./moods-C3JA25zM.js";const q=g.map(t=>t==="body"||["neck","pelvis"].includes(t)?0:/^(thigh|shin)/.test(t)?t.endsWith("L")?9:10:t.startsWith("foot")?t.endsWith("L")?11:12:["head","face","antenna","branchA","branchB","budA","budB"].includes(t)?1:k.includes(t)?t.endsWith("L")?2:3:t==="ball"||t.startsWith("egg")||t.startsWith("chip")?4:t==="cup"||t==="stand"?5:t==="cup2"?6:t==="wall"?7:8),o=t=>Number.isInteger(t)?t+".":String(t),L={body:0,head:1,upperL:2,foreL:2,handL:2,upperR:3,foreR:3,handR:3,ball:4,cup:5,cup2:6,wall:7,lamp:8,thighL:9,shinL:9,footL:11,thighR:10,shinR:10,footR:12},r=["shinL","shinR","footL","footR"],c=["upperL","upperR","foreL","foreR"],R={0:r,1:[...r,"thighL","thighR"],2:[...r,"upperR"],3:[...r,"upperL"],9:[...c,"footR"],10:[...c,"footL"],11:c,12:c},m=(t,s=R[t]??[])=>Object.keys(a).reduce((x,f)=>L[f]===t||s.includes(f)?x:x|1<<a[f],0),N=~["cup","cup2","wall","lamp"].reduce((t,s)=>t|1<<a[s],0),w=`
+import{l as e,B as a,R as z,S as u,N as $}from"./layout-DddpZL_S.js";import{C as w,b as i,E as y,D as k,L as l,H as h,a as n,B as T}from"./moods-BduLFXc2.js";const q=w.map(t=>t==="body"||["neck","pelvis"].includes(t)?0:/^(thigh|shin)/.test(t)?t.endsWith("L")?9:10:t.startsWith("foot")?t.endsWith("L")?11:12:["head","face","antenna","branchA","branchB","budA","budB"].includes(t)?1:k.includes(t)?t.endsWith("L")?2:3:t==="ball"||t.startsWith("egg")||t.startsWith("chip")?4:t==="cup"||t==="stand"?5:t==="cup2"?6:t==="wall"?7:8),o=t=>Number.isInteger(t)?t+".":String(t),L={body:0,head:1,upperL:2,foreL:2,handL:2,upperR:3,foreR:3,handR:3,ball:4,cup:5,cup2:6,wall:7,lamp:8,thighL:9,shinL:9,footL:11,thighR:10,shinR:10,footR:12},r=["shinL","shinR","footL","footR"],c=["upperL","upperR","foreL","foreR"],R={0:r,1:[...r,"thighL","thighR"],2:[...r,"upperR"],3:[...r,"upperL"],9:[...c,"footR"],10:[...c,"footL"],11:c,12:c},d=(t,s=R[t]??[])=>Object.keys(a).reduce((x,m)=>L[m]===t||s.includes(m)?x:x|1<<a[m],0),N=~["cup","cup2","wall","lamp"].reduce((t,s)=>t|1<<a[s],0),g=`
 #ifdef PAGE
 #define ONLY(x) ((x) & ${N})
 #else
@@ -11,7 +11,7 @@ uniform highp sampler2D pose;
 int row;
 #define T(x) texelFetch(pose, ivec2(x, row), 0)
 const vec3 KEY = vec3(-.302, .889, .343);
-`,d=`
+`,f=`
 /* How much of a round light (direction k, spread a) a rod from c to c + e with radius r covers. */
 float covers(vec3 p, vec3 k, float a, vec3 c, vec3 e, float r) {
   vec3 w = p - c;
@@ -114,11 +114,11 @@ out vec3 vP, vN, vL, vE;
 flat out ivec4 vI;
 flat out vec2 vX;
 flat out vec3 vEye;
-const int FAMILY[${g.length}] = int[](${q.join(",")}), SEES[13] = int[](${Array.from({length:13},(t,s)=>m(s)).join(",")});
-${w}
+const int FAMILY[${w.length}] = int[](${q.join(",")}), SEES[13] = int[](${Array.from({length:13},(t,s)=>d(s)).join(",")});
+${g}
 /* Shadows this soft are worked out at the corners of its triangles, and nobody can tell. At every pixel they would be most of what a robot costs. */
 out vec3 vO;
-${d}
+${f}
 
 /* Bends a part along its own y, like something soft. */
 void curl(inout vec3 p, inout vec3 n, vec2 by, float len) {
@@ -182,7 +182,7 @@ flat in vec2 vX;
 flat in vec3 vEye;
 in vec3 vO, vG;
 out vec4 colour;
-${d}
+${f}
 
 /* A robot has it from its corners. The things round it have long flat sides with no corners where it matters, so theirs is worked out here. */
 vec2 open(vec3 p, vec3 n, int own, bool ground) {
@@ -224,6 +224,21 @@ float tear(vec2 p, vec3 t, float side) {
   }
   return d;
 }
+/*
+ * Crying. First an eye fills from the bottom, like a glass, and leans over its own edge. Past a third of the way it runs: a wet line from under each eye to the bottom
+ * of the glass, and fat drops that hang, let go and slide down it. p is from the middle of the eye, e and k are that eye (see eye2), n is how much, t a clock.
+ * What comes back is how far it is from a drop, how wet the line is, and how high the water stands in the eye.
+ */
+vec3 cry(vec2 p, vec4 e, vec4 k, float n, float t, float side) {
+  bool shut = k.x > 2.5; float low = e.w - (shut ? e.y * .62 + .012 : e.y), from = e.x * (shut ? .5 : .16), run = smoothstep(.3, .6, n), full = smoothstep(0., .28, n);
+  vec2 q = vec2(p.x - from, p.y - low); float way = low + .345, u = clamp(-q.y / way, 0., 1.), d = shut ? 9. : length(q / vec2(1.7, 1.)) - .021 * full;
+  float line = abs(q.x - .04 * u * u) - (.006 + .009 * n) * run;
+  for (int i = 0; i < 3; i++) {
+    float k3 = run * smoothstep(.22 * float(i), .22 * float(i) + .3, n), a = fract(t * .42 + float(i) * .333 + side * .19), s = smoothstep(.18, 1., a); s *= s; float r = (.017 + .012 * n) * k3 * smoothstep(0., .2, a) * (1. - .3 * s);
+    if (r > .0035) d = min(d, drop(q - vec2(.04 * s * s, .004 - way * s), r, r * mix(1.25, 2.1, smoothstep(.1, .4, a))));
+  }
+  return vec3(d, q.y < 0. ? line : 9., low + 2. * e.y * .40 * full + .0055 * sin(p.x * 58. + t * 5.) * full);
+}
 /* One eye, drawn as if it were its left one: x grows outwards. e is half width, half height, curl, height. k is kind, lid tilt, upper lid, lower lid. */
 float eye2(vec2 p, vec4 e, vec4 k) {
   if (k.x > .5) {
@@ -259,7 +274,7 @@ void main() {
   /* Its footprint, raised on both soles. The other foot has it the other way round. */
   vec3 ax = dFdx(vP), ay = dFdy(vP), lx = dFdx(vL), ly = dFdy(vL);
   if (m == 11 && (vI.w == ${i("footL")} || vI.w == ${i("footR")}) && T(${e.born}).x > 0.) {
-    vec2 mm = vec2(vI.w == ${i("footL")} ? ${o(u.x/(n.foot.wide*.95/2))} : ${o(-22.5/(n.foot.wide*.95/2))}, ${o(u.y/(n.foot.long*.965/2))}), at = vec2(vL.x, vL.z - ${o(n.foot.ahead)}) * mm, sx = lx.xz * mm, sy = ly.xz * mm;
+    vec2 mm = vec2(vI.w == ${i("footL")} ? ${o(u.x/(l.foot.wide*.95/2))} : ${o(-22.5/(l.foot.wide*.95/2))}, ${o(u.y/(l.foot.long*.965/2))}), at = vec2(vL.x, vL.z - ${o(l.foot.ahead)}) * mm, sx = lx.xz * mm, sy = ly.xz * mm;
     vec4 up = T(${e.born}); for (int i = 0; i < ${$/4}; i++) sole[i] = T(${e.born+1} + i);
     /* How many mm a pixel is here. A ridge under two and a half pixels would only shimmer, so by then it has gone. */
     float w = max(length(sx), length(sy)), see = smoothstep(2.5, 3.8, 2. * sole[0].y / w), soft = 11.;
@@ -312,18 +327,20 @@ void main() {
     vec2 mp = g - vec2(m1.x + e1.y * .5, mo.w + e1.z * .5);
     if (mo.x > .5) {
       if (mo.x < 1.5) mouth = pill(mp, vec4(mo.y, mo.z, m1.y, 0.));
-      else if (mo.x < 2.5) { /* open: a smile with the lid off */
-        vec2 u = vec2(abs(mp.x), mp.y); float top = m1.y * u.x * u.x / max(mo.y * mo.y, 1e-5);
+      else if (mo.x < 2.5) { /* open: a smile with the lid off. With a curl below nought it's the other way up, and that's a wail or a shout. */
+        bool wail = m1.y < 0.; if (wail) mp.y = -mp.y - mo.z;
+        vec2 u = vec2(abs(mp.x), mp.y); float top = abs(m1.y) * u.x * u.x / max(mo.y * mo.y, 1e-5);
         vec2 z = vec2(u.x / mo.y, max(top - u.y, 0.) / mo.z); float bowl = (pow(pow(z.x, 2.3) + pow(z.y, 2.3), 1. / 2.3) - 1.) * min(mo.y, mo.z);
         mouth = max(bowl, u.y - top); float r = .012; mouth = mix(mouth, length(max(vec2(bowl, u.y - top) + r, 0.)) + min(max(bowl, u.y - top) + r, 0.) - r, 1.);
-        tongue = length((mp - vec2(0., -mo.z * .98)) / vec2(1.25, 1.)) - mo.z * .5; tongue = max(tongue, mouth + .010);
+        tongue = length((mp - vec2(0., wail ? mo.z * .12 : -mo.z * .98)) / vec2(1.25, 1.)) - mo.z * .5; tongue = max(tongue, mouth + .010);
       } else if (mo.x < 3.5) { vec2 z = mp / vec2(mo.y, mo.z); mouth = (length(z) - 1.) * min(mo.y, mo.z); }
-      else { mp.y -= sin(mp.x * 62.) * mo.z * .8; mouth = length(vec2(max(abs(mp.x) - mo.y, 0.), mp.y)) - m1.y; }
+      else { /* a wobble, and how far its ends hang */ mp.y += m1.w * 9. * mp.x * mp.x; mp.y -= sin(mp.x * (62. + 44. * m1.w)) * mo.z * .8; mouth = length(vec2(max(abs(mp.x) - mo.y, 0.), mp.y)) - m1.y; }
     }
     float on = clamp(.5 - d / w, 0., 1.) * e1.w, lips = clamp(.5 - mouth / w, 0., 1.) * e1.w * m1.z, tng = clamp(.5 - tongue / w, 0., 1.) * m1.w * lips;
-    /* Its light spills a little on the glass. Measured from a plain oval, so it is as soft under an arch as over it. */
-    vec2 sl = max(l0.xy, vec2(.02 * (1. - smoothstep(.022, .04, l0.y)))), sr = max(r0.xy, vec2(.02 * (1. - smoothstep(.022, .04, r0.y)))); if (l1.x > .5) sl = vec2(l0.y); if (r1.x > .5) sr = vec2(r0.y);
-    float gl = max(length(max(abs(pr - vec2(0., l0.w)) - sl * .55, 0.)) - min(sl.x, sl.y) * .5, 0.), gr = max(length(max(abs(pl - vec2(0., r0.w)) - sr * .55, 0.)) - min(sr.x, sr.y) * .5, 0.);
+    /* Its light spills a little on the glass. Measured from a plain oval, so it is as soft under an arch as over it, and only from as much of an eye as its lids leave showing. */
+    vec2 ofL = l1.x > .5 ? l0.yw : vec2(max(l0.y * (1. - l1.z - l1.w), .01), l0.w + l0.y * (l1.w - l1.z)), ofR = r1.x > .5 ? r0.yw : vec2(max(r0.y * (1. - r1.z - r1.w), .01), r0.w + r0.y * (r1.w - r1.z));
+    vec2 sl = max(vec2(l0.x, ofL.x), vec2(.02 * (1. - smoothstep(.022, .04, ofL.x)))), sr = max(vec2(r0.x, ofR.x), vec2(.02 * (1. - smoothstep(.022, .04, ofR.x)))); if (l1.x > .5) sl = vec2(l0.y); if (r1.x > .5) sr = vec2(r0.y);
+    float gl = max(length(max(abs(pr - vec2(0., ofL.y)) - sl * .55, 0.)) - min(sl.x, sl.y) * .5, 0.), gr = max(length(max(abs(pl - vec2(0., ofR.y)) - sr * .55, 0.)) - min(sr.x, sr.y) * .5, 0.);
     float glow = (exp(-gl * 17.) + exp(-gr * 17.) + m1.z * .8 * exp(-max(length(mp - vec2(0., mo.x > 1.5 && mo.x < 2.5 ? -mo.z * .5 : 0.)) - mo.y * .7, 0.) * 19.)) * c0.w * e1.w;
     vec2 cq = vec2(abs(g.x - e1.y * .7) - ch.x, g.y - ch.y - e1.z * .7); float cheek = exp(-dot(cq / vec2(.062, .034), cq / vec2(.062, .034))) * ch.z;
     float F = .042 + .30 * pow(1. - nv, 5.);
@@ -342,14 +359,21 @@ void main() {
     col += c0.rgb * glow * mix(.10, .15, night) + vec3(.95, .16, .22) * cheek;
     /* Its brain, or anything else that is a picture, lit under the same glass. */
     vec4 pic = T(${e.mind});
-    if (pic.w > .002) { vec4 b = texture(album, pic.xy + clamp(g / vec2(${o(l.w)}, ${o(l.h)}) + .5, 0., 1.) * pic.z); vec3 l = b.rgb / max(b.a, 1e-4); l = mix(l / 12.92, pow((l + .055) / 1.055, vec3(2.4)), step(.04045, l)); col = mix(col, l, b.a * pic.w); }
+    if (pic.w > .002) { vec4 b = texture(album, pic.xy + clamp(g / vec2(${o(n.w)}, ${o(n.h)}) + .5, 0., 1.) * pic.z); vec3 l = b.rgb / max(b.a, 1e-4); l = mix(l / 12.92, pow((l + .055) / 1.055, vec3(2.4)), step(.04045, l)); col = mix(col, l, b.a * pic.w); }
     col = mix(col, c0.rgb, max(on, lips)); col = mix(col, vec3(.92, .13, .20), tng);
     vec4 wet = T(${e.face+9});
     if (wet.x > .02) { float t = min(tear(pr, wet.xyz, 0.), tear(pl, wet.xyz, 1.)); col += vec3(.04, .35, .7) * .16 * exp(-max(t, 0.) * 30.) * wet.x; col = mix(col, mix(vec3(.10, .50, .95), vec3(.62, .9, 1.), smoothstep(-.004, -.022, t)), clamp(.5 - t / w, 0., 1.)); }
+    if (wet.w > .02) {
+      /* The water in its eyes first, then the wet lines, then the drops on top. */
+      vec3 q = cry(pr, l0, l1, wet.w, wet.y, 0.), z = cry(pl, r0, r1, wet.w, wet.y, 1.); const vec3 pale = vec3(.62, .9, 1.);
+      col = mix(col, pale, clamp(.5 - dl / w, 0., 1.) * step(l1.x, .5) * clamp(.5 + (q.z - pr.y) / w, 0., 1.) * .92 * e1.w); col = mix(col, pale, clamp(.5 - dr / w, 0., 1.) * step(r1.x, .5) * clamp(.5 + (z.z - pl.y) / w, 0., 1.) * .92 * e1.w);
+      col = mix(col, vec3(.16, .52, .95), clamp(.5 - min(q.y, z.y) / w, 0., 1.) * .62 * smoothstep(.3, .45, wet.w));
+      float t = min(q.x, z.x); col += vec3(.04, .35, .7) * .13 * exp(-max(t, 0.) * 34.) * wet.w; col = mix(col, mix(vec3(.10, .50, .95), pale, smoothstep(-.002, -.012, t)), clamp(.5 - t / w, 0., 1.));
+    }
 #ifndef PAGE
     /* Dust, and the prints your fingers left. It lies on the glass, so what's lit under it is dimmer and softer. */
     float dust = T(${e.food+1}).w;
-    if (dust > .002) { float q = dust * texture(dirt, clamp(g / vec2(${o(l.w)}, ${o(l.h)}) + .5, 0., 1.)).r; col = mix(col, vec3(.215, .208, .196) * (.35 + .75 * full * o.x) * mix(1., .16, night) + c0.rgb * glow * .16, q * .86); }
+    if (dust > .002) { float q = dust * texture(dirt, clamp(g / vec2(${o(n.w)}, ${o(n.h)}) + .5, 0., 1.)).r; col = mix(col, vec3(.215, .208, .196) * (.35 + .75 * full * o.x) * mix(1., .16, night) + c0.rgb * glow * .16, q * .86); }
 #endif
   } else {
     float ink = 1. - smoothstep(.1, .3, dot(c, vec3(.3333)));
@@ -374,13 +398,15 @@ void main() {
     if (night > 0.) {
       /* Its black parts would be lost against a black room, so they go a little grey. The full stop goes the colour of the words it ends. */
       vec3 d = m == 1 || m == 3 || m == 8 || m == 10 ? c + vec3(.013, .014, .016) : m == 4 ? c + vec3(.013, .014, .016) * (1. - green) : c;
+      /* Its twig is what it talks with, and it's black on black and the thinnest thing it has. From across a table it gets more light than the rest, or you couldn't tell up from hanging. From close up it's as black as it ever was. */
+      bool twig = m == 3 || m == 4; float off = twig ? smoothstep(4.5, 9.5, length(vEye - vP)) : 0.; if (twig) d += .024 * off * (1. - green);
       if (m == 5) d = mix(d, vec3(.9), tint);
       /* One lamp, right overhead and turned down, and what little the room gives back. White at the top, nearly gone by the bottom: that's what makes it round. */
       float lamp = .92 * pow(clamp((dot(N, KEY) + .10) / 1.02, 0., 1.), 2.7) * mix(.16, 1., o.y) * (1. - .93 * hush), air = (.010 + .026 * up) * (.25 + .75 * o.x) + .022 * (1. - up) * lit;
       vec3 n = d * (lamp * vec3(.95, .98, 1.04) + air * (m == 11 ? 3. : 1.) * vec3(.70, .84, 1.18) + vG);
       n += F * hot * 1.5 * o.y * (1. - .92 * hush) * vec3(.95, .98, 1.04);
       /* A thin line of light down its edges, or you couldn't tell where it stops. */
-      n += pow(1. - nv, m == 3 || m == 4 ? 2.2 : 3.6) * (.18 + .82 * up) * (m == 3 || m == 4 ? .34 : mix(.30, .16, ink)) * (.4 + .6 * o.x) * (1. - .5 * hush) * vec3(.76, .88, 1.12);
+      n += pow(1. - nv, twig ? mix(2.2, 1.4, off) : 3.6) * (.18 + .82 * up) * (twig ? mix(.36, .74, off) : mix(.30, .16, ink)) * (.4 + .6 * o.x) * (1. - .5 * hush) * vec3(.76, .88, 1.12);
       if (m == 4) n = mix(n, (1. - .45 * hush) * budColour * (.58 + .52 * full) + F * hot * 1.2, green);
       if (m == 5) n = mix(n, vec3(.93) * (.80 + .22 * full), tint);
       if (m == 9) n = col;
@@ -429,8 +455,8 @@ flat out vec3 vAt, vWay, vEyes;
 flat out vec2 vHere;
 flat out int vRow, vNear;
 flat out float vUp, vShort;
-${d}
-${w}
+${f}
+${g}
 void main() {
   row = gl_InstanceID;
   vRow = row; vec4 spot = T(${e.spot});
@@ -443,9 +469,9 @@ void main() {
   vAt = vWay = vEyes = vec3(0.); vHere = at.xy;
   if (night > 0. && at.z >= 0.) { glass(vAt, vWay); vEyes = eyes(); vec2 to = vWay.xz * .45; wide = mix(wide, vec2(2.5, 2.1), night); mid = mix(mid, at.xy + to, night); }
 #ifdef FAR
-  int all = ONLY(${m(-1,["upperL","upperR","foreL","foreR","shinL","shinR"])});
+  int all = ONLY(${d(-1,["upperL","upperR","foreL","foreR","shinL","shinR"])});
 #else
-  int all = ONLY(${m(-1,["upperL","upperR"])});
+  int all = ONLY(${d(-1,["upperL","upperR"])});
 #endif
   int near = 0; vec2 lo = vec2(1e3), hi = vec2(-1e3);
   for (int i = 0; i < ${e.count}; i++) {
@@ -478,7 +504,7 @@ flat in float vUp, vShort;
 flat in vec3 vAt, vWay, vEyes;
 flat in vec2 vHere;
 out vec4 colour;
-${d}
+${f}
 ${p}
 void main() {
   row = vRow;

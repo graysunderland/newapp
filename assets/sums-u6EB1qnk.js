@@ -1,1 +1,0 @@
-import{m as o}from"./shapes-CIcCrka5.js";import"./moods-C3JA25zM.js";function a({fine:r,bare:s=!1}){const i=o(r,s),n=i.idx.subarray(0,i.m*3);return{pos:i.pos.slice(0,i.n*3),nor:i.nor.slice(0,i.n*3),tag:i.tag.slice(0,i.n*4),idx:i.n>65535?n.slice():new Uint16Array(n)}}export{a as sums};
