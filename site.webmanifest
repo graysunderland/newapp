@@ -20,6 +20,12 @@
   ],
   "shortcuts": [
     {
+      "name": "Teach it something",
+      "short_name": "Teach it",
+      "url": "play/#teach",
+      "icons": [{ "src": "teach-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
       "name": "Feed it",
       "url": "play/#feed",
       "icons": [{ "src": "feed-192.png", "sizes": "192x192", "type": "image/png" }]
@@ -33,12 +39,6 @@
       "name": "Talk to it",
       "url": "play/#talk",
       "icons": [{ "src": "talk-192.png", "sizes": "192x192", "type": "image/png" }]
-    },
-    {
-      "name": "Teach it something",
-      "short_name": "Teach it",
-      "url": "play/#teach",
-      "icons": [{ "src": "teach-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ],
   "file_handlers": [

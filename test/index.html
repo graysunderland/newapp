@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Twig: opening the newest one</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: Geist; src: url(/play/fonts/Geist.woff2) format('woff2'); font-weight: 100 900; font-display: swap }
+:root { color-scheme: light dark; --paper: #fff; --ink: #0b0c0e; --stone: #63676e; --logo: #0b0c0e }
+@media (prefers-color-scheme: dark) { :root { --paper: #0b0c0e; --ink: #fff; --stone: #a0a4ab; --logo: #7ce92b } }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 20px; background: var(--paper); color: var(--stone); font: 400 17px/1.4 Geist, system-ui, sans-serif; letter-spacing: -.018em }
+svg { width: 72px; height: 72px; fill: var(--logo) }
+p { margin: 0 } a { color: var(--ink) }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 120 120" role="img" aria-label="Twig"><path fill-rule="evenodd" d="M0 60a60 60 0 1 0 120 0a60 60 0 1 0 -120 0zM25 50a11 11 0 0 1 22 0v20a11 11 0 0 1 -22 0zM73 50a11 11 0 0 1 22 0v20a11 11 0 0 1 -22 0z"/></svg>
+<p role="status">One moment.</p>
+<noscript><p><a href="/play/">Open Twig</a></p></noscript>
+<script>
+/*
+ * For whoever's testing the app: this address always opens the newest one.
+ * The app keeps itself on the phone, so on its own it opens the one that's there and takes a newer one the time after. This page fetches the newer one first.
+ * The robot isn't touched, and with no internet the one that's on the phone opens as usual.
+ */
+(async function () {
+  var going = false, go = function () { if (!going) { going = true; location.replace('/play/?test') } }, late = setTimeout(go, 20000)
+  var turns = function (w, ends) { return new Promise(function (ok) { var look = function () { if (ends.indexOf(w.state) >= 0) ok(w.state) }; w.addEventListener('statechange', look); look() }) }
+  try { localStorage.setItem('twig.tester', '1') } catch (e) { /* nothing's kept here */ }
+  try {
+    var reg = 'serviceWorker' in navigator && (await navigator.serviceWorker.getRegistration('/play/'))
+    if (reg) {
+      await reg.update(); var next = reg.installing || reg.waiting
+      if (next && (await turns(next, ['installed', 'activated', 'redundant'])) === 'installed') { next.postMessage('now'); await turns(next, ['activated', 'redundant']) }
+    }
+  } catch (e) { /* there's no internet, or nothing's been put away yet */ }
+  clearTimeout(late); go()
+})()
+</script>
+</body>
+</html>

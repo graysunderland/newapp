@@ -192,6 +192,8 @@ It was born with a favorite color, one it can’t stand, and a spot where it’s
 |---|---|
 | Which way? | Guess which way it’ll look. It always gives it away, and only yours does it like that |
 | Peekaboo | Cover its eyes, and let go just before it peeks |
+| My song | Every robot’s born with one. Play it back, and it gets a note longer |
+| Is that you? | It does your move, exactly or a bit off. Spot yourself |
 
 ## At night
 
@@ -210,6 +212,18 @@ It’s all under “Life”: how old it is, what it got from you, and a line for
 It waits. After a day and a half it folds itself up and gathers dust. Wipe its glass, and its eyes open under your finger.
 
 A virtual pet (https://twigbot.app/virtual-pets/) on a keychain died if you forgot it. Yours never does, and nothing you’ve taught it is ever lost.
+
+## Badges
+
+There are fifty: for looking after it, teaching it, playing with it, and days in a row. Ten are secret. Each one has the face it had when it happened, and the back says which day of its life that was. Miss a day and you keep every one.
+
+## Something to wear
+
+Badges open its wardrobe: shells in six colors, a scarf, round glasses, a beanie, a bow tie, headphones and a cape. Press one it can’t keep yet and it tries it on.
+
+## Film it
+
+Press “Film it” and you get a short square video of your robot doing what you taught it. It’s made on your phone. You’re only in it as the line you drew.
 
 ## When the real one’s home
 
@@ -271,7 +285,7 @@ https://twigbot.app/docs/settings/
 
 Press the gear, at the top right. Your robot stands above the list, and whatever you change happens to it while you watch.
 
-The gear’s on Home, Brain and Life, the three words along the bottom. Brain has everything it knows: press one to see it again, change it or make it forget. Life has its birthday, its feet and what it got from you.
+The gear’s on Home, Brain and Life, the three words along the bottom. Brain has everything it knows: press one to see it again, change it or make it forget. Life has its birthday, its badges, its wardrobe and what it got from you.
 
 ## Your robot
 
@@ -284,7 +298,7 @@ The gear’s on Home, Brain and Life, the three words along the bottom. Brain ha
 | Setting | What it does |
 |---|---|
 | Look | Light, dark, or the same as your phone. In the dark, its eyes light the floor |
-| Its voice | Turned off, its mouth still moves and nothing comes out |
+| Sound | Turned off, its mouth still moves and nothing comes out |
 | Buzz | Lets it shake your phone a little, if your phone can |
 | Keep still | Less movement, always. Turned off, it goes by how your phone’s set |
 
@@ -301,7 +315,7 @@ The gear’s on Home, Brain and Life, the three words along the bottom. Brain ha
 | Setting | What it does |
 |---|---|
 | Keep a copy | Puts everything it knows in a file that’s yours (https://twigbot.app/docs/memory/#copy) |
-| Bring one back | Opens a copy, and asks before it swaps out a robot that’s here already |
+| Bring yours back | Opens a copy, and asks before it swaps out a robot that’s here already |
 | An older memory | Saves the old one as a file. Only there if its memory wouldn’t open (https://twigbot.app/docs/memory/#wrong) |
 | Room it takes | A little over 20 MB, once it has its eyes |
 | Works without the internet | Says if it’s ready, and fetches its eyes so the camera works offline too |
@@ -547,7 +561,7 @@ We made 400 of them twice, in Chrome and in Node, and they matched to the last b
 
 ## What you can check
 
-“Its feet”, in the app’s settings, shows the block and looks it up on Solana’s explorer. In the console, twig.story.brain.birth has the hash, and the phone’s bytes as dice. The hash should match. The two times should be a few seconds apart at most, and either can come first, because one’s your phone’s clock and the other’s Solana’s.
+“My feet”, under “Life” in the app, shows the block and looks it up on Solana’s explorer. In the console, twig.story.brain.birth has the hash, and the phone’s bytes as dice. The hash should match. The two times should be a few seconds apart at most, and either can come first, because one’s your phone’s clock and the other’s Solana’s.
 
 ## Our program
 
@@ -767,6 +781,7 @@ The app’s built, and it opens soon. Here’s everything it does, and how to se
 | You can talk to it, in words you’ve taught it | Press “Talk” and ask it something it doesn’t know. It asks you |
 | It gets hungry, bored, dusty and sleepy, and asks the way you do (https://twigbot.app/docs/care/) | Skip its lunch, and watch what it does |
 | It practices in its sleep, and dreams about it | Turn its light off, and keep watching its face |
+| It films itself doing what you taught it | Press “Film it”. It’s square, ready to post |
 | It remembers all of it | Close it, and open it again tomorrow |
 | It’s born on a Solana block, with a footprint of its own | Look the block up in “My feet”, under “Life”. Then make its feet again (https://twigbot.app/docs/solana/#recipe) yourself |
 | You can keep a copy, and bring it back | Keep one, delete everything, then open it |
