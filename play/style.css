@@ -395,8 +395,8 @@ button.row:active::after { opacity: 1; transition-duration: 0s; }
 #settings:not(.wide) > .leaf[data-leaf="badges"] { left: 0; top: calc(52px + var(--t)); width: 100%; height: calc(100% - 52px - var(--t)); }
 h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transition: opacity .28s ease; }  #settings:has(.away):not(.wide, .tight) > h1 > .many { opacity: 0; }
 
-@media (max-height: 599px) { .wide[data-top="badges"] > h1 .many { display: block; margin: -14px 0 0; font-size: .9375rem; line-height: 1.2; } }
-.leaf[data-leaf="badges"] { transition: opacity .28s ease; } .leaf[data-leaf="badges"] .page { width: min(680px, 100%); } .wide .leaf[data-leaf="badges"] .page { width: min(680px, 100% - var(--r)); }
+@media (max-height: 599px), (max-width: 70.3em) { .wide[data-top="badges"] > h1 .many { display: block; margin: -14px 0 0; font-size: .9375rem; line-height: 1.2; } }
+.leaf[data-leaf="badges"] { container-name: badges; transition: opacity .28s ease; } .leaf[data-leaf="badges"] .page { width: min(680px, 100%); } .wide .leaf[data-leaf="badges"] .page { width: min(680px, 100% - var(--r)); }
 .leaf.away { opacity: 0; pointer-events: none; }
 
 @media (vertical-viewport-segments: 2) { #settings[data-top="badges"]::before { display: none; } #app #robot { visibility: visible !important; } #settings:not(.wide) > .leaf[data-leaf="badges"] { top: var(--y); height: var(--h); } }
@@ -414,7 +414,9 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 
 
 .wall { container-type: inline-size; margin: 12px -7px 0; } .group h2:has(> .many) { display: flex; justify-content: space-between; gap: 1em; } .group h2 > .many { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.discs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 14px; } @container (min-width: 580px) { .discs { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+
+@container badges (min-width: 420px) and (max-width: 603.98px) { .wall { margin-inline: calc(-1 * max(2.1cqi, min(19px, 12.5cqi - 2.97rem - 4.5px))); } .discs .name { max-width: 92px; } }
+.discs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 14px; } @container badges (min-width: 604px) { .discs { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
 .discs > div { container-type: inline-size; } .discs button { display: flex; flex-direction: column; align-items: center; width: 100%; height: 100%; padding: 6px 0 4px; } .discs .disc { flex: none; width: 78%; width: round(78cqi, 1px); max-width: 4.75rem; }
 .discs :is(.name, .day) { display: block; font-size: min(.75rem, 18.5cqi); line-height: 1.25; letter-spacing: -.02em; text-align: center; color: var(--stone); } .discs .name { margin-top: 8px; padding: 0 3px; text-wrap: balance; } .has .name { color: var(--ink); } .discs .day { margin-top: 1px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
@@ -461,7 +463,7 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 
 
 
-.says { display: grid; } .says > span, .says::after { grid-area: 1 / 1; } .says::after { content: attr(data-long); visibility: hidden; }
+:is(.says, .says + .about) { display: grid; } :is(.says, .says + .about) > span, :is(.says, .says + .about)::after { grid-area: 1 / 1; } :is(.says, .says + .about)::after { content: attr(data-long); visibility: hidden; }
 .says > span { animation: said .34s var(--settle) both; } @keyframes said { from { opacity: 0; transform: translateY(.28em); } }
 
 
@@ -494,7 +496,7 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 
 @container (max-width: 17.4rem) {
   .shells { flex-wrap: wrap; justify-content: flex-start; } .shell { flex: 0 0 25%; } .things { grid-template-columns: minmax(0, 1fr); } .thing b { font-size: .9375rem; }
-  .thing { flex-direction: row; gap: 14px; padding: 8px 18px 8px 10px; } .thing i { flex: none; width: 72px; margin: 0; } .thing span { display: block; min-width: 0; } .thing :is(b, small) { display: block; text-align: left; }
+  .thing { flex-direction: row; gap: 12px; padding: 8px 10px; } .thing i { flex: none; width: min(72px, 20cqw); margin: 0; } .thing span { display: block; min-width: 0; } .thing :is(b, small) { display: block; text-align: left; }
 }
 :root[data-still] .says > span { animation: none; } :root[data-still] :is(.thing, .thing i, .shell i, .shell i::after) { transition: none; }
 @media (forced-colors: active) { :is(.thing, .shell).new::after { background: Highlight; forced-color-adjust: none; } .shell i { forced-color-adjust: none; } .thing { border: 1px solid CanvasText; } .shell[aria-pressed="true"] i::after { background: Highlight; forced-color-adjust: none; } .thing[aria-pressed="true"] { background: Highlight; color: HighlightText; forced-color-adjust: none; } .thing[aria-pressed="true"] small { color: inherit; } }
