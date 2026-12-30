@@ -26,11 +26,6 @@ How people really move
   library. The data used in this project was obtained from mocap.cs.cmu.edu. The
   database was created with funding from NSF EIA-0196217.
 
-  The people made of lines dance the way real people did, in recordings from Carnegie
-  Mellon University's motion capture database, which are free to use. The data used in
-  this project was obtained from mocap.cs.cmu.edu. The database was created with funding
-  from NSF EIA-0196217.
-
 
 The Android app, as well as those
 
