@@ -104,7 +104,7 @@ Once it’s got it, it asks when to do it. Pick one:
 
 ## What you can teach it now
 
-Any move you can show it, and anything you can say. It starts by asking how you say hello. It asks for the rest when it needs them: what you do when you’re hungry, how you yawn, how you say goodnight. After that it’s up to you. For ideas, press “Show”, then “Like what?”.
+Any move you can show it, and anything you can say. It starts by asking how you say hello. It asks for the rest when it needs them: what you do when you’re hungry, how you yawn, how you say good night. After that it’s up to you. For ideas, press “Show”, then “Like what?”.
 
 | What | How you teach it |
 |---|---|

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <script>
-/* The app isn't open yet, so everybody goes to the front page. Whoever's testing it comes to play/?test once, and this browser remembers. */
-(function (w) { var k = 'twig.tester', t = /[?&]test\b/.test(w.location.search); try { if (t) localStorage.setItem(k, '1'); else t = localStorage.getItem(k) === '1' } catch (e) { /* nothing's kept here */ } if (!t) w.location.replace('../../') })(window)
+/* The app isn't open yet, so everybody goes to the front page. Whoever's testing it comes to play/?test once, and this browser remembers. One that's on a home screen was put there by somebody who's testing it, and on an iPhone it has a memory of its own. */
+(function (w) { var k = 'twig.tester', t = /[?&]test\b/.test(w.location.search) || w.navigator.standalone === true || !!w.matchMedia && w.matchMedia('(display-mode: standalone)').matches; try { if (t) localStorage.setItem(k, '1'); else t = localStorage.getItem(k) === '1' } catch (e) { /* nothing's kept here */ } if (!t) w.location.replace('../../') })(window)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
