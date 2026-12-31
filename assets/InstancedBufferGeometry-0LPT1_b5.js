@@ -1,0 +1,1 @@
+import{b as e}from"./RawShaderMaterial-CraJVzna.js";class r extends e{constructor(){super(),this.isInstancedBufferGeometry=!0,this.type="InstancedBufferGeometry",this.instanceCount=1/0}copy(t){return super.copy(t),this.instanceCount=t.instanceCount,this}}export{r as I};

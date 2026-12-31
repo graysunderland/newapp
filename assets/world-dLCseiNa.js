@@ -1,10 +1,11 @@
-import{o as Tt,d as nt}from"./look-pNecPIVC.js";import{N as at,M as Ft}from"./night-CsK3Sqht.js";import{a as Nt,B as S,M as ht,R as lt,C as zt,V as Vt}from"./RawShaderMaterial-B2f154uM.js";import{h as mt,V as D,O as Mt,a as It,C as At,G as ct,f as Ot,R as Dt,F as jt,N as _t}from"./Object3D-Xf-46B0-.js";import{P as Lt}from"./PerspectiveCamera-CTxCyr8s.js";import{C as Gt}from"./moods-BduLFXc2.js";import{a as Bt,b as Ht,p as qt,f as Ut}from"./glsl-CpyHPqGM.js";import{l as et}from"./layout-DddpZL_S.js";import{G as Xt,L as Yt,l as $t,d as Qt}from"./lights-ClnPOUVz.js";import{F as St,c as Jt,C as Q}from"./cut-BlfMRG00.js";import{sums as Kt}from"./sums-wsSqDC3r.js";import{W as Zt}from"./WebGLRenderer-CtDgWhB9.js";import{S as te}from"./Scene-C0jqg0mT.js";import{D as ee}from"./DataTexture-KnpT-aOc.js";import{I as gt}from"./InstancedBufferGeometry-Bk5dGq4B.js";import{B as $}from"./robot-D8vOOw_K.js";import{T as se,l as wt}from"./lamp-BOdQPUUi.js";import{l as st}from"./page-D06F00d2.js";import"./shapes-BPdWZwKW.js";import"./mover-BivXgSJU.js";import"./moves-BbK3JnrZ.js";import"./start-C8o02yZa.js";const v=9,N=3,ie=`
+import{o as Tt,d as nt}from"./look-pNecPIVC.js";import{N as at,M as Ft}from"./night-CsK3Sqht.js";import{b as Nt,B as S,M as ht,R as lt,a as mt,C as zt,V as Vt}from"./RawShaderMaterial-CraJVzna.js";import{V as D,O as Mt,a as It,C as At,G as ct,f as Ot,R as Dt,F as jt,N as _t}from"./Object3D-CDZly2o2.js";import{P as Lt}from"./PerspectiveCamera-BKaTwtx0.js";import{C as Gt}from"./moods-BduLFXc2.js";import{a as Bt,b as Ht,p as qt,f as Ut}from"./glsl-BE2LHzMT.js";import{l as et}from"./layout-DddpZL_S.js";import{G as Xt,L as Yt,l as $t,d as Qt}from"./lights-D22tGpBl.js";import{F as St,c as Jt,C as Q}from"./cut-BlfMRG00.js";import{sums as Kt}from"./sums-wsSqDC3r.js";import{W as Zt}from"./WebGLRenderer-HRlmeN1Y.js";import{S as te}from"./Scene-ByFiU5SS.js";import{D as ee}from"./DataTexture-BPbAyyC6.js";import{I as gt}from"./InstancedBufferGeometry-0LPT1_b5.js";import{B as $}from"./robot-D8vOOw_K.js";import{T as se,l as wt}from"./lamp-BOdQPUUi.js";import{l as st}from"./page-D06F00d2.js";import"./shapes-BPdWZwKW.js";import"./mover-BivXgSJU.js";import"./moves-BbK3JnrZ.js";import"./start-C8o02yZa.js";const v=9,N=3,ie=`
 precision highp float;
 uniform mat4 view, lens; uniform vec2 wide; uniform vec3 eye;
 in vec3 position, along; in vec4 ring;
 out vec3 vN, vV; out float vS;
 void main() {
   vec4 at = view * vec4(position, 1.);
+  /* A width in pixels is the same wherever it is. A width in units gets smaller further off, like everything else. */
   float r = wide.x > 0. ? wide.x : -wide.x * -at.z * wide.y;
   vec3 p = position + ring.xyz * r + along * r;
   vN = normalize(ring.xyz + along); vV = eye - p; vS = ring.w;
@@ -18,7 +19,9 @@ vec3 encode(vec3 c) { c = clamp(c, 0., 1.); return mix(c * 12.92, 1.055 * pow(c,
 void main() {
   vec3 N = normalize(vN), V = normalize(vV), R = reflect(-V, N);
   float t = end.y > 0. ? smoothstep(end.x - end.y, end.x - end.y * .72, vS) : 0., nv = clamp(dot(N, V), 0., 1.);
+  /* Black ink would be lost on a black page, so there it's white. */
   vec3 c = mix(mix(colour, vec3(.84), night * (1. - smoothstep(.05, .3, dot(colour, vec3(.3333))))), tip, t); float ink = 1. - smoothstep(.05, .3, dot(c, vec3(.3333)));
+  /* The same light as the robot's: a big soft one overhead, a little to the left. */
   float up = .5 + .5 * N.y, full = .74 + .26 * up + .16 * max(dot(N, vec3(-.302, .889, .343)), 0.);
   vec2 d = abs(R.xz / max(R.y, .02) - vec2(-.34, .62)) - vec2(1.05, .62); float box = (1. - smoothstep(-.6, .6, d.x)) * (1. - smoothstep(-.6, .6, d.y)) * smoothstep(0., .5, R.y);
   full = mix(full, .54 + .5 * up, night);

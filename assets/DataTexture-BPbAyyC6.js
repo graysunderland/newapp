@@ -1,0 +1,1 @@
+import{T as f}from"./RawShaderMaterial-CraJVzna.js";import{N as t}from"./Object3D-CDZly2o2.js";class T extends f{constructor(e=null,s=1,a=1,i,r,l,u,h,n=t,p=t,m,o){super(null,l,u,h,n,p,i,r,m,o),this.isDataTexture=!0,this.image={data:e,width:s,height:a},this.generateMipmaps=!1,this.flipY=!1,this.unpackAlignment=1}}export{T as D};
