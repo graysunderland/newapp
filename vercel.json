@@ -30,8 +30,12 @@
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
     },
     {
-      "source": "/probe/(.*)",
-      "headers": [{ "key": "Content-Encoding", "value": "br" }, { "key": "X-Robots-Tag", "value": "noindex" }]
+      "source": "/play/(app\\.js|style\\.css|(?:watch|practise)\\.worker\\.js|tracker/vision_wasm_internal\\.(?:js|wasm))",
+      "headers": [{ "key": "Content-Encoding", "value": "br" }]
+    },
+    {
+      "source": "/assets/(.*\\.(?:js|css))",
+      "headers": [{ "key": "Content-Encoding", "value": "br" }]
     },
     {
       "source": "/bench/(.*)",

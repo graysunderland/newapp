@@ -5,9 +5,10 @@
  * This makes a copy in site/ that says the address Vercel is serving. It's nearly always the one the site was built for, and then nothing changes.
  * Give the project another address in Vercel, press Redeploy, and everything points at that one. Nothing needs building again.
  */
-import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { extname, join } from 'node:path'
-import { brotliCompressSync } from 'node:zlib'
+import { promisify } from 'node:util'
+import { brotliCompress, constants } from 'node:zlib'
 import { stamp } from './stamp.mjs'
 
 const here = readFileSync('sitemap.xml', 'utf8').match(/<loc>([^<]+)</)[1]
@@ -39,7 +40,16 @@ if (there !== here) for (const f of readdirSync('site', { recursive: true, withF
 }
 // The app checks its own files by what's in them, and some of them have just changed.
 stamp(join('site', 'play'))
-// One file that's squeezed as far as it goes before it's put up, and sent as it is (vercel.json). Nothing uses it: it's there to see whether the host leaves it alone.
-mkdirSync(join('site', 'probe'), { recursive: true }); writeFileSync(join('site', 'probe', 'squeezed.js'), brotliCompressSync(readFileSync(join('site', 'play', 'watch.worker.js'))))
+
+/**
+ * Vercel squeezes what it sends, but only lightly: the app went out at 570 KB when it can be 459. So the big files are squeezed here, once, as far as they go, and vercel.json says that's what they are.
+ * Which ones is up to vercel.json and nothing else: every file one of its rules calls "br" is done, and only those. Browsers undo it by themselves, so what they get is still exactly what the app was made of.
+ * The pages aren't done. Something that fetches a page to make a preview of a link might not know how to undo it.
+ */
+const hard = Number(process.env.SQUEEZE ?? 11) // As hard as it goes takes half a minute. The test does it lightly.
+const { headers } = JSON.parse(readFileSync('vercel.json', 'utf8')), squeezed = headers.filter((r) => r.headers.some((h) => h.key === 'Content-Encoding' && h.value === 'br')).map((r) => new RegExp(`^${r.source}$`))
+const big = readdirSync('site', { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => join(f.parentPath, f.name)).filter((f) => squeezed.some((r) => r.test(f.slice('site'.length))))
+const sizes = await Promise.all(big.map(async (f) => { const b = readFileSync(f), out = await promisify(brotliCompress)(b, { params: { [constants.BROTLI_PARAM_QUALITY]: hard, [constants.BROTLI_PARAM_LGWIN]: 24, [constants.BROTLI_PARAM_SIZE_HINT]: b.length } }); writeFileSync(f, out); return [b.length, out.length] }))
+console.log(`${big.length} files squeezed, from ${Math.round(sizes.reduce((n, x) => n + x[0], 0) / 1024)} KB to ${Math.round(sizes.reduce((n, x) => n + x[1], 0) / 1024)}.`)
 if (!good) console.log(`Vercel gave ${given ? `“${given}”, which isn’t an address` : 'no address'}, so links go to ${here} as they were built. If that's wrong, turn on "Automatically expose System Environment Variables" in the project settings, then redeploy.`)
 else console.log(there === here ? `The site was built for ${here} and that's where it is. Nothing to change.` : `The site now says ${there} in ${files} files.`)
