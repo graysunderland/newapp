@@ -345,7 +345,7 @@ https://twigbot.app/docs/real/
 
 # Your bot, for real
 
-Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home in Q3 2027, and yours follows in 2028.
+Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home in Q3 2027, and yours follows from 2028.
 
 [Picture. How big it is, next to a mug and a phone. A small white robot stands on a table, with a twig on its head. A line like a ruler goes from the table to the top of its head and says 30 cm. The twig sticks up past it. The mug beside it is about a third as tall, and the phone about half.]
 
@@ -388,7 +388,7 @@ Your bot itself isn’t in there. It’s on your phone, waiting to move in.
 
 ## When
 
-The first ten go home in Q3 2027, with people who’ve raised one. Yours follows in 2028. Preorders open in the app first.
+The first ten go home in Q3 2027, with people who’ve raised one. Yours follows from 2028. Those are the dates we’re building to. Preorders open in the app first.
 
 The plan (https://twigbot.app/docs/plan/) has every step on the way there.
 
@@ -709,12 +709,16 @@ Because it does the selling. Somebody who’s raised a bot for months already kn
 
 In the nineties Bandai had to guess. It made far more toy pets than people wanted, and lost ¥6 billion (https://en.wikipedia.org/wiki/Tamagotchi).
 
+## A small shop in the app
+
+[Next] Treats, limited edition tricks to teach it, and new faces for its glass. They’re extras. Nothing it needs is ever in there, and your bot never asks for one.
+
 ## After it’s home
 
 [Next] A bot you live with keeps wanting things:
 
 - new soles with its own footprint on them, and new knees
-- clothes and new shells, tried on in the app first
+- a bow tie, tried on in the app first
 - a second seat to charge on, for another room
 - a second body for the same brain
 
@@ -750,7 +754,7 @@ From your phone to your front door. Every step has a date, and something to prov
 | By May 31 | It walks | Ten steps across a table, eight times out of ten |
 | By June 30 | Somebody new raises one, and it moves into the body | The whole thing, from end to end |
 | Q3 2027 | The first ten go home | People live with theirs |
-| 2028 | Yours does | You order it in the app, and it’s delivered to you |
+| From 2028 | Yours does | You order it in the app, and it’s delivered to you |
 
 These are the targets we’re building to.
 
@@ -791,6 +795,8 @@ The app’s built, and it opens soon. Here’s everything it does, and how to se
 | It does things on cue | Teach it something for two claps. Then clap three times |
 | You can talk to it, in words you’ve taught it | Press “Talk” and ask it something it doesn’t know. It asks you |
 | It gets hungry, bored, dusty and sleepy, and asks the way you do (https://twigbot.app/docs/care/) | Skip its lunch, and watch what it does |
+| It giggles, sulks and loses its temper (https://twigbot.app/docs/care/#upset) | Find where it’s ticklish, and keep going |
+| It grows up (https://twigbot.app/docs/care/#grows) over four weeks | Be there on day three, when it gets up by itself |
 | It practices in its sleep, and dreams about it | Turn its light off, and keep watching its face |
 | It films itself doing what you taught it | Press “Film it”. It’s square, ready to post |
 | It remembers all of it | Close it, and open it again tomorrow |
@@ -809,12 +815,12 @@ On our computers its body walks and copies people’s moves. In each test, 46 ou
 |---|---|
 | The first real one, standing up | By April 30, 2027 |
 | The first ten, at home with people who raised them | Q3 2027 |
-| Yours, ordered in the app and delivered to you (https://twigbot.app/docs/real/) | 2028 |
+| Yours, ordered in the app and delivered to you (https://twigbot.app/docs/real/) | From 2028 |
 | An Android app | 2027 |
 | Knowing what things are (https://twigbot.app/docs/learns/#next), and small jobs | 2027 |
 | Its whole brain on Solana (https://twigbot.app/docs/solana/#later), if you want it there | 2027 |
 
-Last checked December 30, 2026.
+Last checked December 31, 2026.
 
 
 ---
@@ -918,7 +924,7 @@ Nothing. Raising one is free, and there’s no account.
 
 ### Can I buy a real one?
 
-Yes, in 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Your bot, for real (https://twigbot.app/docs/real/) has the rest.
+Yes, from 2028. Your bot will be available to buy in real life and delivered to you, with everything you taught it. The first ten go home before that, in Q3 2027. Your bot, for real (https://twigbot.app/docs/real/) has the rest.
 
 ### Will it really know what I taught it?
 
