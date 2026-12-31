@@ -63,6 +63,8 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block
 #ink { pointer-events: none; z-index: 3; }
 #robot { position: absolute; z-index: 1; touch-action: none; outline: none; cursor: pointer; border-radius: 28px; }
 #robot:focus-visible { box-shadow: inset 0 0 0 3px var(--ink); }
+
+#app:has(> #robot:focus-visible) > :is(#gear, #back, #out) { background: var(--paper); }
 button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 [role="button"] { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }

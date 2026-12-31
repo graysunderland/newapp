@@ -675,7 +675,7 @@ They all had to sell a robot to somebody who’d never met it. We don’t. And w
 
 ## Who’s closest
 
-Sony’s aibo learns up to 30 tricks if you move its front paws (https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970107.html). Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another. Here are ten robot pets (https://twigbot.app/robot-pets/), and what each one really does.
+Sony’s aibo knows up to 100 faces (https://en.wikipedia.org/wiki/AIBO), and you can teach it a trick of your own. Sharp says its pocket robot, Poketomo, remembers what you told it in its app (https://cgi.global.sharp/corporate/news/250820-a.html). We looked for one that starts with nothing, learns on your phone by watching you, and then moves into a body. We didn’t find another. Here are ten robot pets (https://twigbot.app/robot-pets/), and what each one really does.
 
 ## What nobody can copy
 
