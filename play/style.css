@@ -411,8 +411,8 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 
 @media (vertical-viewport-segments: 2) { #settings[data-top="badges"]::before { display: none; } #app #robot { visibility: visible !important; } #settings:not(.wide) > .leaf[data-leaf="badges"] { top: var(--y); height: var(--h); } }
 
-#settings.wide::after { --go: min(104px, 7.2vw); content: ""; position: absolute; z-index: -1; inset: min(75%, 50% + 300px) 0 0 calc(var(--x) + 8px - var(--go)); background: linear-gradient(90deg, #0000, color-mix(in srgb, var(--paper) 14%, #0000) calc(var(--go) * .25), color-mix(in srgb, var(--paper) 50%, #0000) calc(var(--go) * .5), color-mix(in srgb, var(--paper) 86%, #0000) calc(var(--go) * .75), var(--paper) var(--go)); opacity: 0; pointer-events: none; transition: opacity .28s ease; }
-#settings.wide[data-top="badges"]:not(:has(.away))::after { opacity: 1; } :root[data-look="dark"] #settings.wide::after { top: min(84%, 50% + 376px); }
+#settings.wide::after { --go: min(104px, 7.2vw); content: ""; position: absolute; z-index: -1; inset: calc(min(75%, 50% + 300px) - 24px) 0 0 calc(var(--x) + 8px - var(--go)); -webkit-mask-image: linear-gradient(#0000, #000 64px); mask-image: linear-gradient(#0000, #000 64px); background: linear-gradient(90deg, #0000, color-mix(in srgb, var(--paper) 14%, #0000) calc(var(--go) * .25), color-mix(in srgb, var(--paper) 50%, #0000) calc(var(--go) * .5), color-mix(in srgb, var(--paper) 86%, #0000) calc(var(--go) * .75), var(--paper) var(--go)); opacity: 0; pointer-events: none; transition: opacity .28s ease; }
+#settings.wide[data-top="badges"]:not(:has(.away))::after { opacity: 1; } :root[data-look="dark"] #settings.wide::after { top: calc(min(84%, 50% + 376px) - 24px); }
 
 
 .newest > button { display: block; width: clamp(112px, min(52vw, 25vh), 220px); margin: 0 auto 26px; border-radius: 50%; }
@@ -474,7 +474,7 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 
 
 :is(.says, .says + .about) { display: grid; } :is(.says, .says + .about) > span, :is(.says, .says + .about)::after { grid-area: 1 / 1; } :is(.says, .says + .about)::after { content: attr(data-long); visibility: hidden; }
-.says > span { animation: said .34s var(--settle) both; } @keyframes said { from { opacity: 0; transform: translateY(.28em); } }
+.says > span { align-self: end; animation: said .34s var(--settle) both; } @keyframes said { from { opacity: 0; transform: translateY(.28em); } }
 
 
 .shells { display: flex; justify-content: space-between; margin: 12px -8px 0; }
@@ -502,10 +502,11 @@ h1 > .many { margin-left: .4em; font-weight: 400; color: var(--stone); transitio
 :root[data-look="dark"] :is(.thing, .shell).new::after { box-shadow: none; } :root[data-still] :is(.thing, .shell).new::after { animation: none; }
 
 
-@container (max-width: 21.75rem) { .thing b { font-size: .8125rem; } }
+@container (max-width: 21.75rem) { .thing b { font-size: .8125rem; } .shells { margin-inline: -14px; } }
+@container (max-width: 18.5rem) { .shells { flex-wrap: wrap; justify-content: flex-start; } .shell { flex: 0 0 25%; } }
 
 @container (max-width: 17.4rem) {
-  .shells { flex-wrap: wrap; justify-content: flex-start; } .shell { flex: 0 0 25%; } .things { grid-template-columns: minmax(0, 1fr); } .thing b { font-size: .9375rem; }
+  .things { grid-template-columns: minmax(0, 1fr); } .thing b { font-size: .9375rem; }
   .thing { flex-direction: row; gap: 12px; padding: 8px 10px; } .thing i { flex: none; width: min(72px, 20cqw); margin: 0; } .thing span { display: block; min-width: 0; } .thing :is(b, small) { display: block; text-align: left; }
 }
 :root[data-still] .says > span { animation: none; } :root[data-still] :is(.thing, .thing i, .shell i, .shell i::after) { transition: none; }
