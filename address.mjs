@@ -5,8 +5,9 @@
  * This makes a copy in site/ that says the address Vercel is serving. It's nearly always the one the site was built for, and then nothing changes.
  * Give the project another address in Vercel, press Redeploy, and everything points at that one. Nothing needs building again.
  */
-import { cpSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { extname, join } from 'node:path'
+import { brotliCompressSync } from 'node:zlib'
 import { stamp } from './stamp.mjs'
 
 const here = readFileSync('sitemap.xml', 'utf8').match(/<loc>([^<]+)</)[1]
@@ -38,5 +39,7 @@ if (there !== here) for (const f of readdirSync('site', { recursive: true, withF
 }
 // The app checks its own files by what's in them, and some of them have just changed.
 stamp(join('site', 'play'))
+// One file that's squeezed as far as it goes before it's put up, and sent as it is (vercel.json). Nothing uses it: it's there to see whether the host leaves it alone.
+mkdirSync(join('site', 'probe'), { recursive: true }); writeFileSync(join('site', 'probe', 'squeezed.js'), brotliCompressSync(readFileSync(join('site', 'play', 'watch.worker.js'))))
 if (!good) console.log(`Vercel gave ${given ? `“${given}”, which isn’t an address` : 'no address'}, so links go to ${here} as they were built. If that's wrong, turn on "Automatically expose System Environment Variables" in the project settings, then redeploy.`)
 else console.log(there === here ? `The site was built for ${here} and that's where it is. Nothing to change.` : `The site now says ${there} in ${files} files.`)
